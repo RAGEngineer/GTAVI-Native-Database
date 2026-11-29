@@ -1,9 +1,12 @@
 # GTAVI-Native-Database
 
-Open-source, community-maintained database of **GTA VI** native functions, 64-bit hashes, parameter signatures, and native calling-convention types.
+> **Navigation:** **Database & ABI** · [Runtime Setup (Xbox CL Nov 2026)](docs/RUNTIME_SETUP.md) · [Contributing](CONTRIBUTING.md)
+
+Open-source, community-maintained database of **GTA VI** native functions, 64-bit hashes, parameter signatures, calling-convention types, and runtime resolution (`scrThread` + stub decoder) targeting the **Xbox CL November 2026** build (`game_scarlett_master.exe` / `victory-image-*.dll` / `vox.exe`).
 
 - **1,833** natives across **53** namespaces (`+` `CAM = CAMERA` alias)
-- Ready-to-include **C++20** headers (`include/Natives.hpp` + standalone `Invoker/` types & context)
+- **Xbox CL November 2026** runtime setup: signatures, `scrThread` TLS guard, `scrThread::UpdateAll` tick hook, and `.pdata` native stub resolver ([see Runtime Setup](docs/RUNTIME_SETUP.md))
+- Ready-to-compile **C++20** headers & source (`include/Natives.hpp`, `include/Invoker/*`, `include/Memory/PatternScanner.hpp`, `src/NativeInvoker.cpp`)
 - Machine-readable **`natives.json`** for tooling, bindings, and generators
 - Compact **`natives.txt`** signature & hash reference
 
@@ -13,11 +16,17 @@ Open-source, community-maintained database of **GTA VI** native functions, 64-bi
 
 ```text
 GTAVI-Native-Database/
+├── docs/
+│   └── RUNTIME_SETUP.md               # Xbox CL Nov 2026 signatures, scrThread & handler resolution guide
 ├── include/
 │   ├── Natives.hpp                    # All 1,833 native declarations grouped by namespace
-│   └── Invoker/
-│       ├── NativeInvoker.hpp          # Header-only NativeCallContext & NativeInvoker interface
-│       └── scrNativeCallContext.hpp   # Native ABI types (scrGuid, scrVector3, Any, scrNativeCallContext)
+│   ├── Invoker/
+│   │   ├── NativeInvoker.hpp          # NativeCallContext, scrThreadInfo & NativeInvoker API
+│   │   └── scrNativeCallContext.hpp   # Native ABI types (scrGuid, scrVector3, Any, scrNativeCallContext)
+│   └── Memory/
+│       └── PatternScanner.hpp         # Standalone PE .text region & _SIG pattern scanner
+├── src/
+│   └── NativeInvoker.cpp              # Runtime script engine scanner, scrThread TLS guard & .pdata stub resolver
 ├── natives.json                       # Structured JSON database (namespaces, hashes, return types, params)
 ├── natives.txt                        # Compact single-line-per-native text reference
 ├── CONTRIBUTING.md                    # Guidelines for submitting PRs and updating natives
@@ -74,29 +83,30 @@ Key ABI details:
 
 ---
 
-## Using the C++ Headers
+## Quick Start (Xbox CL November 2026)
 
-`include/Natives.hpp` is header-only once you register your own runtime native-handler resolver:
+Compile `src/NativeInvoker.cpp` with C++20 and include `include/Natives.hpp`:
 
 ```cpp
 #include "include/Natives.hpp"
 
-// Register a lookup function returning scrNativeHandler (void(*)(scrNativeCallContext*))
-Base::NativeInvoker::SetHandlerLookup([](Base::scrNativeHash hash) noexcept -> Base::scrNativeHandler {
-    return MyResolver::FindNativeHandler(hash);
-});
-
-// Call any native directly
-Base::Ped ped = PLAYER::PLAYER_PED_ID();
-bool godmode = ENTITY::GET_ENTITY_PROOFS(...);
+// 1. Scan signatures (TLS offset, scrThread table, scrThread::UpdateAll) & decode .pdata native stubs
+if (Base::NativeInvoker::Initialize())
+{
+    // 2. Optionally hook Base::NativeInvoker::GetThreadInfo().UpdateAllAddr -> Base::NativeInvoker::OnScriptTick(...)
+    // 3. Call any native directly (TlsThreadGuard automatically binds an active scrThread when needed)
+    Base::Ped ped = PLAYER::PLAYER_PED_ID();
+}
 ```
+
+For full details on all **Xbox CL November 2026** signatures, `scrThread` structures/offsets, and `.pdata` stub decoding, see **[docs/RUNTIME_SETUP.md](docs/RUNTIME_SETUP.md)**.
 
 ---
 
 ## Contributing
 
 Contributions are very welcome! Whether you want to:
-- Add newly discovered natives or hashes
+- Add newly discovered natives, hashes, or updated signatures for newer builds
 - Rename unknown/placeholder parameters (`p0`, `p1`, …) to meaningful names
 - Fix parameter types or return types (e.g. `Any` / `int` -> `Entity`, `Ped`, `Vehicle`, `Vector3`, `bool`, `float`)
 - Document native behavior

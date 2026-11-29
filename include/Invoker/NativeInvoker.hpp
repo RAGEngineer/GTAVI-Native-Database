@@ -2,9 +2,11 @@
 
 #include "scrNativeCallContext.hpp"
 
+#include <Windows.h>
 #include <cstddef>
 #include <cstdint>
 #include <cstring>
+#include <functional>
 #include <type_traits>
 #include <utility>
 
@@ -79,36 +81,45 @@ namespace Base
 		alignas(16) std::uint64_t m_ReturnStack[4]{};
 	};
 
+	struct scrThreadInfo
+	{
+		void* ThreadCollection{ nullptr };
+		std::uintptr_t UpdateAllAddr{ 0 };
+		std::uint32_t TlsThreadHolderOffset{ 0 };
+		std::uint32_t* ThreadHashCountPtr{ nullptr };
+		void** ThreadHashTablePtr{ nullptr };
+		bool ScriptHookActive{ false };
+		std::uint64_t ScriptTickCount{ 0 };
+	};
+
 	class NativeInvoker
 	{
 	public:
+		using ScriptTickCallback = void(*)();
+		using UpdateAllFn = void(*)(void* threadCollection);
 		using HandlerLookupFn = scrNativeHandler(*)(scrNativeHash hash) noexcept;
 
-		static void SetHandlerLookup(HandlerLookupFn lookup) noexcept
-		{
-			HandlerLookupStorage() = lookup;
-		}
+		/// Scans the game module (auto-detected if nullptr), resolves scrThread info and native handlers.
+		static bool Initialize(HMODULE targetModule = nullptr);
+		static void Shutdown();
 
-		static scrNativeHandler GetHandler(scrNativeHash hash) noexcept
-		{
-			const HandlerLookupFn lookup = HandlerLookupStorage();
-			return lookup ? lookup(hash) : nullptr;
-		}
+		/// Optional hook integration: forward your scrThread::UpdateAll detour here.
+		static void SetScriptHookActive(bool active) noexcept;
+		static void OnScriptTick(void* threadCollection, UpdateAllFn original) noexcept;
 
-		static void BeginCall() noexcept
-		{
-			Context().ResetContext();
-		}
+		/// Optional custom lookup override (used if Initialize() was not called).
+		static void SetHandlerLookup(HandlerLookupFn lookup) noexcept;
 
-		static bool EndCall(scrNativeHash hash) noexcept
-		{
-			const scrNativeHandler handler = GetHandler(hash);
-			if (!handler)
-				return false;
+		static bool IsInitialized() noexcept;
+		static std::size_t GetNativeCount() noexcept;
+		static scrNativeHandler GetHandler(scrNativeHash hash) noexcept;
+		static const scrThreadInfo& GetThreadInfo() noexcept;
+		static std::uint64_t GetMissingCallCount() noexcept;
 
-			handler(&Context());
-			return true;
-		}
+		static void BeginCall() noexcept;
+		static bool EndCall(scrNativeHash hash) noexcept;
+		static void Queue(std::function<void()> fn);
+		static void SetTickCallback(ScriptTickCallback callback) noexcept;
 
 		template<typename T>
 		static void PushArg(T&& value) noexcept
@@ -141,16 +152,6 @@ namespace Base
 		}
 
 	private:
-		static HandlerLookupFn& HandlerLookupStorage() noexcept
-		{
-			static HandlerLookupFn s_Lookup{ nullptr };
-			return s_Lookup;
-		}
-
-		static NativeCallContext& Context() noexcept
-		{
-			static thread_local NativeCallContext tlsContext{};
-			return tlsContext;
-		}
+		static NativeCallContext& Context() noexcept;
 	};
 }
