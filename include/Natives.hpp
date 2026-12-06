@@ -263,6 +263,515 @@ inline void _STOP_ALL_SCRIPTED_CONVERSIONS(bool p0, bool p1, bool p2) noexcept {
 inline bool _TRIGGER_MUSIC_EVENT_WITH_HASH(int p0) noexcept {
   return Base::NativeInvoker::Invoke<bool>(0x4b2bd70bfa29e6a0ULL, p0);
 }
+
+inline bool DOES_CONTEXT_EXIST_FOR_THIS_PED(Base::Ped ped, std::uint32_t speechNameHash, bool p2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x686575cc36eaaa0cULL, ped, speechNameHash, p2);
+}
+inline std::uint32_t GET_AMBIENT_VOICE_NAME_HASH(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xab0564c417f0a05fULL, ped);
+}
+inline int GET_PLAYER_RADIO_STATION_GENRE() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0329d4db2fc4c2d5ULL);
+}
+inline bool IS_AUDIO_SCENE_ACTIVE(int scene) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5bfcb7262f8cf3e0ULL, scene);
+}
+inline void RELEASE_SCRIPT_AUDIO_BANK() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1aed1e50f066e3a8ULL);
+}
+inline void SET_SIREN_BYPASS_MP_DRIVER_CHECK(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x04d0f85b323d4c0bULL, vehicle, toggle);
+}
+inline void SET_VEH_HAS_NORMAL_RADIO(Base::Vehicle vehicle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf407b85ad006f6f0ULL, vehicle);
+}
+inline void USE_FOOTSTEP_SCRIPT_SWEETENERS(Base::Ped ped, int p1, std::uint32_t hash) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xae2ebd5ae0226149ULL, ped, p1, hash);
+}
+
+inline void _0x0207ADBAA8BE3B91(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0207adbaa8be3b91ULL, any0, i1);
+}
+inline void _0x05E7E4A941827EB3() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x05e7e4a941827eb3ULL);
+}
+inline void _0x06400395719392FD(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x06400395719392fdULL, i0);
+}
+inline bool _0x07A9CA3BC0D587C8(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x07a9ca3bc0d587c8ULL, i0);
+}
+inline int _0x091882DE52B6EA54(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x091882de52b6ea54ULL, ref0);
+}
+inline bool _0x09AEDBC5D4EFE526() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x09aedbc5d4efe526ULL);
+}
+inline bool _0x0D4C773BA6E9C6E8(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0d4c773ba6e9c6e8ULL, i0, any1);
+}
+inline void _0x0E476E913B7E5DC2(Base::Vehicle vehicle0, std::uint32_t hash1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0e476e913b7e5dc2ULL, vehicle0, hash1, i2);
+}
+inline int _0x0EBE4BD680AD8903(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0ebe4bd680ad8903ULL, entity0, ref1);
+}
+inline void _0x114F718A70422197(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x114f718a70422197ULL, vehicle0);
+}
+inline int _0x11D6D35159CBF789(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x11d6d35159cbf789ULL, entity0, ref1);
+}
+inline int _0x162F83ECA6218A46(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x162f83eca6218a46ULL, entity0, ref1);
+}
+inline int _0x16DB948F087643BE() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x16db948f087643beULL);
+}
+inline bool _0x16F651EFEC6190D0(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x16f651efec6190d0ULL, i0);
+}
+inline bool _0x18FA57490F9BD54C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x18fa57490f9bd54cULL, i0);
+}
+inline void _0x1D7161413525F8A0(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1d7161413525f8a0ULL, i0, vec1);
+}
+inline void _0x1D7887320A03644B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1d7887320a03644bULL, i0);
+}
+inline void _0x214EBCB20C3E758F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x214ebcb20c3e758fULL, i0);
+}
+inline bool _0x26B0B99597630CA0(int i0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x26b0b99597630ca0ULL, i0, f1);
+}
+inline void _0x28BB7619BA205458(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x28bb7619ba205458ULL, i0, i1, f2);
+}
+inline void _0x29BCE81127E769D6(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x29bce81127e769d6ULL, entity0);
+}
+inline int _0x2B5C25E06CA24269(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2b5c25e06ca24269ULL, i0, i1);
+}
+inline int _0x2CD66CE71C0564AB(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2cd66ce71c0564abULL, i0);
+}
+inline bool _0x3020D780C1CFFDD7(Base::Vehicle vehicle0, Base::Ped ped1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3020d780c1cffdd7ULL, vehicle0, ped1);
+}
+inline bool _0x30378601D0006082(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x30378601d0006082ULL, ped0, b1);
+}
+inline void _0x313C58355FADCAEA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x313c58355fadcaeaULL, i0);
+}
+inline bool _0x3228AB1245B77A2D() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3228ab1245b77a2dULL);
+}
+inline bool _0x334FA1E99A0A0520(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x334fa1e99a0a0520ULL, entity0, ref1);
+}
+inline void _0x363CA2A4A1B8B6E3(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x363ca2a4a1b8b6e3ULL, b0);
+}
+inline int _0x363FB0C93D3B5E5D(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x363fb0c93d3b5e5dULL, i0, ref1);
+}
+inline void _0x39C7B1995522E6E6(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x39c7b1995522e6e6ULL, i0, i1);
+}
+inline bool _0x39CE54E0DDC713C1() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x39ce54e0ddc713c1ULL);
+}
+inline bool _0x3ABE57D595F9AD3F(Base::Entity entity0, float f1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3abe57d595f9ad3fULL, entity0, f1, b2);
+}
+inline void _0x3E1B167E817C02B3(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3e1b167e817c02b3ULL, i0, i1, i2);
+}
+inline void _0x3EFE26EE3DC28856(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3efe26ee3dc28856ULL, vehicle0, i1, b2);
+}
+inline bool _0x424921CA61574C02(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x424921ca61574c02ULL, i0, i1);
+}
+inline int _0x44B99A791D87CAFE(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x44b99a791d87cafeULL, i0, ref1);
+}
+inline bool _0x454D276746C6CF29(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x454d276746c6cf29ULL, i0);
+}
+inline bool _0x45C3A922203A309E(Base::Vehicle vehicle0, Base::Ped ped1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x45c3a922203a309eULL, vehicle0, ped1, i2);
+}
+inline bool _0x49243ABE3D72C715(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x49243abe3d72c715ULL, i0);
+}
+inline bool _0x49A52CDA1FAD0F2E(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x49a52cda1fad0f2eULL, entity0, i1);
+}
+inline void _0x4ADBA08B32C26691(Base::Entity entity0, int i1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4adba08b32c26691ULL, entity0, i1, entity2);
+}
+inline void _0x4AE59B3EDA5FC337() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4ae59b3eda5fc337ULL);
+}
+inline int _0x4B41572D497CC750(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4b41572d497cc750ULL, i0);
+}
+inline void _0x4FFB01E04EA762C6(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4ffb01e04ea762c6ULL, i0);
+}
+inline void _0x5228E1BFB8B1B049(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5228e1bfb8b1b049ULL, b0);
+}
+inline bool _0x52E7C592801CC7D8(bool b0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x52e7c592801cc7d8ULL, b0);
+}
+inline bool _0x53342055DCF38688(bool b0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x53342055dcf38688ULL, b0);
+}
+inline void _0x536AF9217F976D97(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x536af9217f976d97ULL, i0);
+}
+inline void _0x53B5B8096C181FAB(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x53b5b8096c181fabULL, i0);
+}
+inline std::uint32_t _0x56C92433B5671DD7(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x56c92433b5671dd7ULL, ped0);
+}
+inline bool _0x572591FA22E2583C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x572591fa22e2583cULL, i0);
+}
+inline bool _0x5729033625EDA6F2() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5729033625eda6f2ULL);
+}
+inline bool _0x584C4944E94361AA(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x584c4944e94361aaULL, i0, i1);
+}
+inline void _0x5856A33AB305C4EB(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5856a33ab305c4ebULL, i0, ref1);
+}
+inline bool _0x58F42912BE725C5A(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x58f42912be725c5aULL, entity0, i1);
+}
+inline void _0x5B7B50A4B51DBB0F(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b7b50a4b51dbb0fULL, i0, entity1);
+}
+inline void _0x5BAB380BB336F715(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5bab380bb336f715ULL, i0);
+}
+inline void _0x5BCDDC748EB011D2(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5bcddc748eb011d2ULL, i0, vec1);
+}
+inline void _0x5DCA2E8855A8FBAB() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5dca2e8855a8fbabULL);
+}
+inline bool _0x621221D12B11A7C3() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x621221d12b11a7c3ULL);
+}
+inline bool _0x63864FBF4E83982E(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x63864fbf4e83982eULL, ped0, i1);
+}
+inline void _0x677FF584DDFB6EF5(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x677ff584ddfb6ef5ULL, i0, any1);
+}
+inline int _0x67CFF02EF5DC43A0(int i0, int i1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x67cff02ef5dc43a0ULL, i0, i1, b2, b3);
+}
+inline void _0x6ABE55C01B13BF23(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6abe55c01b13bf23ULL, i0, entity1);
+}
+inline bool _0x6AF65AE9540919BE(Base::Entity entity0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6af65ae9540919beULL, entity0, i1, b2);
+}
+inline bool _0x6BB578E4FC89D874(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6bb578e4fc89d874ULL, vec0);
+}
+inline bool _0x6BB86CE0A5ECA795(bool b0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6bb86ce0a5eca795ULL, b0);
+}
+inline int _0x6D452DECAA3BF48A(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6d452decaa3bf48aULL, i0, i1);
+}
+inline void _0x6DFA31CE5F28660F(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6dfa31ce5f28660fULL, i0, i1, f2);
+}
+inline Base::Any _0x6E60C14FB1196778(int i0, Base::Any any1, int i2, bool b3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x6e60c14fb1196778ULL, i0, any1, i2, b3, b4);
+}
+inline void _0x6ECB2086C9366752() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6ecb2086c9366752ULL);
+}
+inline void _0x6EDC1C472F721353(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6edc1c472f721353ULL, i0);
+}
+inline bool _0x74C4241B2912BA19(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x74c4241b2912ba19ULL, entity0, i1);
+}
+inline bool _0x752A35F2866CD4A8(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x752a35f2866cd4a8ULL, entity0, any1);
+}
+inline void _0x753E0E179AB2FF0F(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x753e0e179ab2ff0fULL, i0, i1);
+}
+inline int _0x75974C32670BA685(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x75974c32670ba685ULL, i0, b1);
+}
+inline void _0x76135DBC8D4B5FD5(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x76135dbc8d4b5fd5ULL, i0, entity1);
+}
+inline void _0x783FA32D64D39358() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x783fa32d64d39358ULL);
+}
+inline void _0x79D1FF578D38C62B(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x79d1ff578d38c62bULL, i0, entity1);
+}
+inline void _0x7D02B81E75B54F63(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7d02b81e75b54f63ULL, i0);
+}
+inline void _0x812D762A67DFAAF8(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x812d762a67dfaaf8ULL, i0);
+}
+inline bool _0x89839F28C39A7645() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x89839f28c39a7645ULL);
+}
+inline bool _0x89AAC13D88289B4E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x89aac13d88289b4eULL, i0);
+}
+inline int _0x89D2DB8B713E6164(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x89d2db8b713e6164ULL, i0, i1);
+}
+inline std::uint32_t _0x8B8397A4EF56FD70(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x8b8397a4ef56fd70ULL, i0);
+}
+inline bool _0x8CA0A2F245D5AFB7(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8ca0a2f245d5afb7ULL, i0, i1);
+}
+inline void _0x8CEF1452C8BFAFA2(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8cef1452c8bfafa2ULL, i0);
+}
+inline bool _0x8E9AFE80626AEE27(Base::Entity entity0, std::uint32_t hash1, Base::Entity entity2, int i3, int i4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8e9afe80626aee27ULL, entity0, hash1, entity2, i3, i4, i5);
+}
+inline void _0x8EC3AB43B3C128B2(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8ec3ab43b3c128b2ULL, i0, ref1);
+}
+inline bool _0x900CAA52D9109732(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x900caa52d9109732ULL, i0);
+}
+inline bool _0x9204CFC4E4C4BC4B(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9204cfc4e4c4bc4bULL, any0);
+}
+inline void _0x920E2B0799F57078(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x920e2b0799f57078ULL, i0);
+}
+inline Base::Entity _0x9272C400555EBD7D(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x9272c400555ebd7dULL, ped0);
+}
+inline int _0x94CF96E6CE45C1FD() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x94cf96e6ce45c1fdULL);
+}
+inline int _0x9A1EC039FD93F37D(int i0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9a1ec039fd93f37dULL, i0, i1, b2);
+}
+inline void _0x9AAB62BB8D2F5ADE(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9aab62bb8d2f5adeULL, i0);
+}
+inline bool _0x9D27516D9F8BE4F7(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9d27516d9f8be4f7ULL, any0);
+}
+inline Base::Entity _0x9E922CE01563A2C8() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x9e922ce01563a2c8ULL);
+}
+inline void _0xA029C510F280295A(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa029c510f280295aULL, i0, i1, b2);
+}
+inline bool _0xA284EF8E7B88B751(bool b0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa284ef8e7b88b751ULL, b0);
+}
+inline void _0xA620727E5E485B16(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa620727e5e485b16ULL, i0);
+}
+inline void _0xA8423A60990371F0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa8423a60990371f0ULL, i0);
+}
+inline void _0xAC83B9026F5A7956(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xac83b9026f5a7956ULL, i0);
+}
+inline void _0xB05553D0CDF5D425(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb05553d0cdf5d425ULL, i0, vec1);
+}
+inline void _0xB233F62AD14982A9(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb233f62ad14982a9ULL, i0);
+}
+inline void _0xB48309D0B2155BB0(int i0, int i1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb48309d0b2155bb0ULL, i0, i1, b2, b3);
+}
+inline bool _0xBB4785FF35F169D8(Base::Entity entity0, int i1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbb4785ff35f169d8ULL, entity0, i1, b2, b3);
+}
+inline void _0xBB80969118514B90(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbb80969118514b90ULL, entity0, b1);
+}
+inline void _0xBC148C5D06C16D55(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbc148c5d06c16d55ULL, i0, i1, i2);
+}
+inline void _0xBD6EFF58FEBCBE8E(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbd6eff58febcbe8eULL, entity0, i1);
+}
+inline bool _0xBE5C23272279A9D1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbe5c23272279a9d1ULL, i0);
+}
+inline void _0xBE7D321792EBCE8B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbe7d321792ebce8bULL, i0);
+}
+inline bool _0xBEFA10375C914966(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbefa10375c914966ULL, entity0);
+}
+inline bool _0xBF04DDD5E14CFA08(Base::Entity entity0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbf04ddd5e14cfa08ULL, entity0, i1, b2);
+}
+inline void _0xBF1F301F1932F48A(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf1f301f1932f48aULL, i0, i1);
+}
+inline bool _0xBF3948AADF480964(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbf3948aadf480964ULL, i0);
+}
+inline void _0xC4758A2FB7A7EB71() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc4758a2fb7a7eb71ULL);
+}
+inline Base::Any _0xC66E5C39D8F38065(Base::Vehicle vehicle0, int i1, int i2, bool b3, bool b4, bool b5, Base::Any any6, int i7) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc66e5c39d8f38065ULL, vehicle0, i1, i2, b3, b4, b5, any6, i7);
+}
+inline void _0xC76DC72F6AB0DF3F(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc76dc72f6ab0df3fULL, i0, i1, i2);
+}
+inline bool _0xC8579021B51E200C(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc8579021b51e200cULL, i0, i1);
+}
+inline bool _0xCC76678D9B79D22D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcc76678d9b79d22dULL, i0);
+}
+inline void _0xCF10B9349B27F688(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcf10b9349b27f688ULL, i0, entity1);
+}
+inline bool _0xD081442414BA38CE(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd081442414ba38ceULL, i0, any1);
+}
+inline void _0xD248BA70D9C37382(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd248ba70d9c37382ULL, i0);
+}
+inline void _0xD3DCFAF693C353C9(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd3dcfaf693c353c9ULL, any0, i1);
+}
+inline void _0xD7E6EB2F7F2ABEB3(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd7e6eb2f7f2abeb3ULL, ped0, b1);
+}
+inline bool _0xD98399CEB2DD4D4B(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd98399ceb2dd4d4bULL, i0, i1);
+}
+inline bool _0xD9C01B4B8F539DCA(Base::Ped ped0, Base::Vector3 vec1, int i2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd9c01b4b8f539dcaULL, ped0, vec1, i2, i3);
+}
+inline bool _0xDD2C81B69A33AB27(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdd2c81b69a33ab27ULL, i0);
+}
+inline void _0xDD9CFCED8AC3AD81(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdd9cfced8ac3ad81ULL, i0);
+}
+inline int _0xE70B727DD6A7A614(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe70b727dd6a7a614ULL, i0);
+}
+inline void _0xE7DBA8155338C1E0() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe7dba8155338c1e0ULL);
+}
+inline bool _0xE97A422A2EF46064(std::uint32_t hash0, Base::Ped ped1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe97a422a2ef46064ULL, hash0, ped1);
+}
+inline bool _0xE986E78B94B9F40F(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe986e78b94b9f40fULL, ped0);
+}
+inline void _0xEA1371159A8FA03D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xea1371159a8fa03dULL, i0);
+}
+inline int _0xEA8BDD2E7DA931BA(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xea8bdd2e7da931baULL, i0, i1, ref2);
+}
+inline void _0xEB9443B72FDDEC28(Base::Any* ref0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeb9443b72fddec28ULL, ref0, b1);
+}
+inline void _0xEBD41FA0EF27A74F(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xebd41fa0ef27a74fULL, i0, i1, i2);
+}
+inline void _0xEC81D1643DB667B2(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xec81d1643db667b2ULL, i0, vec1);
+}
+inline void _0xEC9C32E731043EA8(Base::Entity entity0, Base::Any* ref1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xec9c32e731043ea8ULL, entity0, ref1, i2);
+}
+inline void _0xECE8CF69D3B02227() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xece8cf69d3b02227ULL);
+}
+inline void _0xED6B56790E9B61F3(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xed6b56790e9b61f3ULL, i0, i1, i2);
+}
+inline void _0xEDE015BFB4DBF0BE(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xede015bfb4dbf0beULL, i0, i1, i2);
+}
+inline bool _0xEE566962A01B2640(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xee566962a01b2640ULL, i0);
+}
+inline void _0xEF0DACEE0FEC2E10(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xef0dacee0fec2e10ULL, i0, i1, f2);
+}
+inline void _0xEF18DF7F60B7E66F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xef18df7f60b7e66fULL, i0);
+}
+inline bool _0xEF211A4EE7D4075D(Base::Any any0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xef211a4ee7d4075dULL, any0, b1);
+}
+inline void _0xF03D6B0B7AB5351B(int i0, int i1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf03d6b0b7ab5351bULL, i0, i1, any2);
+}
+inline bool _0xF1FD815062F68265(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf1fd815062f68265ULL, i0, i1);
+}
+inline void _0xF3129B08E12A6992(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf3129b08e12a6992ULL, i0);
+}
+inline bool _0xF5FA75CD1DB37E7D(int i0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf5fa75cd1db37e7dULL, i0, i1, b2);
+}
+inline bool _0xF625BBF071B1E61D(Base::Ped ped0, Base::Vector3 vec1, int i2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf625bbf071b1e61dULL, ped0, vec1, i2, i3);
+}
+inline bool _0xF705EC66ECA84EBE(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf705ec66eca84ebeULL, i0);
+}
+inline void _0xF71B58FBDB6F515E(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf71b58fbdb6f515eULL, entity0);
+}
+inline void _0xF9A6FCBE6C5EBDEC(Base::Entity entity0, int i1, Base::Any* ref2, int i3, int i4, int i5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf9a6fcbe6c5ebdecULL, entity0, i1, ref2, i3, i4, i5);
+}
+inline bool _0xF9B42C6F01A39E88(bool b0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf9b42c6f01a39e88ULL, b0);
+}
+inline int _0xFBC5DA887D632DD1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfbc5da887d632dd1ULL, i0);
+}
+inline bool _0xFCBF9A1833FF0D29(Base::Entity entity0, std::uint32_t hash1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfcbf9a1833ff0d29ULL, entity0, hash1, b2);
+}
+inline void _0xFD2745E884486216(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfd2745e884486216ULL, i0, b1);
+}
+inline int _0xFDA0BC869A81E87B(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfda0bc869a81e87bULL, i0, ref1);
+}
 } // namespace AUDIO
 
 namespace BUILTIN {
@@ -273,6 +782,13 @@ inline Base::Any START_NEW_SCRIPT_WITH_NAME_HASH(int p0, Base::Any p1, int p2,
                                                  Base::Any p3) noexcept {
   return Base::NativeInvoker::Invoke<Base::Any>(0x5accc56d14e3983cULL, p0, p1,
                                                 p2, p3);
+}
+
+inline void _0x0DBE8AFEE93E1FA1(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0dbe8afee93e1fa1ULL, ref0);
+}
+inline std::uint32_t _0x5B66B36A0DF963D0(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x5b66b36a0df963d0ULL, any0, any1);
 }
 } // namespace BUILTIN
 
@@ -480,6 +996,233 @@ inline void _SET_CAM_FOCUS_DISTANCE(int p0, float p1) noexcept {
 inline void _UNLOAD_CAMERA_DATA_DICT(int p0) noexcept {
   Base::NativeInvoker::Invoke<void>(0x6c6c9cd486741bc3ULL, p0);
 }
+
+inline bool DISABLE_CINEMATIC_SLOW_MO_THIS_UPDATE(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdf8b1477d845ec92ULL, ped0);
+}
+inline bool IS_CINEMATIC_CAM_SHAKING() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd2e611b48c32dfc7ULL);
+}
+inline bool IS_CINEMATIC_FIRST_PERSON_VEHICLE_INTERIOR_CAM_RENDERING() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7a1b32df74b52d9aULL);
+}
+inline bool IS_CINEMATIC_IDLE_CAM_RENDERING() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe140157f368c1995ULL);
+}
+inline bool IS_GAMEPLAY_HINT_ACTIVE() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfddc69cd2e8ecc64ULL);
+}
+inline bool IS_SCRIPT_GLOBAL_SHAKING() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x37fe7726c15c4cafULL);
+}
+inline void POINT_CAM_AT_PED_BONE(int cam, Base::Ped ped, int boneIndex, Base::Vector3 coords, bool p6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x631c84d85c0a271fULL, cam, ped, boneIndex, coords, p6);
+}
+inline void SHAKE_CINEMATIC_CAM(int shakeType, float amount) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5c4c3ef3514be106ULL, shakeType, amount);
+}
+
+inline void _0x0AA7656EB23C0C68() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0aa7656eb23c0c68ULL);
+}
+inline void _0x0F64267B5E4B98B2(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0f64267b5e4b98b2ULL, i0);
+}
+inline void _0x16BDCCE79127C2CE(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x16bdcce79127c2ceULL, i0, entity1);
+}
+inline void _0x19A22EB794602C16(float f0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x19a22eb794602c16ULL, f0, f1);
+}
+inline int _0x1E39988B8EE0911D() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1e39988b8ee0911dULL);
+}
+inline void _0x20EC7702F599BCE0(Base::Any any0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x20ec7702f599bce0ULL, any0, f1, b2);
+}
+inline bool _0x2CA5AF396475846F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2ca5af396475846fULL, i0);
+}
+inline void _0x2FD87D99797956E1(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2fd87d99797956e1ULL, b0);
+}
+inline void _0x3348F633E2487727(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3348f633e2487727ULL, i0, b1);
+}
+inline void _0x395269F19E3F424E(Base::Any any0, bool b1, int i2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x395269f19e3f424eULL, any0, b1, i2, i3, i4);
+}
+inline void _0x3AE90DD31506F196(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3ae90dd31506f196ULL, i0, f1);
+}
+inline void _0x3B63083E829E8335(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3b63083e829e8335ULL, any0);
+}
+inline void _0x3CE0D06D17E5230F(Base::Any any0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3ce0d06d17e5230fULL, any0, f1, b2);
+}
+inline bool _0x3D5707022479A126() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3d5707022479a126ULL);
+}
+inline bool _0x4772AFEDF55520CC() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4772afedf55520ccULL);
+}
+inline void _0x47ED6DBD9052004A(Base::Any any0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x47ed6dbd9052004aULL, any0, f1, b2);
+}
+inline Base::Any _0x48850716AEC19525() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x48850716aec19525ULL);
+}
+inline void _0x4AFC387AA4203167() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4afc387aa4203167ULL);
+}
+inline void _0x4CEEDCC24AA10604(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4ceedcc24aa10604ULL, i0, i1, i2);
+}
+inline int _0x4EEA37250E2A1346(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4eea37250e2a1346ULL, i0);
+}
+inline void _0x5372511E1F717AFE(Base::Any any0, float f1, bool b2, Base::Vector3 vec3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5372511e1f717afeULL, any0, f1, b2, vec3);
+}
+inline void _0x560B2C8F98982057(Base::Any any0, float f1, bool b2, Base::Vector3 vec3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x560b2c8f98982057ULL, any0, f1, b2, vec3);
+}
+inline void _0x57A5A5F896D33466() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x57a5a5f896d33466ULL);
+}
+inline float _0x5C1AA3DF0CD60C71() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x5c1aa3df0cd60c71ULL);
+}
+inline bool _0x5D51AD41BD033BA8(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5d51ad41bd033ba8ULL, i0);
+}
+inline bool _0x6412EED4713A26E5(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6412eed4713a26e5ULL, any0);
+}
+inline void _0x6A7450138E6A4C29() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6a7450138e6a4c29ULL);
+}
+inline bool _0x6BA55EF6A2A154F5() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6ba55ef6a2a154f5ULL);
+}
+inline int _0x6E4F3215992D8BC6() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6e4f3215992d8bc6ULL);
+}
+inline int _0x79066333149CF13C(Base::Entity entity0, bool b1, bool b2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x79066333149cf13cULL, entity0, b1, b2, i3);
+}
+inline void _0x808588301E24E772(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x808588301e24e772ULL, b0);
+}
+inline void _0x817B0652BB38D9C2(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x817b0652bb38d9c2ULL, i0);
+}
+inline bool _0x82206BF62D26A401(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x82206bf62d26a401ULL, entity0);
+}
+inline Base::Any _0x85CF5CC01E0013D5(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x85cf5cc01e0013d5ULL, i0, ref1);
+}
+inline Base::Entity _0x8F268E053AB28017(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x8f268e053ab28017ULL, i0);
+}
+inline float _0x8F2AF5909D142522() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x8f2af5909d142522ULL);
+}
+inline bool _0x91F71D5FF7D9FD87(int i0, Base::Entity entity1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x91f71d5ff7d9fd87ULL, i0, entity1, i2);
+}
+inline void _0x9302CBE369889FFA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9302cbe369889ffaULL, i0);
+}
+inline Base::Any _0x94072A1041DC457F(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x94072a1041dc457fULL, i0, ref1);
+}
+inline void _0x95941094E5DD8264() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x95941094e5dd8264ULL);
+}
+inline Base::Entity _0x99F2649F4A35382E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x99f2649f4a35382eULL, i0);
+}
+inline std::uint32_t _0x9F423A432B425A7F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x9f423a432b425a7fULL, i0);
+}
+inline float _0xA26E871147659F51(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xa26e871147659f51ULL, i0);
+}
+inline void _0xA2A64F95E82383DD(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa2a64f95e82383ddULL, any0);
+}
+inline void _0xAAAFF85ECD474B49(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaaaff85ecd474b49ULL, any0);
+}
+inline int _0xB33E8AB4585E4033(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xb33e8ab4585e4033ULL, i0, i1, i2);
+}
+inline void _0xB7D41A12927A624F(Base::Any any0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb7d41a12927a624fULL, any0, b1, b2);
+}
+inline void _0xBAF8F65A463DFB9E(int i0, Base::Entity entity1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbaf8f65a463dfb9eULL, i0, entity1, i2);
+}
+inline bool _0xBCEC04005EA61048(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbcec04005ea61048ULL, i0);
+}
+inline int _0xC47DF8E8CE79AF1C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc47df8e8ce79af1cULL, i0);
+}
+inline void _0xC4E16243430F7907(Base::Entity entity0, bool b1, int i2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc4e16243430f7907ULL, entity0, b1, i2, b3);
+}
+inline int _0xC632EEABCBB403C9() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc632eeabcbb403c9ULL);
+}
+inline void _0xCC07BD2C9EB2F4BA(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcc07bd2c9eb2f4baULL, any0);
+}
+inline Base::Entity _0xCE5A199ACE0F5739(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xce5a199ace0f5739ULL, any0);
+}
+inline Base::Any _0xCF39A624A3C86232(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xcf39a624a3c86232ULL, i0, ref1);
+}
+inline void _0xD20E6BAF34F4CF18() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd20e6baf34f4cf18ULL);
+}
+inline bool _0xD6B5E3B63D7A02DE(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd6b5e3b63d7a02deULL, i0);
+}
+inline bool _0xDC063390A9407E47() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdc063390a9407e47ULL);
+}
+inline bool _0xDD4AA653EA2F8271(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdd4aa653ea2f8271ULL, any0);
+}
+inline void _0xDFF0F2C237224174(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdff0f2c237224174ULL, ped0);
+}
+inline Base::Entity _0xE6730FDAA0BDEE03(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xe6730fdaa0bdee03ULL, i0);
+}
+inline void _0xE785627253B5B4E5(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe785627253b5b4e5ULL, b0);
+}
+inline void _0xEE35B42DB169C5D0(bool b0, float f1, int i2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee35b42db169c5d0ULL, b0, f1, i2, i3, i4);
+}
+inline std::uint32_t _0xF3D1E646C85D1103(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xf3d1e646c85d1103ULL, i0);
+}
+inline void _0xF9D89F596FC8A650(int i0, int i1, int i2, int i3, int i4, bool b5, int i6, int i7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf9d89f596fc8a650ULL, i0, i1, i2, i3, i4, b5, i6, i7);
+}
+inline bool _0xFB6559CAAF4BB56B(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfb6559caaf4bb56bULL, any0);
+}
+inline bool _0xFE4F0AC3A113154B(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfe4f0ac3a113154bULL, any0);
+}
 } // namespace CAMERA
 
 namespace CLOCK {
@@ -531,6 +1274,16 @@ inline int _GET_SECONDS_SINCE_BASE_YEAR() noexcept {
 }
 inline void _SET_MILLISECONDS_PER_GAME_MINUTE(int p0) noexcept {
   Base::NativeInvoker::Invoke<void>(0xb7253097fb1124c7ULL, p0);
+}
+
+inline void _0x61BC3587F75FBDFC(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x61bc3587f75fbdfcULL, i0, i1);
+}
+inline void _0x78887E27C51AC622(Base::Any* ref0, int i1, int i2, int i3, int i4, int i5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x78887e27c51ac622ULL, ref0, i1, i2, i3, i4, i5, i6);
+}
+inline void _0xB8D92EFD5703A770(float f0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb8d92efd5703a770ULL, f0, b1);
 }
 } // namespace CLOCK
 
@@ -646,6 +1399,26 @@ inline bool DECOR_SET_STRING(Base::Entity p0, int p1, int p2) noexcept {
 }
 inline void _DECOR_REGISTER_NETWORKED(int p0, int p1, bool p2) noexcept {
   Base::NativeInvoker::Invoke<void>(0x7748093dba78c8b0ULL, p0, p1, p2);
+}
+
+inline void DECOR_REGISTER_LOCK() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x973e4d2e393ff19eULL);
+}
+inline bool DECOR_SET_TIME(Base::Entity entity, int propertyName, int timestamp) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd7b73299bfa908e6ULL, entity, propertyName, timestamp);
+}
+
+inline int _0x3B4DC664B99D2889(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3b4dc664b99d2889ULL, entity0, i1);
+}
+inline void _0x59921BFD86FE1993() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x59921bfd86fe1993ULL);
+}
+inline Base::Any _0x6B9D823F6721FBB8(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x6b9d823f6721fbb8ULL, entity0, i1);
+}
+inline void _0xB6D82EB7FC834996() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb6d82eb7fc834996ULL);
 }
 } // namespace DECORATOR
 
@@ -1102,8 +1875,7 @@ inline bool _CREATE_FOOTPATH_TRAIL(Base::Entity p0, int p1, bool p2, float p3,
                                    float p4, int p5, float p6, float p7,
                                    float p8, float p9, int p10,
                                    int p11) noexcept {
-  return Base::NativeInvoker::Invoke<bool>(
-      0xcde1a593d6456087ULL, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
+  return Base::NativeInvoker::Invoke<bool>(0xcde1a593d6456087ULL, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 inline void _DELETE_CARRIABLE(Base::Any p0) noexcept {
   Base::NativeInvoker::Invoke<void>(0x50e65678f2f24d49ULL, p0);
@@ -1235,6 +2007,458 @@ inline void _SET_MATERIAL_FILL_LEVEL_FOR_ENTITY(Base::Entity p0, int p1, int p2,
 inline void _UNPIN_MAP_ENTITY(int p0) noexcept {
   Base::NativeInvoker::Invoke<void>(0xc812a8a62d46387aULL, p0);
 }
+
+inline void GET_ENTITY_QUATERNION(Base::Vector3 vec0, Base::Vector3* x, float* y, float* z, float* w) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2edae1e0ed4ed0a7ULL, vec0, x, y, z, w);
+}
+inline Base::Vector3 GET_ENTITY_ROTATION_VELOCITY(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x9749c5ea51f1fb46ULL, vec0);
+}
+inline std::uint32_t GET_ENTITY_SCRIPT(Base::Entity entity) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x5b4d4934a2e49b9eULL, entity);
+}
+inline void SET_ENTITY_ANGULAR_VELOCITY(Base::Entity entity, Base::Vector3 coords) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6c024422f1cac1eaULL, entity, coords);
+}
+inline void SET_ENTITY_CAN_ONLY_BE_DAMAGED_BY_SCRIPT_PARTICIPANTS(Base::Entity entity, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbea94c66007c50acULL, entity, toggle);
+}
+inline void SET_ENTITY_LIGHTS(Base::Entity entity) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x470123d0d1d2baabULL, entity);
+}
+inline void SET_ENTITY_MAX_SPEED(Base::Entity entity, float speed) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x92685101d5f8b3bfULL, entity, speed);
+}
+inline void SET_ENTITY_TRAFFICLIGHT_OVERRIDE(Base::Entity entity, int state) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb47b9fed1e77d95eULL, entity, state);
+}
+inline void SET_WAIT_FOR_COLLISIONS_BEFORE_PROBE(Base::Entity entity, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc556d3e2be065033ULL, entity, toggle);
+}
+
+inline bool _0x00536222C13D725E(Base::Entity entity0, Base::Entity entity1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x00536222c13d725eULL, entity0, entity1, b2, b3);
+}
+inline Base::Entity _0x01A9E2B2E1441547(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x01a9e2b2e1441547ULL, i0);
+}
+inline void _0x03281C279D719709(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x03281c279d719709ULL, entity0, i1);
+}
+inline int _0x0435B9DE747F9CE2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0435b9de747f9ce2ULL, i0);
+}
+inline bool _0x059C049A71EF20F0(int i0, Base::Vector3 vec1, float f2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x059c049a71ef20f0ULL, i0, vec1, f2);
+}
+inline bool _0x06E02A93249AE9DD(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x06e02a93249ae9ddULL, entity0, any1);
+}
+inline bool _0x07A22330A969A4B0(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x07a22330a969a4b0ULL, entity0, i1, i2);
+}
+inline float _0x0B9CD4714F596CF2(Base::Entity entity0, Base::Entity entity1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x0b9cd4714f596cf2ULL, entity0, entity1, ref2);
+}
+inline void _0x0CFD5B7FA2B4C3AC(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0cfd5b7fa2b4c3acULL, ped0, i1);
+}
+inline Base::Entity _0x0DD94444C5DCA0B1(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x0dd94444c5dca0b1ULL, i0, b1);
+}
+inline void _0x0E710EB3F36CCAC4(Base::Entity entity0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0e710eb3f36ccac4ULL, entity0, any1);
+}
+inline void _0x112DDA7969E67998(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x112dda7969e67998ULL, entity0, i1);
+}
+inline Base::Any _0x14530F74F9DD2614() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x14530f74f9dd2614ULL);
+}
+inline void _0x1490BD4CB4A1F498(Base::Entity entity0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, int i5, bool b6, bool b7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1490bd4cb4a1f498ULL, entity0, any1, any2, any3, any4, i5, b6, b7);
+}
+inline int _0x191D55E268D66BAE(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x191d55e268d66baeULL, entity0);
+}
+inline void _0x194761E6759EF93A(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x194761e6759ef93aULL, entity0, b1);
+}
+inline Base::Entity _0x198C46E39DEC3567(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x198c46e39dec3567ULL, entity0, hash1);
+}
+inline bool _0x1997D1309AC36699() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1997d1309ac36699ULL);
+}
+inline Base::Any _0x19ABD85B91CEBB7D(int i0, Base::Any any1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x19abd85b91cebb7dULL, i0, any1, i2, ref3);
+}
+inline bool _0x1AD580815ED69C46(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1ad580815ed69c46ULL, i0);
+}
+inline std::uint32_t _0x1DF6322485C715F2(Base::Entity entity0, int i1, Base::Entity entity2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x1df6322485c715f2ULL, entity0, i1, entity2, b3);
+}
+inline void _0x1EB7555E83290BD6(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1eb7555e83290bd6ULL, i0, f1);
+}
+inline void _0x1F25C3E7BBDD3228(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1f25c3e7bbdd3228ULL, i0, b1);
+}
+inline void _0x204CB3441F2E2F57(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x204cb3441f2e2f57ULL, entity0, i1);
+}
+inline void _0x2120C1A1A2CE9F84(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2120c1a1a2ce9f84ULL, entity0, b1);
+}
+inline void _0x2203B2465619270D(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2203b2465619270dULL, entity0, b1);
+}
+inline void _0x249A764B1F4692DB(int i0, Base::Any any1, Base::Any any2, Base::Any any3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x249a764b1f4692dbULL, i0, any1, any2, any3, i4);
+}
+inline void _0x26DDBE5C164B6E62(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x26ddbe5c164b6e62ULL, entity0, b1);
+}
+inline bool _0x29903C7A0C637A32(Base::Entity entity0, int i1, Base::Any* ref2, Base::Any* ref3, Base::Any* ref4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x29903c7a0c637a32ULL, entity0, i1, ref2, ref3, ref4);
+}
+inline int _0x29D25E8CEB64B77F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x29d25e8ceb64b77fULL, i0);
+}
+inline bool _0x2C729AAE36200A80(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2c729aae36200a80ULL, entity0, ref1);
+}
+inline int _0x2DAD857725B788D7(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2dad857725b788d7ULL, entity0);
+}
+inline bool _0x2E3C18BC20C353DB(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2e3c18bc20c353dbULL, entity0, i1);
+}
+inline Base::Any _0x2FAA28C16C830F1C(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x2faa28c16c830f1cULL, entity0);
+}
+inline Base::Entity _0x32B9C4778D77BFAA(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x32b9c4778d77bfaaULL, entity0);
+}
+inline void _0x3301ED661ADF9363(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3301ed661adf9363ULL, entity0, b1);
+}
+inline int _0x3585EE0796705488(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3585ee0796705488ULL, entity0, i1);
+}
+inline bool _0x386EFFA38B75F0DE(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x386effa38b75f0deULL, entity0);
+}
+inline int _0x3980B5AE465105CB(Base::Entity entity0, Base::Vector3 vec1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3980b5ae465105cbULL, entity0, vec1, i2);
+}
+inline int _0x3BFBC0CDD9318DB2(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3bfbc0cdd9318db2ULL, entity0);
+}
+inline void _0x3CE405F3E671A847(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3ce405f3e671a847ULL, ref0);
+}
+inline void _0x3DD1902544B361DE(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3dd1902544b361deULL, any0);
+}
+inline int _0x41A3B779106F0024(int i0, bool b1, bool b2, int i3, bool b4, float f5) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x41a3b779106f0024ULL, i0, b1, b2, i3, b4, f5);
+}
+inline Base::Entity _0x42941DA5FAB0C91A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x42941da5fab0c91aULL, i0);
+}
+inline bool _0x473BB18D1D7C82E9(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x473bb18d1d7c82e9ULL, entity0);
+}
+inline void _0x4773360D08FBE3F7(Base::Entity entity0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4773360d08fbe3f7ULL, entity0, i1, f2);
+}
+inline void _0x47D1C2D7C2382381(Base::Entity entity0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x47d1c2d7c2382381ULL, entity0, i1, i2);
+}
+inline void _0x48A2E72C85A0662A(int i0, Base::Entity entity1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x48a2e72c85a0662aULL, i0, entity1, i2);
+}
+inline void _0x4D5D5F12195FFEEE(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4d5d5f12195ffeeeULL, entity0, i1);
+}
+inline void _0x516368F76EA0F2D6(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x516368f76ea0f2d6ULL, ref0);
+}
+inline void _0x51E810D95B44FFF6(int i0, float f1, float f2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x51e810d95b44fff6ULL, i0, f1, f2, f3);
+}
+inline void _0x547E6D1C1BBD6D88(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x547e6d1c1bbd6d88ULL, i0, i1, f2);
+}
+inline Base::Entity _0x562E4C2A72A20A2F(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x562e4c2a72a20a2fULL, ped0);
+}
+inline bool _0x57979A4864FDF531(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x57979a4864fdf531ULL, entity0);
+}
+inline bool _0x58257ED08C62A66A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x58257ed08c62a66aULL, i0);
+}
+inline void _0x58B21C715DBFC527(Base::Entity entity0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x58b21c715dbfc527ULL, entity0, any1);
+}
+inline void _0x5A45C32091206DB5(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a45c32091206db5ULL, entity0, b1);
+}
+inline bool _0x5BCEDE49ECAADB25(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5bcede49ecaadb25ULL, i0);
+}
+inline void _0x5BEB396E809C3855(Base::Entity entity0, Base::Any* ref1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5beb396e809c3855ULL, entity0, ref1, ref2);
+}
+inline bool _0x5D24D958058FF276(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5d24d958058ff276ULL, entity0);
+}
+inline int _0x5DC1ECAACB63CB15(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5dc1ecaacb63cb15ULL, entity0);
+}
+inline void _0x618BFCE29642D86F(Base::Entity entity0, bool b1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x618bfce29642d86fULL, entity0, b1, i2);
+}
+inline bool _0x633C38B091D470EE(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x633c38b091d470eeULL, entity0);
+}
+inline void _0x676986FEB9A66C53(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x676986feb9a66c53ULL, entity0, b1);
+}
+inline void _0x68E60CFD8037E898(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x68e60cfd8037e898ULL, i0, f1);
+}
+inline Base::Any _0x69BBC28AFCC0AD86(Base::Entity entity0, int i1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x69bbc28afcc0ad86ULL, entity0, i1, hash2);
+}
+inline bool _0x6A19993CF58EAD74(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6a19993cf58ead74ULL, i0, i1, any2);
+}
+inline bool _0x6FE0A6811EB17395(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6fe0a6811eb17395ULL, i0);
+}
+inline void _0x6FE4EF4D0BD57244(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6fe4ef4d0bd57244ULL, entity0, entity1);
+}
+inline bool _0x723168B594433AC4(Base::Entity entity0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x723168b594433ac4ULL, entity0, i1, b2);
+}
+inline bool _0x78CFC908AAEA8DE0(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x78cfc908aaea8de0ULL, entity0);
+}
+inline bool _0x7907CD4D8D69CD89(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7907cd4d8d69cd89ULL, entity0, i1, i2);
+}
+inline void _0x7B3970ECBECF5106(Base::Entity entity0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7b3970ecbecf5106ULL, entity0, vec1);
+}
+inline void _0x7B6D151AC33AA2EA(Base::Entity entity0, int i1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7b6d151ac33aa2eaULL, entity0, i1, b2, b3);
+}
+inline bool _0x7F09F2655807E344(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7f09f2655807e344ULL, entity0, b1);
+}
+inline Base::Vector3 _0x7F9A6E15A1DEBEED(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x7f9a6e15a1debeedULL, entity0, i1);
+}
+inline bool _0x80A59E1951907606(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x80a59e1951907606ULL, entity0);
+}
+inline Base::Any _0x8328220B8FBD3BF3() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8328220b8fbd3bf3ULL);
+}
+inline void _0x8414D42F14B206A7(Base::Entity entity0, int i1, std::uint32_t hash2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8414d42f14b206a7ULL, entity0, i1, hash2);
+}
+inline bool _0x84E5854E21FEB0E7(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x84e5854e21feb0e7ULL, entity0, i1);
+}
+inline bool _0x887F389DDD2CD743(Base::Entity entity0, Base::Entity entity1, int i2, int i3, bool b4, bool b5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x887f389ddd2cd743ULL, entity0, entity1, i2, i3, b4, b5);
+}
+inline void _0x899A7A8AEDA43CE7(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x899a7a8aeda43ce7ULL, ref0);
+}
+inline void _0x8D49840EF45D8215(int i0, Base::Vector3 vec1, float f2, bool b3, bool b4, bool b5, bool b6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d49840ef45d8215ULL, i0, vec1, f2, b3, b4, b5, b6);
+}
+inline Base::Entity _0x8F9A393434BD93EF(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x8f9a393434bd93efULL, entity0);
+}
+inline bool _0x90764633157666D2(Base::Entity entity0, int i1, Base::Vector3* outVec2, Base::Vector3* outVec3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x90764633157666d2ULL, entity0, i1, outVec2, outVec3, b4);
+}
+inline void _0x9260B80BE1CB2C3A(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9260b80be1cb2c3aULL, i0, entity1);
+}
+inline bool _0x935E617EC43B0E02(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x935e617ec43b0e02ULL, entity0, i1, i2);
+}
+inline bool _0x93B20676CEE6B075(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x93b20676cee6b075ULL, entity0, i1);
+}
+inline void _0x945ACBE05BE60650(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x945acbe05be60650ULL, entity0, hash1);
+}
+inline std::uint32_t _0x9DE59DC1E06795F6(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x9de59dc1e06795f6ULL, i0);
+}
+inline void _0x9E147BC5472B7FB4(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9e147bc5472b7fb4ULL, i0, b1);
+}
+inline bool _0x9F5C8751A026B099(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9f5c8751a026b099ULL, entity0);
+}
+inline void _0x9FBD092A5F0B2ED2(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9fbd092a5f0b2ed2ULL, entity0, b1);
+}
+inline void _0xA0C567B69BADE54D(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa0c567b69bade54dULL, entity0, b1);
+}
+inline void _0xA209FC5638E6AE66(Base::Any any0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa209fc5638e6ae66ULL, any0, any1, b2);
+}
+inline float _0xA558E927B96DD88C(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xa558e927b96dd88cULL, entity0);
+}
+inline bool _0xA62271C0366ECBA9(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa62271c0366ecba9ULL, i0);
+}
+inline void _0xA91FFB6553372997(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa91ffb6553372997ULL, entity0, i1);
+}
+inline void _0xAC491CAF5FD9421C(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xac491caf5fd9421cULL, i0, b1);
+}
+inline bool _0xAEB48D53CC973E22(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaeb48d53cc973e22ULL, entity0, i1, i2);
+}
+inline bool _0xB3F771DE11164B26(Base::Entity entity0, Base::Any* ref1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb3f771de11164b26ULL, entity0, ref1, ref2);
+}
+inline int _0xB40DF5812D83D419(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xb40df5812d83d419ULL, entity0);
+}
+inline bool _0xB55A9FF9567B7181(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb55a9ff9567b7181ULL, i0);
+}
+inline bool _0xB7CABC5805CB43F8(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb7cabc5805cb43f8ULL, entity0);
+}
+inline void _0xB814DD7D7D67D47D(Base::Entity entity0, int i1, std::uint32_t hash2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb814dd7d7d67d47dULL, entity0, i1, hash2);
+}
+inline void _0xB89B3E498232E254(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb89b3e498232e254ULL, entity0, b1);
+}
+inline int _0xB996FBF1B9CC5802(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xb996fbf1b9cc5802ULL, i0);
+}
+inline bool _0xBA0B3E22173F9FD0(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xba0b3e22173f9fd0ULL, entity0, i1);
+}
+inline void _0xBA6669384FF81113(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba6669384ff81113ULL, i0, i1, i2);
+}
+inline void _0xBEA341AD3E2DBFFF(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbea341ad3e2dbfffULL, entity0, i1, b2);
+}
+inline void _0xC04F27725C76C9D0(Base::Entity entity0, int i1, std::uint32_t hash2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc04f27725c76c9d0ULL, entity0, i1, hash2);
+}
+inline int _0xC15ACC90F5FD6D94(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc15acc90f5fd6d94ULL, i0);
+}
+inline bool _0xC422CF44DBFC497F(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc422cf44dbfc497fULL, entity0);
+}
+inline void _0xC6DE7361B22171E9(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc6de7361b22171e9ULL, ref0);
+}
+inline void _0xC77B034AD5AFFB48(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc77b034ad5affb48ULL, i0, b1);
+}
+inline bool _0xCA229D42023CE3E4(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xca229d42023ce3e4ULL, entity0, i1);
+}
+inline float _0xCACA84DF879BF2D4(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xcaca84df879bf2d4ULL, i0);
+}
+inline bool _0xCE42637BF7010096(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xce42637bf7010096ULL, entity0);
+}
+inline void _0xD03378EF82AED379(Base::Entity entity0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd03378ef82aed379ULL, entity0, any1);
+}
+inline float _0xD13F5B71C9A1B7B0(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xd13f5b71c9a1b7b0ULL, entity0, entity1);
+}
+inline void _0xD2E2C85DC0E3A3EA(Base::Entity entity0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd2e2c85dc0e3a3eaULL, entity0, any1, b2);
+}
+inline bool _0xD792AE61AEF08048(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd792ae61aef08048ULL, entity0, ref1);
+}
+inline bool _0xD80E589A54AFD484(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd80e589a54afd484ULL, i0);
+}
+inline void _0xDA24B7485219A805(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xda24b7485219a805ULL, entity0, i1);
+}
+inline bool _0xDBA0C219686F9FE8(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdba0c219686f9fe8ULL, entity0);
+}
+inline void _0xDCBB5EDFAD546A91(Base::Entity entity0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdcbb5edfad546a91ULL, entity0, i1, i2);
+}
+inline void _0xE34666972583A6E1(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe34666972583a6e1ULL, i0, i1, b2);
+}
+inline Base::Entity _0xE3EDB5DDBDE4CB12(Base::Entity entity0, int i1, bool b2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xe3edb5ddbde4cb12ULL, entity0, i1, b2, i3);
+}
+inline void _0xE6402D985973A366(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe6402d985973a366ULL, i0, b1);
+}
+inline bool _0xE77C20FCE7C8AA9F() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe77c20fce7c8aa9fULL);
+}
+inline Base::Entity _0xE956E86716429496(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xe956e86716429496ULL, entity0);
+}
+inline Base::Entity _0xECDA45FE2912BC38(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xecda45fe2912bc38ULL, ped0);
+}
+inline void _0xEE259D14CBC7301B(Base::Entity entity0, Base::Vector3 vec1, float f2, float f3, float f4, float f5, float f6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee259d14cbc7301bULL, entity0, vec1, f2, f3, f4, f5, f6);
+}
+inline int _0xF264E6DA6193AEFB(int i0, int i1, int i2, int i3, Base::Any any4, const char* str5) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf264e6da6193aefbULL, i0, i1, i2, i3, any4, str5);
+}
+inline void _0xF3A1FCE55EB613D3(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf3a1fce55eb613d3ULL, entity0, i1, b2);
+}
+inline void _0xF3E7324A20472DA9(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf3e7324a20472da9ULL, entity0, i1);
+}
+inline void _0xF710FD0F34B47934(float f0, float f1, float f2, float f3, float f4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf710fd0f34b47934ULL, f0, f1, f2, f3, f4);
+}
+inline void _0xF8D32A3691B174F6(int i0, Base::Entity entity1, float f2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf8d32a3691b174f6ULL, i0, entity1, f2, b3);
+}
+inline void _0xF96D675C5F6AC723(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf96d675c5f6ac723ULL, entity0, i1, b2);
+}
+inline void _0xFA37CC1E975D99EE(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfa37cc1e975d99eeULL, entity0, b1);
+}
+inline void _0xFB43FED3F2BB8213(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfb43fed3f2bb8213ULL, ref0);
+}
 } // namespace ENTITY
 
 namespace EVENT {
@@ -1351,6 +2575,10 @@ inline bool _IS_ENTITY_CONSUMED_BY_FIRE(Base::Entity p0) noexcept {
 }
 inline bool _IS_EXPLOSION_IN_VOLUME(int p0, int p1) noexcept {
   return Base::NativeInvoker::Invoke<bool>(0x3036ef851db7dd5bULL, p0, p1);
+}
+
+inline bool _0x49C2A82A199DB28E(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x49c2a82a199db28eULL, i0, i1);
 }
 } // namespace FIRE
 
@@ -1601,6 +2829,251 @@ inline void _SET_LIGHTS_INTENSITY_FOR_ENTITY(Base::Entity p0,
                                              float p1) noexcept {
   Base::NativeInvoker::Invoke<void>(0x53a80d1bf83f0785ULL, p0, p1);
 }
+
+inline bool BEGIN_CREATE_MISSION_CREATOR_PHOTO_PREVIEW() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9a94e2d4e005df1fULL);
+}
+inline bool DOES_LATEST_BRIEF_STRING_EXIST(int p0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9a14672a29c1b934ULL, p0);
+}
+inline void ENABLE_MOVIE_SUBTITLES(bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcbf612621ad6d7e4ULL, toggle);
+}
+inline void ENABLE_PROCOBJ_CREATION() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe7a3904d7ed3ea9cULL);
+}
+inline void FORCE_EXPOSURE_READBACK(int toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x03a0bbfa38903b3dULL, toggle);
+}
+inline float GET_TV_VOLUME() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xcea3ca9cbc0e6009ULL);
+}
+inline bool GET_USINGNIGHTVISION() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x52abe06d336ce110ULL);
+}
+inline bool GET_USINGSEETHROUGH() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0b15ca92a2856813ULL);
+}
+inline void REMOVE_DECALS_FROM_VEHICLE(Base::Vehicle vehicle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x28d1ea2eead34512ULL, vehicle);
+}
+inline void REMOVE_VEHICLE_CREW_EMBLEM(Base::Vehicle vehicle, int p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x80843699c4b400f2ULL, vehicle, p1);
+}
+inline void REQUEST_STREAMED_TEXTURE_DICT(const char* textureDict, bool p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7564a64b94c1ff5eULL, textureDict, p1);
+}
+inline void UI3DSCENE_CLEAR_PATCHED_DATA() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7fd1cceae434bf6dULL);
+}
+inline void WASH_DECALS_FROM_VEHICLE(Base::Vehicle vehicle, float p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4dba312a4981ea48ULL, vehicle, p1);
+}
+inline void WASH_DECALS_IN_RANGE(Base::Vector3 coords, float range, float p4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa46ca2766b1a6b7dULL, coords, range, p4);
+}
+
+inline int _0x08659E40A09AAA6C(Base::Vehicle vehicle0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x08659e40a09aaa6cULL, vehicle0, any1);
+}
+inline void _0x0AFE63CD19E102C4(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0afe63cd19e102c4ULL, entity0, b1);
+}
+inline void _0x0D96F281DFAF76C5(int i0, bool b1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0d96f281dfaf76c5ULL, i0, b1, entity2);
+}
+inline Base::Any _0x1901FB8088931194(Base::Vector3 vec0, Base::Vector3 vec1, float f2, float f3, float f4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x1901fb8088931194ULL, vec0, vec1, f2, f3, f4);
+}
+inline void _0x1BBEB270B8C1C77B(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1bbeb270b8c1c77bULL, i0, i1);
+}
+inline void _0x1C9988A5E9EC7241(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1c9988a5e9ec7241ULL, i0);
+}
+inline void _0x1D7FBA4C5BE761AA(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1d7fba4c5be761aaULL, i0, i1, b2);
+}
+inline void _0x2182A6CDBAE7E971(Base::Any any0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2182a6cdbae7e971ULL, any0, b1);
+}
+inline void _0x2193BF6A96393F03(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2193bf6a96393f03ULL, i0, i1, i2);
+}
+inline void _0x21A3A4042A77F3DC() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x21a3a4042a77f3dcULL);
+}
+inline void _0x22FB932ECB86D078(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x22fb932ecb86d078ULL, i0, i1);
+}
+inline void _0x2A600D742A318BD9(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2a600d742a318bd9ULL, entity0, b1);
+}
+inline void _0x36F111084DF563F4(int i0, int i1, bool b2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x36f111084df563f4ULL, i0, i1, b2, i3);
+}
+inline void _0x3DC7ED18A4717EB2(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3dc7ed18a4717eb2ULL, i0, b1);
+}
+inline int _0x3E0305B7E716C140(int i0, bool b1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3e0305b7e716c140ULL, i0, b1, b2);
+}
+inline void _0x4216A58F72734BD2(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4216a58f72734bd2ULL, f0);
+}
+inline void _0x444E2D56C3138C38(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x444e2d56c3138c38ULL, entity0, b1);
+}
+inline void _0x453A5B27FB788D81() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x453a5b27fb788d81ULL);
+}
+inline bool _0x45A95ACAA3489E76(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x45a95acaa3489e76ULL, i0, i1);
+}
+inline void _0x4867B623E50FD1C3(Base::Vector3 vec0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4867b623e50fd1c3ULL, vec0, f1);
+}
+inline void _0x4A6560C618A11572(Base::Entity entity0, Base::Vector3 vec1, bool b2, float f3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4a6560c618a11572ULL, entity0, vec1, b2, f3, b4);
+}
+inline void _0x4B19141A09177B76(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4b19141a09177b76ULL, entity0, b1);
+}
+inline void _0x56DA22EEE710CD38(Base::Vector3 vec0, Base::Vector3 vec1, float f2, float f3, float f4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x56da22eee710cd38ULL, vec0, vec1, f2, f3, f4, f5);
+}
+inline bool _0x57CF6D095691C719(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x57cf6d095691c719ULL, any0);
+}
+inline void _0x581750061E0C2116(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x581750061e0c2116ULL, i0, i1);
+}
+inline void _0x5AABB75840D3E886(int i0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, int i5, bool b6, bool b7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5aabb75840d3e886ULL, i0, any1, any2, any3, any4, i5, b6, b7);
+}
+inline float _0x60C3ABAF41CD75E1() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x60c3abaf41cd75e1ULL);
+}
+inline void _0x664F7B66A047DC8C(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x664f7b66a047dc8cULL, entity0);
+}
+inline bool _0x6D8EA72D59D06D57(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6d8ea72d59d06d57ULL, i0, i1, any2);
+}
+inline void _0x6EE1E720B7892B16(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6ee1e720b7892b16ULL, i0, b1);
+}
+inline void _0x77949F0967B23000(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x77949f0967b23000ULL, i0, i1);
+}
+inline void _0x7DFC3475D2052D4E(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7dfc3475d2052d4eULL, i0, i1, i2);
+}
+inline void _0x83CD1CF74C1DBDBA(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x83cd1cf74c1dbdbaULL, i0, i1);
+}
+inline int _0x89076BDD80270C41(int i0, Base::Vector3 vec1, float f2, float f3, float f4, float f5, float f6, float f7, float f8, Base::Vector3 vec9, float f10, float f11, bool b12, int i13, int i14) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x89076bdd80270c41ULL, i0, vec1, f2, f3, f4, f5, f6, f7, f8, vec9, f10, f11, b12, i13, i14);
+}
+inline void _0x8B744E64C8395EDC(std::uint32_t hash0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8b744e64c8395edcULL, hash0, b1);
+}
+inline void _0x8D895E22CC55EBB1(Base::Entity entity0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d895e22cc55ebb1ULL, entity0, any1);
+}
+inline int _0x8F3A432BAA08CFCE(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8f3a432baa08cfceULL, any0);
+}
+inline bool _0x918BC0E7BB2C0EA6(Base::Entity entity0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x918bc0e7bb2c0ea6ULL, entity0, f1);
+}
+inline float _0xA1522E40CA1C2973() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xa1522e40ca1c2973ULL);
+}
+inline void _0xA199544B1C8095C8(Base::Any any0, Base::Vector3 vec1, Base::Vector3 vec2, float f3, float f4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa199544b1c8095c8ULL, any0, vec1, vec2, f3, f4, f5);
+}
+inline int _0xA465BA109B2A16B7(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa465ba109b2a16b7ULL, i0, i1);
+}
+inline void _0xA639BE0BAF3CDDB1(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa639be0baf3cddb1ULL, ref0);
+}
+inline void _0xA88D9297C4D9358E(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa88d9297c4d9358eULL, i0, i1);
+}
+inline bool _0xAC2DB18EE255D205(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xac2db18ee255d205ULL, i0);
+}
+inline void _0xAF4381759A6B481F(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaf4381759a6b481fULL, ped0);
+}
+inline void _0xB1E7B22CB8441C23(int i0, bool b1, bool b2, Base::Entity entity3, int i4, Base::Any any5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb1e7b22cb8441c23ULL, i0, b1, b2, entity3, i4, any5);
+}
+inline void _0xB6FE1171701C7161(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb6fe1171701c7161ULL, i0);
+}
+inline void _0xBA025254EF860BBA(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba025254ef860bbaULL, i0, i1, b2);
+}
+inline void _0xBA22CF0CD6185A91(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba22cf0cd6185a91ULL, i0, i1);
+}
+inline void _0xC1757ADC574E9000() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc1757adc574e9000ULL);
+}
+inline void _0xC46319F18F5AA1F3(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc46319f18f5aa1f3ULL, i0);
+}
+inline void _0xC98DB4FF5D1D01DF(Base::Entity entity0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc98db4ff5d1d01dfULL, entity0, any1, b2);
+}
+inline void _0xC9A1158E603136A2(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc9a1158e603136a2ULL, b0);
+}
+inline void _0xCA1DD9726ADFE8A4(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xca1dd9726adfe8a4ULL, ped0, b1);
+}
+inline void _0xCA831A2D6C5430B0(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xca831a2d6c5430b0ULL, entity0, b1);
+}
+inline void _0xDDEAD1843B42BA2C(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xddead1843b42ba2cULL, i0, i1);
+}
+inline void _0xDF6B189FEBC2F881(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdf6b189febc2f881ULL, i0);
+}
+inline void _0xE2BC8358B4D4E576(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe2bc8358b4d4e576ULL, f0);
+}
+inline void _0xE2FA57BA011ABD92(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe2fa57ba011abd92ULL, b0);
+}
+inline void _0xE6A2A7B65BB06E72(Base::Entity entity0, int i1, bool b2, int i3, int i4, int i5, int i6, int i7, int i8, int i9, int i10) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe6a2a7b65bb06e72ULL, entity0, i1, b2, i3, i4, i5, i6, i7, i8, i9, i10);
+}
+inline Base::Entity _0xEA6B439C08E995B1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xea6b439c08e995b1ULL, i0);
+}
+inline void _0xEB4BDA9D2F48B992(float f0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeb4bda9d2f48b992ULL, f0, f1, f2);
+}
+inline void _0xF109D710F4ED27E7(Base::Entity entity0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf109d710f4ed27e7ULL, entity0, i1, i2);
+}
+inline int _0xF64ADA162607BAAB(int i0, Base::Vector3 vec1, float f2, float f3, float f4, float f5, float f6, float f7, float f8, Base::Vector3 vec9, float f10, int i11, int i12) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf64ada162607baabULL, i0, vec1, f2, f3, f4, f5, f6, f7, f8, vec9, f10, i11, i12);
+}
+inline void _0xF87ECCFCBCE9C5B7(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf87eccfcbce9c5b7ULL, i0);
+}
+inline Base::Entity _0xF9190E61D22BD052(Base::Entity entity0, bool b1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xf9190e61d22bd052ULL, entity0, b1, b2);
+}
+inline void _0xFA642BD906057434(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfa642bd906057434ULL, i0, i1);
+}
 } // namespace GRAPHICS
 
 namespace HUD {
@@ -1745,6 +3218,44 @@ inline void _UI_PROMPT_SET_URGENT_PULSING_ENABLED(int p0, bool p1) noexcept {
 inline void _UI_PROMPT_SET_VISIBLE(int p0, bool p1) noexcept {
   Base::NativeInvoker::Invoke<void>(0x21f8a118edea533ULL, p0, p1);
 }
+
+inline void OPEN_REPORTUGC_MENU() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x450048896acc781dULL);
+}
+
+inline void _0x1B95E258670B3C14(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1b95e258670b3c14ULL, b0);
+}
+inline void _0x2DC925CBECF754D5(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2dc925cbecf754d5ULL, i0, entity1);
+}
+inline int _0x3CC4FD795B03AF0A(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3cc4fd795b03af0aULL, ped0);
+}
+inline void _0x5A802FD298FC7A2C(int i0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a802fd298fc7a2cULL, i0, i1, i2, i3);
+}
+inline bool _0xB4FE99E6417FB9C0(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb4fe99e6417fb9c0ULL, i0, b1);
+}
+inline bool _0xC0DFB7B3685F237B(Base::Ped ped0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc0dfb7b3685f237bULL, ped0, ref1);
+}
+inline void _0xC153EA3E71DE8BD8(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc153ea3e71de8bd8ULL, b0);
+}
+inline int _0xC6FC12853E50A12C(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc6fc12853e50a12cULL, vehicle0);
+}
+inline void _0xD914996C71387FF6(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd914996c71387ff6ULL, i0, hash1);
+}
+inline void _0xEA9D86AA43C6E811(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xea9d86aa43c6e811ULL, ped0, i1);
+}
+inline void _0xF55FE44ED5868091(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf55fe44ed5868091ULL, f0);
+}
 } // namespace HUD
 
 namespace IK {
@@ -1829,6 +3340,26 @@ inline void UNPIN_INTERIOR(int p0) noexcept {
 }
 inline bool _IS_INTERIOR_ENTITY_SET_VALID(int p0, int p1) noexcept {
   return Base::NativeInvoker::Invoke<bool>(0x8ef037d92a900e8fULL, p0, p1);
+}
+
+inline bool IS_INTERIOR_SCENE(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaf04efe13f20e9e6ULL, ped0);
+}
+
+inline Base::Entity _0x6C2584EC05513F56(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x6c2584ec05513f56ULL, i0, any1);
+}
+inline int _0xABBC7BD3B2060572(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xabbc7bd3b2060572ULL, ref0);
+}
+inline Base::Entity _0xB5AD4707FB5E74A2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xb5ad4707fb5e74a2ULL, i0);
+}
+inline bool _0xE06C2F161AC98A65(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe06c2f161ac98a65ULL, i0, any1);
+}
+inline int _0xF2EDD71C5A9AE9B1() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf2edd71c5a9ae9b1ULL);
 }
 } // namespace INTERIOR
 
@@ -1923,6 +3454,22 @@ inline bool _INVENTORY_USE_MISSION_INVENTORY(bool p0, Base::Any p1,
 inline void _SET_ITEM_PROMPT_INFO_REQUEST(Base::Entity p0,
                                           Base::Any p1) noexcept {
   Base::NativeInvoker::Invoke<void>(0xcaf09bec02be2e2bULL, p0, p1);
+}
+
+inline int _0x370F26D5ED02CF31(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x370f26d5ed02cf31ULL, i0, i1);
+}
+inline int _0x406BB357E4B54984(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x406bb357e4b54984ULL, object0);
+}
+inline int _0x8F1FD60C134D4A0C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8f1fd60c134d4a0cULL, i0);
+}
+inline bool _0x966C9177B27F5C85(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x966c9177b27f5c85ULL, i0);
+}
+inline int _0xE4281958371DFEEC(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe4281958371dfeecULL, vehicle0);
 }
 } // namespace INVENTORY
 
@@ -2092,6 +3639,58 @@ inline int _ITEMDATABASE_LOCALIZATION_GET_VALUE(int p0, int p1, int p2,
 }
 inline bool _ITEMDATABASE_RELEASE_ITEM_COLLECTION(int p0) noexcept {
   return Base::NativeInvoker::Invoke<bool>(0x56cc52134484912ULL, p0);
+}
+
+inline std::uint32_t _0x007D089A5F4A8CBA(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x007d089a5f4a8cbaULL, i0, i1);
+}
+inline int _0x0EDEAC7A7A8ED961(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0edeac7a7a8ed961ULL, i0, i1);
+}
+inline bool _0x3E2BAA92DAD86190(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3e2baa92dad86190ULL, i0, i1);
+}
+inline bool _0x3FBA615FA8BDD24A(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3fba615fa8bdd24aULL, i0, any1, i2);
+}
+inline bool _0x47B8464CA68E127D(std::uint32_t hash0, Base::Any* ref1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x47b8464ca68e127dULL, hash0, ref1, i2);
+}
+inline Base::Entity _0x5A40EA054C33F259(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x5a40ea054c33f259ULL, i0, i1, i2);
+}
+inline bool _0x8BFBFDE2CEE11699(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8bfbfde2cee11699ULL, i0, any1, i2);
+}
+inline int _0x8F4C0D000EAB7E44(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8f4c0d000eab7e44ULL, i0, i1, i2);
+}
+inline bool _0xA3D6688E35566E81(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa3d6688e35566e81ULL, i0, i1, any2, i3);
+}
+inline bool _0xA5E78ACDE0708B78(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa5e78acde0708b78ULL, i0, any1, i2);
+}
+inline std::uint32_t _0xCBAAABFE40F0766F(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xcbaaabfe40f0766fULL, i0, i1);
+}
+inline bool _0xCD3C022E858E82B5(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcd3c022e858e82b5ULL, i0, any1, i2);
+}
+inline Base::Entity _0xD6970931B37304B3(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xd6970931b37304b3ULL, i0, any1, i2);
+}
+inline bool _0xD69755B93B2427DE(std::uint32_t hash0, int i1, Base::Any any2, int i3, int i4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd69755b93b2427deULL, hash0, i1, any2, i3, i4, i5);
+}
+inline bool _0xF1F90ECDD790EABF(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf1f90ecdd790eabfULL, i0, i1, any2, i3);
+}
+inline bool _0xF84A314BE7F31CCE(int i0, Base::Any* ref1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf84a314be7f31cceULL, i0, ref1, i2);
+}
+inline Base::Any _0xFFE079C8E451C6C2(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xffe079c8e451c6c2ULL, i0, any1, i2);
 }
 } // namespace ITEMDATABASE
 
@@ -2288,6 +3887,29 @@ inline void _SET_PAUSEMAP_COORDS_WITH_RADIUS(Base::Vector3 p0, float p1,
 inline void _TRIGGER_SONAR_BLIP_ON_ENTITY(Base::Any p0, Base::Entity p1,
                                           Base::Any p2) noexcept {
   Base::NativeInvoker::Invoke<void>(0x5a3b2836f385dd76ULL, p0, p1, p2);
+}
+
+inline int BLIP_ADD_FOR_RADIUS(std::uint32_t blipHash, Base::Vector3 coords, float radius, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x15c345efbc2ed6f4ULL, blipHash, coords, radius, b3);
+}
+
+inline bool _0x054A6C54798FC8A8(int i0, bool b1, Base::Vector3 vec2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x054a6c54798fc8a8ULL, i0, b1, vec2);
+}
+inline bool _0x432C7F795B63E048(int i0, bool b1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x432c7f795b63e048ULL, i0, b1, b2);
+}
+inline int _0x5733B712B1BCAFC1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5733b712b1bcafc1ULL, i0);
+}
+inline bool _0xB8122E322D15FD34(int i0, bool b1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb8122e322d15fd34ULL, i0, b1, i2);
+}
+inline int _0xBC36B10812F5D5B8(std::uint32_t hash0, int i1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xbc36b10812f5d5b8ULL, hash0, i1, b2, b3);
+}
+inline int _0xD25677C4A0CFEB4F(int i0, int i1, Base::Vector3 vec2, bool b3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd25677c4a0cfeb4fULL, i0, i1, vec2, b3, b4);
 }
 } // namespace MAP
 
@@ -2535,6 +4157,350 @@ inline bool _SHOULD_USE_METRIC_TEMPERATURE() noexcept {
 inline bool _SHOULD_USE_METRIC_WEIGHT() noexcept {
   return Base::NativeInvoker::Invoke<bool>(0x1247a15d70dbea80ULL);
 }
+
+inline void CLEAR_SCENARIO_SPAWN_HISTORY() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x06f0f25ce8aa699aULL);
+}
+inline float GET_CITY_DENSITY() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x026ae368712401daULL);
+}
+inline std::uint32_t GET_HASH_KEY(const char* string) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x36d40bf6d8ea1b16ULL, string);
+}
+inline bool GET_PROJECTILE_OF_PROJECTILE_TYPE_WITHIN_DISTANCE(Base::Ped ped, std::uint32_t weaponHash, float distance, Base::Vector3* outCoords, Base::Any* outProjectile, bool p5, bool mustBeOwnedByThisPed) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9efa59526a876795ULL, ped, weaponHash, distance, outCoords, outProjectile, p5, mustBeOwnedByThisPed);
+}
+inline void SET_GRAVITY_LEVEL(int level) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x469b4d7149a5cd26ULL, level);
+}
+inline void SET_MISSION_FLAG(bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa57d0a7c46c570f5ULL, toggle);
+}
+inline void SET_STUNT_JUMPS_CAN_TRIGGER(bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x58b086dfd377a745ULL, toggle);
+}
+inline void SET_WIND_DIRECTION(float direction) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa0a82dd5d52bbf6eULL, direction);
+}
+inline bool SHOULD_USE_METRIC_MEASUREMENTS() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfcb571b66b36854dULL);
+}
+inline void WATER_OVERRIDE_SET_STRENGTH(float strength) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4d39395f74fbe457ULL, strength);
+}
+
+inline int _0x03EA8FCE23FA8479() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x03ea8fce23fa8479ULL);
+}
+inline void _0x058300C864B3A9B4(int i0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x058300c864b3a9b4ULL, i0, f1, b2);
+}
+inline int _0x06453B8AE7AE3E39(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x06453b8ae7ae3e39ULL, i0, i1, any2);
+}
+inline void _0x075570F6E288FDC5(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x075570f6e288fdc5ULL, i0);
+}
+inline void _0x0A448C7BE12A8065(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0a448c7be12a8065ULL, ref0);
+}
+inline std::uint32_t _0x0ACC0AA2A49B0ABF(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0acc0aa2a49b0abfULL, i0, i1);
+}
+inline int _0x0E21C2761D0FB0EB(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0e21c2761d0fb0ebULL, hash0, i1);
+}
+inline int _0x128B4AF1E366DE4D() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x128b4af1e366de4dULL);
+}
+inline void _0x1911CB718B03970E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1911cb718b03970eULL, i0);
+}
+inline void _0x1B2FD25990E7ED74(Base::Any any0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1b2fd25990e7ed74ULL, any0, any1, b2);
+}
+inline void _0x1DB7C07A600EA75A(float f0, Base::Any* ref1, Base::Any* ref2, Base::Vector3* outVec3, Base::Entity entity4, bool b5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1db7c07a600ea75aULL, f0, ref1, ref2, outVec3, entity4, b5);
+}
+inline Base::Any _0x21657BA953693A3B(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x21657ba953693a3bULL, ped0);
+}
+inline void _0x21BDB85D84375015(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x21bdb85d84375015ULL, i0, b1);
+}
+inline bool _0x2241C9B6F0DCF21F(Base::Ped ped0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2241c9b6f0dcf21fULL, ped0, i1, b2);
+}
+inline bool _0x279EBA5C6B88DD2F(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x279eba5c6b88dd2fULL, i0, any1, i2);
+}
+inline int _0x285428D440A82814(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x285428d440a82814ULL, i0, hash1);
+}
+inline void _0x297621194AA4E314(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x297621194aa4e314ULL, i0);
+}
+inline bool _0x2CCF466CEB1A1080(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2ccf466ceb1a1080ULL, i0, b1);
+}
+inline int _0x2E89A454BD6A8373(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, bool b5, bool b6) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2e89a454bd6a8373ULL, any0, any1, any2, any3, any4, b5, b6);
+}
+inline int _0x336FF3B161B9577A(Base::Ped ped0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x336ff3b161b9577aULL, ped0, i1, b2);
+}
+inline Base::Any _0x38363B4EA1F48A64() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x38363b4ea1f48a64ULL);
+}
+inline bool _0x3E3C457F9E0D201B(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3e3c457f9e0d201bULL, i0, i1, any2);
+}
+inline bool _0x40221393C9671267() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x40221393c9671267ULL);
+}
+inline int _0x428C3B6501DBFE54(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x428c3b6501dbfe54ULL, i0);
+}
+inline bool _0x43D99B6876AB6B17(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x43d99b6876ab6b17ULL, ped0);
+}
+inline bool _0x445E49C55E96BD9E(int i0, Base::Any any1, Base::Ped ped2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x445e49c55e96bd9eULL, i0, any1, ped2, i3);
+}
+inline float _0x5071F60BB354A77E(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x5071f60bb354a77eULL, i0, b1);
+}
+inline int _0x51BF6DDF6E7237B1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x51bf6ddf6e7237b1ULL, i0);
+}
+inline bool _0x53E6F24E5FE3AEE7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x53e6f24e5fe3aee7ULL, i0);
+}
+inline float _0x549A950E5103428F(float f0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x549a950e5103428fULL, f0);
+}
+inline int _0x55DF89ED587EA8DF(Base::Vector3 vec0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x55df89ed587ea8dfULL, vec0, f1);
+}
+inline Base::Any _0x5B18E7A46F12F62E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x5b18e7a46f12f62eULL, i0);
+}
+inline void _0x5DEA1F1A979DE4FB(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5dea1f1a979de4fbULL, i0, i1, i2);
+}
+inline void _0x670513015E5CCC78(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x670513015e5ccc78ULL, f0);
+}
+inline void _0x69AA41189543AF68(Base::Ped ped0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x69aa41189543af68ULL, ped0, any1, b2);
+}
+inline int _0x6B56EBD5447CE98C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6b56ebd5447ce98cULL, i0);
+}
+inline int _0x6C2973E1EC132C3D(int i0, float f1, float f2, float f3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6c2973e1ec132c3dULL, i0, f1, f2, f3, any4);
+}
+inline std::uint32_t _0x6CD3654A4EA32D06(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x6cd3654a4ea32d06ULL, ped0);
+}
+inline void _0x6EB039853E3CE8B9(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6eb039853e3ce8b9ULL, i0, i1);
+}
+inline bool _0x702229C7017811F7(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x702229c7017811f7ULL, i0, any1);
+}
+inline bool _0x720E1FEEB8C2F549() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x720e1feeb8c2f549ULL);
+}
+inline bool _0x765C023CFD68C8C9(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x765c023cfd68c8c9ULL, i0, b1);
+}
+inline std::uint32_t _0x767DF28F7ACBEBBB(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x767df28f7acbebbbULL, i0, i1, i2);
+}
+inline bool _0x7753CBBD1F06EB8C(int i0, std::uint32_t hash1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7753cbbd1f06eb8cULL, i0, hash1, b2);
+}
+inline int _0x7E79460914D3E425(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x7e79460914d3e425ULL, str0);
+}
+inline bool _0x7F8ADB0301DBABC2(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7f8adb0301dbabc2ULL, i0, i1, any2);
+}
+inline void _0x81699B9B6375D40C(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x81699b9b6375d40cULL, ped0, i1);
+}
+inline void _0x83959D5574D7F0BE(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x83959d5574d7f0beULL, i0, b1);
+}
+inline std::uint32_t _0x8456A4A63BF91AF7(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x8456a4a63bf91af7ULL, i0, i1, any2);
+}
+inline std::uint32_t _0x8575899695989DB0(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x8575899695989db0ULL, i0, any1);
+}
+inline bool _0x8633229BB9084E2F() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8633229bb9084e2fULL);
+}
+inline Base::Any _0x8A7A172421D89484(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8a7a172421d89484ULL, i0, i1);
+}
+inline std::uint32_t _0x8BAC713CC3A0E4B8(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x8bac713cc3a0e4b8ULL, i0, i1);
+}
+inline Base::Any _0x953E3D745EBD5F97(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x953e3d745ebd5f97ULL, str0);
+}
+inline bool _0x95870E1A0ED5FA36() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x95870e1a0ed5fa36ULL);
+}
+inline void _0x9E1672BF38BA217A(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9e1672bf38ba217aULL, i0, i1);
+}
+inline int _0x9FB536C1F4096ED3(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9fb536c1f4096ed3ULL, i0, i1, ref2);
+}
+inline void _0xA117AF47CF2C2E11() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa117af47cf2c2e11ULL);
+}
+inline int _0xA1A61CD4B04C12D2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa1a61cd4b04c12d2ULL, i0);
+}
+inline void _0xA1AFF1EBFAAD1345(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa1aff1ebfaad1345ULL, i0, i1);
+}
+inline int _0xA830EBBC8EF3BBB2() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa830ebbc8ef3bbb2ULL);
+}
+inline int _0xABA6395F01117A29(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xaba6395f01117a29ULL, i0, i1);
+}
+inline void _0xAD8AF72A3A7F5A90(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xad8af72a3a7f5a90ULL, i0);
+}
+inline Base::Entity _0xAFA09F8BEEEE7FB7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xafa09f8beeee7fb7ULL, i0);
+}
+inline int _0xB26F723EC6E0F618(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xb26f723ec6e0f618ULL, i0);
+}
+inline void _0xB271E5BC174BBA1F(std::uint32_t hash0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb271e5bc174bba1fULL, hash0, f1, f2);
+}
+inline bool _0xB6A912351184D06A(std::uint32_t hash0, Base::Any* ref1, Base::Any* ref2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb6a912351184d06aULL, hash0, ref1, ref2, ref3);
+}
+inline void _0xB6D3463D3684A7C8(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb6d3463d3684a7c8ULL, ped0, b1);
+}
+inline Base::Any _0xB89BD7319094ADD8(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb89bd7319094add8ULL, str0);
+}
+inline std::uint32_t _0xB92F90AC7F21B6AD(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xb92f90ac7f21b6adULL, i0, i1);
+}
+inline void _0xB95D6C052D41C9D1(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb95d6c052d41c9d1ULL, f0);
+}
+inline Base::Entity _0xBD9503EBA72EEA97(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xbd9503eba72eea97ULL, i0);
+}
+inline void _0xBD98CF676638B3A1(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbd98cf676638b3a1ULL, b0);
+}
+inline void _0xC2F0F59F0FE34DE2(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc2f0f59f0fe34de2ULL, i0, b1);
+}
+inline void _0xC359E06DA2A87B62(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc359e06da2a87b62ULL, i0, i1);
+}
+inline std::uint32_t _0xC5DCDCD7FA57F0DE(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xc5dcdcd7fa57f0deULL, entity0);
+}
+inline int _0xC876053467457493(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc876053467457493ULL, ped0);
+}
+inline int _0xCFAA3941C99C273E(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xcfaa3941c99c273eULL, ref0);
+}
+inline float _0xD3772573BB676DDD(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xd3772573bb676dddULL, i0);
+}
+inline int _0xD4FA814DA5711897() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd4fa814da5711897ULL);
+}
+inline bool _0xD542F43AAF6245E2(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd542f43aaf6245e2ULL, i0, i1, ref2);
+}
+inline void _0xD5D7B19505934E00() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd5d7b19505934e00ULL);
+}
+inline void _0xD68498E65D4DEE16(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd68498e65d4dee16ULL, b0);
+}
+inline void _0xD7387DCE9FF752DA(Base::Any any0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd7387dce9ff752daULL, any0, any1, b2);
+}
+inline void _0xD83248EA117A958C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd83248ea117a958cULL, i0);
+}
+inline int _0xD8FB6FBC27A4DA76(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd8fb6fbc27a4da76ULL, i0, i1);
+}
+inline void _0xD92913E9176047D0(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd92913e9176047d0ULL, i0, b1);
+}
+inline float _0xDBF781FADEF18E60() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xdbf781fadef18e60ULL);
+}
+inline bool _0xDDDB538E4C474272() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdddb538e4c474272ULL);
+}
+inline void _0xDE3A98CC00C0AD3D(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xde3a98cc00c0ad3dULL, i0, b1);
+}
+inline void _0xDE5E897C76041647(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xde5e897c76041647ULL, ped0, b1);
+}
+inline Base::Any _0xE6F5EF355D60987E(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe6f5ef355d60987eULL, str0);
+}
+inline bool _0xE7622B4886266059(Base::Any any0, Base::Any* ref1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe7622b4886266059ULL, any0, ref1, ref2);
+}
+inline bool _0xE8D8030504D180D3(int i0, Base::Any any1, Base::Ped ped2, Base::Any any3, Base::Any any4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe8d8030504d180d3ULL, i0, any1, ped2, any3, any4, i5);
+}
+inline Base::Any _0xE981890A1D04A3A6(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe981890a1d04a3a6ULL, i0, i1);
+}
+inline void _0xE9A47BB4FEA07BFB(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe9a47bb4fea07bfbULL, f0);
+}
+inline Base::Any _0xEC3033DE5262205E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xec3033de5262205eULL, i0);
+}
+inline void _0xF0906FD6CFF109C4(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf0906fd6cff109c4ULL, i0);
+}
+inline void _0xF1DA91BC5BD3E664(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf1da91bc5bd3e664ULL, i0, i1, b2);
+}
+inline void _0xF33E27C8D1F03DC0(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf33e27c8d1f03dc0ULL, i0, i1, i2);
+}
+inline bool _0xF58B6C49DED21EFB(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf58b6c49ded21efbULL, i0, ref1);
+}
+inline void _0xF7A9FC33FE08B0FA(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf7a9fc33fe08b0faULL, i0, b1);
+}
+inline Base::Any _0xFE58E801D3E689E1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xfe58e801d3e689e1ULL, i0);
+}
+inline void _0xFF6F18C5F9E9CDA0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xff6f18c5f9e9cda0ULL, i0);
+}
 } // namespace MISC
 
 namespace NETWORK {
@@ -2665,6 +4631,134 @@ inline void _NETWORK_RESURRECT_LOCAL_PLAYER_2(
 inline void _NETWORK_SPAWN_CONFIG_SET_LEVEL_WATER_DEPTH(int p0) noexcept {
   Base::NativeInvoker::Invoke<void>(0x6eefbf06423398e4ULL, p0);
 }
+
+inline void RELEASE_ALL_COMMERCE_ITEM_IMAGES() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b9ddc114b38f026ULL);
+}
+
+inline void _0x0434E92F06C192B2(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0434e92f06c192b2ULL, f0);
+}
+inline void _0x075D4E7737AA2C14() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x075d4e7737aa2c14ULL);
+}
+inline void _0x07B414C1EA578383(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x07b414c1ea578383ULL, b0);
+}
+inline void _0x086F87AEE620131E(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x086f87aee620131eULL, any0);
+}
+inline void _0x110CC45544E1373D(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x110cc45544e1373dULL, entity0);
+}
+inline void _0x12B59CE98E74147F(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x12b59ce98e74147fULL, any0);
+}
+inline void _0x16F673F7EF8D8444(const char* str0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x16f673f7ef8d8444ULL, str0, any1);
+}
+inline bool _0x1BBE0783347BF462() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1bbe0783347bf462ULL);
+}
+inline void _0x2B84C7B230DC54A4(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2b84c7b230dc54a4ULL, vehicle0);
+}
+inline void _0x2C2F8EDD73C80E8F(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2c2f8edd73c80e8fULL, f0);
+}
+inline int _0x3BCD389ECE902BE9() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3bcd389ece902be9ULL);
+}
+inline void _0x3F5312683BF8A426(Base::Any any0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3f5312683bf8a426ULL, any0, any1);
+}
+inline bool _0x528F0329465B2DE0(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x528f0329465b2de0ULL, i0);
+}
+inline void _0x5A73D8FC1A9CBB6E(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a73d8fc1a9cbb6eULL, f0);
+}
+inline bool _0x5FC24D5E36ADEC2C(bool b0, Base::Any* ref1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5fc24d5e36adec2cULL, b0, ref1, i2);
+}
+inline int _0x68F3A3FA45CE9514() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x68f3a3fa45ce9514ULL);
+}
+inline void _0x6C9D7ED984C00D2E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6c9d7ed984c00d2eULL, i0);
+}
+inline int _0x72C7F66A4407ABB9(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x72c7f66a4407abb9ULL, i0);
+}
+inline std::uint32_t _0x7CA254F9DFD62ED1(Base::Any any0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x7ca254f9dfd62ed1ULL, any0, b1);
+}
+inline void _0x80B8CBB6ACCA7A53(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x80b8cbb6acca7a53ULL, i0);
+}
+inline void _0x865ECCD833FB256E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x865eccd833fb256eULL, i0);
+}
+inline int _0x8DA7CBB0391AC350(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8da7cbb0391ac350ULL, i0);
+}
+inline void _0x948D6884F406F344() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x948d6884f406f344ULL);
+}
+inline std::uint32_t _0x98DD817C6CDB3EDC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x98dd817c6cdb3edcULL, i0);
+}
+inline void _0x9949A125D979426A(Base::Vector3 vec0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9949a125d979426aULL, vec0);
+}
+inline float _0xA080DE528DD57632(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xa080de528dd57632ULL, object0);
+}
+inline void _0xB156FF787B8057AC(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb156ff787b8057acULL, any0);
+}
+inline void _0xB29ADB63B686DF13(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb29adb63b686df13ULL, i0, i1, f2);
+}
+inline void _0xB84489C0821288C7(Base::Any any0, Base::Any any1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb84489c0821288c7ULL, any0, any1, any2);
+}
+inline void _0xC0451B94F722C6BE(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc0451b94f722c6beULL, i0, i1);
+}
+inline void _0xC40F157BEC0A6D03(int i0, bool b1, float f2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc40f157bec0a6d03ULL, i0, b1, f2, i3, i4);
+}
+inline void _0xE0ACE4E7BFA22104(int i0, bool b1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe0ace4e7bfa22104ULL, i0, b1, i2, i3);
+}
+inline bool _0xE3A87DD4FB9152ED(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe3a87dd4fb9152edULL, i0, ref1);
+}
+inline int _0xE469432E8083F500(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe469432e8083f500ULL, any0, any1);
+}
+inline void _0xE7D5CA98441B87C8(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe7d5ca98441b87c8ULL, f0);
+}
+inline bool _0xEADE61AC0844F396(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xeade61ac0844f396ULL, i0);
+}
+inline void _0xF0DFFDE059C1B0FA() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf0dffde059c1b0faULL);
+}
+inline void _0xF790D5CA9BC464E8(Base::Entity entity0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf790d5ca9bc464e8ULL, entity0, f1, f2);
+}
+inline bool _0xF97551FBB528A0AE(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf97551fbb528a0aeULL, i0, ref1);
+}
+inline int _0xFABC43C22287F902() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfabc43c22287f902ULL);
+}
+inline void _0xFCD1F30D09AB4611(int i0, int i1, Base::Vector3* outVec2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfcd1f30d09ab4611ULL, i0, i1, outVec2);
+}
 } // namespace NETWORK
 
 namespace OBJECT {
@@ -2678,8 +4772,7 @@ inline void BREAK_ALL_OBJECT_FRAGMENT_BONES(Base::Object p0) noexcept {
 inline Base::Entity CREATE_PICKUP(int p0, Base::Entity p1, int p2, int p3,
                                   int p4, Base::Any p5, int p6, float p7,
                                   Base::Entity p8, int p9) noexcept {
-  return Base::NativeInvoker::Invoke<Base::Entity>(
-      0xc22a05a7045f73afULL, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9);
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xc22a05a7045f73afULL, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9);
 }
 inline void DELETE_OBJECT(Base::Any p0) noexcept {
   Base::NativeInvoker::Invoke<void>(0x78dd3d9c6ce6ebd9ULL, p0);
@@ -2812,6 +4905,206 @@ inline void _SET_OBJECT_KICKABLE(Base::Object p0, bool p1) noexcept {
 inline void _SET_OBJECT_TARGETTABLE_FOCUS(Base::Object p0, bool p1,
                                           bool p2) noexcept {
   Base::NativeInvoker::Invoke<void>(0xb8e55f715dd8ed17ULL, p0, p1, p2);
+}
+
+inline int GET_OBJECT_TINT_INDEX(Base::Object object) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x04745bdc452b1af1ULL, object);
+}
+inline void HIDE_PORTABLE_PICKUP_WHEN_DETACHED(Base::Object pickupObject, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x832176ef02c98921ULL, pickupObject, toggle);
+}
+inline void REMOVE_OBJECT_HIGH_DETAIL_MODEL(Base::Any object) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9c50ea5369f459d8ULL, object);
+}
+inline void SET_OBJECT_GLOW_IN_SAME_TEAM(Base::Object pickup, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9cd391093154ab0bULL, pickup, f1);
+}
+inline void SET_OBJECT_SPEED_BOOST_AMOUNT(Base::Object object, bool p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x59989637210610e8ULL, object, p1);
+}
+inline Base::Any VI_CREATE_OBJECT_ASYNC(Base::Any any0, Base::Vector3 vec1, bool b2, bool b3, Base::Any any4, bool b5, bool b6, int i7, Base::Any any8, int i9) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb5d931480f975ee7ULL, any0, vec1, b2, b3, any4, b5, b6, i7, any8, i9);
+}
+
+inline void _0x022B466821EE9130(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x022b466821ee9130ULL, entity0, b1);
+}
+inline bool _0x025CAFF2ACF09065(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x025caff2acf09065ULL, object0);
+}
+inline bool _0x0BEF5D03B6EBC651(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0bef5d03b6ebc651ULL, object0);
+}
+inline std::uint32_t _0x0C0E746EFC703F7D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0c0e746efc703f7dULL, i0);
+}
+inline void _0x0FF370C83441E757(Base::Object object0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0ff370c83441e757ULL, object0, b1);
+}
+inline int _0x19A0C5033BDC7EBE(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x19a0c5033bdc7ebeULL, ped0);
+}
+inline void _0x1CA2A6463CAA602A(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1ca2a6463caa602aULL, entity0, b1);
+}
+inline void _0x214E627E7B9B21F8(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x214e627e7b9b21f8ULL, b0);
+}
+inline int _0x24F3F576C9731D15(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x24f3f576c9731d15ULL, ref0);
+}
+inline void _0x263424AFBCBFBE12(Base::Object object0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x263424afbcbfbe12ULL, object0, b1);
+}
+inline void _0x26EA3D1B72750F90(Base::Entity entity0, Base::Any any1, Base::Any any2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x26ea3d1b72750f90ULL, entity0, any1, any2, b3);
+}
+inline bool _0x296D6A052E6AD739(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x296d6a052e6ad739ULL, entity0);
+}
+inline void _0x2B4E089BA69A7F64(Base::Object object0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2b4e089ba69a7f64ULL, object0, b1);
+}
+inline void _0x2C0B666F97C78603(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2c0b666f97c78603ULL, hash0);
+}
+inline void _0x2C5AF4C43264E58B(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2c5af4c43264e58bULL, entity0, b1);
+}
+inline bool _0x30B517F0D9A361B2(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x30b517f0d9a361b2ULL, entity0, b1);
+}
+inline void _0x37FAB8C8CE7F39E4(Base::Object object0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x37fab8c8ce7f39e4ULL, object0);
+}
+inline void _0x3A5FF20611E0852E(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a5ff20611e0852eULL, entity0, i1);
+}
+inline void _0x3A790A69AA5B1055(std::uint32_t hash0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a790a69aa5b1055ULL, hash0, ref1);
+}
+inline void _0x3C83482294263CEA(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3c83482294263ceaULL, entity0, i1);
+}
+inline void _0x424FA48F4E6D5D82(std::uint32_t hash0, Base::Entity entity1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x424fa48f4e6d5d82ULL, hash0, entity1, ref2);
+}
+inline bool _0x47A38E27535068A9(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x47a38e27535068a9ULL, object0);
+}
+inline void _0x48F4E68CB83A49BF(Base::Entity entity0, bool b1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x48f4e68cb83a49bfULL, entity0, b1, i2);
+}
+inline bool _0x5A8349804CB73DEB(int i0, int i1, Base::Any any2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5a8349804cb73debULL, i0, i1, any2, b3);
+}
+inline void _0x5E4DAB1B523144E7(Base::Object object0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5e4dab1b523144e7ULL, object0, f1);
+}
+inline bool _0x62A9BE8131B3751D() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x62a9be8131b3751dULL);
+}
+inline void _0x63F2CFDEDA1DC8D3(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x63f2cfdeda1dc8d3ULL, ped0);
+}
+inline bool _0x6AA98A5ECE88B9C7() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6aa98a5ece88b9c7ULL);
+}
+inline void _0x6CAF7C79B4758F44(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6caf7c79b4758f44ULL, entity0, b1);
+}
+inline std::uint32_t _0x6EDBDCC629CCFFFE(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x6edbdcc629ccfffeULL, i0);
+}
+inline void _0x72B6A7519D066200(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x72b6a7519d066200ULL, entity0, b1);
+}
+inline bool _0x73F81ED2B2C0D074(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x73f81ed2b2c0d074ULL, entity0);
+}
+inline void _0x76F4E17736ADDD93(Base::Entity entity0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x76f4e17736addd93ULL, entity0, i1, i2, i3);
+}
+inline void _0x78CF3C612952D30F(Base::Entity entity0, bool b1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x78cf3c612952d30fULL, entity0, b1, b2, b3);
+}
+inline void _0x7ACB8F8EAA69A1D7() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7acb8f8eaa69a1d7ULL);
+}
+inline int _0x82ED7FBC8826B3C3(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x82ed7fbc8826b3c3ULL, ped0);
+}
+inline void _0x86136ED3E98E15B0(Base::Object object0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x86136ed3e98e15b0ULL, object0, b1);
+}
+inline bool _0x8E1A2837A38068D9(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8e1a2837a38068d9ULL, i0, i1);
+}
+inline void _0x90BBF18029130F9D(Base::Ped ped0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x90bbf18029130f9dULL, ped0, b1, b2);
+}
+inline void _0x942DD628601D9452() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x942dd628601d9452ULL);
+}
+inline int _0x94DEE5E8B9DAF941(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x94dee5e8b9daf941ULL, ped0);
+}
+inline void _0x95B2FC8B4221753B(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x95b2fc8b4221753bULL, entity0, i1);
+}
+inline void _0x95D8CC32BFAFCE0B(Base::Entity entity0, int i1, int i2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x95d8cc32bfafce0bULL, entity0, i1, i2, f3);
+}
+inline bool _0x99AA091336E23A77(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x99aa091336e23a77ULL, entity0);
+}
+inline void _0x9EA506425251CEF5(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9ea506425251cef5ULL, entity0, b1);
+}
+inline bool _0x9F27FDEB59666A81(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9f27fdeb59666a81ULL, i0);
+}
+inline bool _0xA1ECCE88F4CC110F(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa1ecce88f4cc110fULL, entity0);
+}
+inline void _0xA22ED4904073E43C(std::uint32_t hash0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa22ed4904073e43cULL, hash0, b1);
+}
+inline void _0xADD7D9C0205EDC80(Base::Object object0, Base::Ped ped1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xadd7d9c0205edc80ULL, object0, ped1);
+}
+inline void _0xC3144654613674A9(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc3144654613674a9ULL, b0);
+}
+inline void _0xC324BB1B5ACEEFBB(int i0, int i1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc324bb1b5aceefbbULL, i0, i1, any2);
+}
+inline void _0xCC3E4B57B7CE42AB(Base::Object object0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcc3e4b57b7ce42abULL, object0, f1);
+}
+inline bool _0xD6344483D0CD661B(Base::Object object0, float f1, float f2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd6344483d0cd661bULL, object0, f1, f2, b3);
+}
+inline bool _0xE2EB7E2EB1B8BA6C(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe2eb7e2eb1b8ba6cULL, ped0);
+}
+inline int _0xED5232186B69FB6C(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xed5232186b69fb6cULL, ped0);
+}
+inline std::uint32_t _0xF136C94E1547734E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xf136c94e1547734eULL, i0);
+}
+inline void _0xF96D5A8E41EFEA9D(Base::Entity entity0, int i1, int i2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf96d5a8e41efea9dULL, entity0, i1, i2, b3);
+}
+inline void _0xFB2F78A04FC0C8EE(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfb2f78a04fc0c8eeULL, ped0, i1);
+}
+inline bool _0xFC9F28BE7220A67E(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfc9f28be7220a67eULL, object0);
+}
+inline Base::Vector3 _0xFD99EB6F2171EFEA(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xfd99eb6f2171efeaULL, vec0, vec1, vec2);
 }
 } // namespace OBJECT
 
@@ -3022,6 +5315,101 @@ inline void _SIMULATED_ROUTE_DELETE(int p0) noexcept {
 }
 inline bool _SIMULATED_ROUTE_EXISTS(int p0) noexcept {
   return Base::NativeInvoker::Invoke<bool>(0x7280a1f49a57e694ULL, p0);
+}
+
+inline void ADD_NAVMESH_REQUIRED_REGION(float x, float y, float radius) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3c5403f730dec5a0ULL, x, y, radius);
+}
+inline bool GET_VEHICLE_NODE_IS_GPS_ALLOWED(int nodeID) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb3a68b1c60fdf6f6ULL, nodeID);
+}
+inline bool GET_VEHICLE_NODE_PROPERTIES(Base::Vector3 coords, int* density, int* flags) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x578efcbca05a775eULL, coords, density, flags);
+}
+inline float SIMULATED_ROUTE_GET_ETA(int p0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x6111fbb121476ee9ULL, p0);
+}
+
+inline int _0x0DA33E45F301059F() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0da33e45f301059fULL);
+}
+inline int _0x1460DCEE7DFF25A3(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1460dcee7dff25a3ULL, i0);
+}
+inline void _0x34F86AE695B4F660(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x34f86ae695b4f660ULL, i0, any1);
+}
+inline Base::Entity _0x38C1AF6813EE286F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x38c1af6813ee286fULL, i0);
+}
+inline std::uint32_t _0x48F99BB6E9DD9D4D(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x48f99bb6e9dd9d4dULL, entity0);
+}
+inline Base::Any _0x53C4A60D683DA651(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x53c4a60d683da651ULL, i0);
+}
+inline int _0x619D2A7C39F89B95() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x619d2a7c39f89b95ULL);
+}
+inline Base::Entity _0x6220A49297974C21(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x6220a49297974c21ULL, i0);
+}
+inline bool _0x6803B06A9E424E19() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6803b06a9e424e19ULL);
+}
+inline Base::Any _0x70B3F63F7CD86634(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x70b3f63f7cd86634ULL, vec0);
+}
+inline int _0x749C90C786F9A031() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x749c90c786f9a031ULL);
+}
+inline Base::Entity _0x7B50C4B17652077A(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x7b50c4b17652077aULL, entity0, any1);
+}
+inline Base::Any _0x7D0EAC92549AC8DD() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x7d0eac92549ac8ddULL);
+}
+inline void _0x84A07D673D6789C5(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x84a07d673d6789c5ULL, i0, i1, i2);
+}
+inline Base::Any _0x8CAFBB99DFF17B5F(int i0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8cafbb99dff17b5fULL, i0, i1, b2);
+}
+inline Base::Any _0x8F82310ED7195F38() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8f82310ed7195f38ULL);
+}
+inline void _0x95A9533DC8877A64(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x95a9533dc8877a64ULL, i0, i1);
+}
+inline Base::Any _0xAEC2F0891F05374F(int i0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xaec2f0891f05374fULL, i0, i1, b2);
+}
+inline Base::Any _0xB2D3D1F420EDAE03(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb2d3d1f420edae03ULL, i0);
+}
+inline Base::Any _0xB444D69D74E254E2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb444d69d74e254e2ULL, i0);
+}
+inline Base::Any _0xB735284B7A23BA3C(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb735284b7a23ba3cULL, i0, b1);
+}
+inline bool _0xD095E8D9E0EB8FBE() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd095e8d9e0eb8fbeULL);
+}
+inline Base::Any _0xDD2D3F7F25C4288A() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xdd2d3f7f25c4288aULL);
+}
+inline Base::Any _0xE3FF9B99DC3C21A1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe3ff9b99dc3c21a1ULL, i0);
+}
+inline void _0xEA14A239DDF47B1B(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xea14a239ddf47b1bULL, i0, i1);
+}
+inline int _0xF138ABC713B17A4C() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf138abc713b17a4cULL);
+}
+inline bool _0xF4F166391FF105CB() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf4f166391ff105cbULL);
 }
 } // namespace PATH
 
@@ -4190,6 +6578,1118 @@ inline void _UPDATE_PED_WOUND_EFFECT(Base::Ped p0, float p1) noexcept {
 inline void _WARP_PED_OUT_OF_VEHICLE(Base::Ped p0) noexcept {
   Base::NativeInvoker::Invoke<void>(0x44c88ed01f49e127ULL, p0);
 }
+
+inline bool ADD_RELATIONSHIP_GROUP(int name, std::uint32_t* groupHash) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd6a6dbc9c781cf9aULL, name, groupHash);
+}
+inline void APPLY_PED_BLOOD_DAMAGE_BY_ZONE(Base::Ped ped, float p1, float p2, float p3, float p4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4d5d9df525455468ULL, ped, p1, p2, p3, p4);
+}
+inline void DISABLE_PED_HEATSCALE_OVERRIDE(Base::Ped ped) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd23837f020f51507ULL, ped);
+}
+inline void DROP_AMBIENT_PROP(Base::Ped ped) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x16949799d9a3fd3aULL, ped);
+}
+inline bool GET_IS_PED_RESPONDING_TO_NEGATIVE_INTERACTION(Base::Ped ped, Base::Ped player) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1991f7db3cde4539ULL, ped, player);
+}
+inline bool GET_IS_PED_RESPONDING_TO_POSITIVE_INTERACTION(Base::Ped ped, Base::Ped player) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x14c1554868ed714eULL, ped, player);
+}
+inline Base::Entity GET_LOOTING_PICKUP_TARGET_ENTITY(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x1baf6545a8d34cfdULL, ped);
+}
+inline int GET_PED_CROUCH_MOVEMENT(Base::Entity entity0, Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x294d59b6750719b8ULL, entity0, ped);
+}
+inline bool GET_PED_IS_DOING_COMBAT_ROLL(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1106790c0f3a8b35ULL, ped);
+}
+inline float GET_PED_TO_PLAYER_WEAPON_DAMAGE_MODIFIER_6FC6(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x6fc6758e4241eb7cULL, ped);
+}
+inline bool IS_CONVERSATION_PED_DEAD(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x97604f3347d5f23aULL, ped);
+}
+inline bool IS_PED_CARRYING_SOMETHING(Base::Ped ped, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x77eb5c9408e69d2fULL, ped, hash1);
+}
+inline bool IS_PED_DUCKING(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4a3a181499f79ef6ULL, ped);
+}
+inline bool IS_PED_HELMET_VISOR_UP(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9e8c9020c250adbfULL, ped);
+}
+inline bool IS_PED_ON_ANY_BIKE(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x94c74948338d2a83ULL, ped);
+}
+inline bool IS_PED_RUNNING_MELEE_TASK(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x72ca8a3b6becd283ULL, ped);
+}
+inline void RESET_AI_WEAPON_DAMAGE_MODIFIER(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe6faef125dae0161ULL, ped0);
+}
+inline void SET_AI_WEAPON_DAMAGE_MODIFIER(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x102cf7460e47b459ULL, ped0);
+}
+inline void SET_ENABLE_PED_ENVEFF_SCALE(Base::Ped ped, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x59a52021d56e49e8ULL, ped, toggle);
+}
+inline void SET_FORCE_FOOTSTEP_UPDATE(Base::Ped ped, int toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8132d53686975cf3ULL, ped, toggle);
+}
+inline void SET_PED_BOUNDS_ORIENTATION(Base::Ped ped, float p2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf7bc525d02cea2cfULL, ped, p2);
+}
+inline void SET_PED_DENSITY_MULTIPLIER_THIS_FRAME(float multiplier) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x20e10293d13add21ULL, multiplier);
+}
+inline void SET_PED_EMISSIVE_SCALE(Base::Ped ped, float intensity) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x904a2993ea9f3327ULL, ped, intensity);
+}
+inline void SET_PED_MAX_MOVE_BLEND_RATIO(Base::Ped ped, float value) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbd882d146bfe0d2dULL, ped, value);
+}
+inline void SET_PED_UPPER_BODY_DAMAGE_ONLY(Base::Ped ped, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaa6efd3e734daac3ULL, ped, toggle);
+}
+inline void SET_POP_CONTROL_SPHERE_THIS_FRAME(Base::Vector3 coords, float min, float max) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc8da141170b917d8ULL, coords, min, max);
+}
+inline void SET_RELATIONSHIP_GROUP_AFFECTS_WANTED_LEVEL(std::uint32_t group, bool p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x72b764c3dfee0542ULL, group, p1);
+}
+inline void SET_SCRIPTED_ANIM_SEAT_OFFSET(Base::Ped ped, float p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd9020af1fd9c13afULL, ped, p1);
+}
+inline Base::Any VI_CREATE_PED_ASYNC(Base::Any any0, Base::Vector3 vec1, float f2, bool b3, bool b4, bool b5, Base::Any any6, Base::Any any7, int i8, bool b9, Base::Entity entity10, int i11) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x84fac91ed5fe7b56ULL, any0, vec1, f2, b3, b4, b5, any6, any7, i8, b9, entity10, i11);
+}
+inline float VI_GET_PED_VITAL(Base::Ped ped, int index) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x8a0d044446e8fb87ULL, ped, index);
+}
+inline float VI_GET_PED_VITAL_MAX(Base::Ped ped, int index) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x9b2b5774602469a3ULL, ped, index);
+}
+inline bool VI_IS_PED_USABLE(Base::Ped ped, int allowFlags) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2e7315027b8aad03ULL, ped, allowFlags);
+}
+inline void VI_SET_PED_VITAL(Base::Ped ped, float value, int index) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc3357af4a6e5dec9ULL, ped, value, index);
+}
+
+inline void _0x00B9ADCF9CDA1D8F(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x00b9adcf9cda1d8fULL, ped0, b1);
+}
+inline void _0x02A77F5F1904E205() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x02a77f5f1904e205ULL);
+}
+inline void _0x0309AB028BDB9FDC(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0309ab028bdb9fdcULL, ped0, b1);
+}
+inline bool _0x04446F6A2A65B4B4(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x04446f6a2a65b4b4ULL, ped0, i1);
+}
+inline bool _0x047A20AA90AD25A6(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x047a20aa90ad25a6ULL, ped0, i1);
+}
+inline Base::Any _0x0565F19B487129C6(int i0, Base::Vector3 vec1, float f2, bool b3, bool b4, bool b5, Base::Any any6, bool b7, float f8, Base::Any any9, int i10) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x0565f19b487129c6ULL, i0, vec1, f2, b3, b4, b5, any6, b7, f8, any9, i10);
+}
+inline void _0x06270AD55E098FD2(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x06270ad55e098fd2ULL, hash0);
+}
+inline bool _0x0743EC0CBF36EAA5(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0743ec0cbf36eaa5ULL, ped0);
+}
+inline bool _0x07451A88ADFCFC70(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x07451a88adfcfc70ULL, ped0, i1, i2);
+}
+inline void _0x07956039D15A7F34(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x07956039d15a7f34ULL, ped0);
+}
+inline void _0x07C52E35B40B2BFB(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x07c52e35b40b2bfbULL, ped0, i1, b2);
+}
+inline Base::Entity _0x082EBA7007218EAB(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x082eba7007218eabULL, entity0);
+}
+inline float _0x086F818A033CB95F(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x086f818a033cb95fULL, ped0);
+}
+inline void _0x08ADEC6B6C8DF312(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x08adec6b6c8df312ULL, ped0, b1);
+}
+inline Base::Entity _0x09A6B5209290F4AF(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x09a6b5209290f4afULL, any0);
+}
+inline std::uint32_t _0x0A6AED2813CDC146(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0a6aed2813cdc146ULL, ped0);
+}
+inline void _0x0A7E1E76CA3769B7(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0a7e1e76ca3769b7ULL, i0);
+}
+inline void _0x0AAD7B58C8BA092A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0aad7b58c8ba092aULL, i0);
+}
+inline void _0x0B0B2E48F90A640D(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0b0b2e48f90a640dULL, ped0, i1);
+}
+inline void _0x0B8F0D65765931F0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0b8f0d65765931f0ULL, i0);
+}
+inline void _0x0C6A7F2CD96BA89A(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0c6a7f2cd96ba89aULL, ped0, any1);
+}
+inline void _0x0CB02CC860BE597F(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0cb02cc860be597fULL, ped0);
+}
+inline float _0x0D0B08D30A857C71(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x0d0b08d30a857c71ULL, ped0);
+}
+inline void _0x10128FD6A87EE4A5(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x10128fd6a87ee4a5ULL, ped0, f1);
+}
+inline bool _0x103436A0113B31BA(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x103436a0113b31baULL, ped0, i1);
+}
+inline bool _0x10D1FB2EFD7EC52E(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x10d1fb2efd7ec52eULL, ped0, b1);
+}
+inline void _0x11DFF31D77ECA3F6(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x11dff31d77eca3f6ULL, i0);
+}
+inline void _0x11F9F41C1A1C8E20(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x11f9f41c1a1c8e20ULL, ped0);
+}
+inline void _0x12D28EC456982957(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x12d28ec456982957ULL, ped0, b1);
+}
+inline void _0x13CB5954F167AFCE(Base::Entity entity0, int i1, Base::Entity entity2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x13cb5954f167afceULL, entity0, i1, entity2, f3);
+}
+inline void _0x13EF4B1E67AE2185(Base::Vector3 vec0, float f1, bool b2, bool b3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x13ef4b1e67ae2185ULL, vec0, f1, b2, b3, b4);
+}
+inline float _0x14F8F79AA4FE3262(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x14f8f79aa4fe3262ULL, ped0);
+}
+inline void _0x150500A642E44E63(Base::Ped ped0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x150500a642e44e63ULL, ped0, f1, f2);
+}
+inline void _0x15D53BB6A6385290(Base::Entity entity0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x15d53bb6a6385290ULL, entity0, vec1);
+}
+inline bool _0x15E6BC7F1F299128(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x15e6bc7f1f299128ULL, ped0);
+}
+inline void _0x1634B203627201D2(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1634b203627201d2ULL, ped0);
+}
+inline void _0x17E214FB5D7EA2AD(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x17e214fb5d7ea2adULL, ped0);
+}
+inline Base::Entity _0x1A1EA23ED253F291(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x1a1ea23ed253f291ULL, entity0, any1);
+}
+inline Base::Entity _0x1BA2B3436D1E15B6() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x1ba2b3436d1e15b6ULL);
+}
+inline void _0x1CE39AED1B36A1F5(Base::Ped ped0, Base::Vehicle vehicle1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1ce39aed1b36a1f5ULL, ped0, vehicle1);
+}
+inline void _0x1E9DC3DD4AF70C88(Base::Ped ped0, int i1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1e9dc3dd4af70c88ULL, ped0, i1, b2, b3);
+}
+inline void _0x1EA21DD31BB8EA95(Base::Ped ped0, int i1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1ea21dd31bb8ea95ULL, ped0, i1, b2, b3);
+}
+inline void _0x213B0A1D34B279B2(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x213b0a1d34b279b2ULL, ped0);
+}
+inline void _0x220270C5B0DFC3A8(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x220270c5b0dfc3a8ULL, ped0, b1);
+}
+inline float _0x239BA7AE13BF1BFB(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x239ba7ae13bf1bfbULL, ped0);
+}
+inline Base::Entity _0x23E1FA79050558B9() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x23e1fa79050558b9ULL);
+}
+inline bool _0x249E9AA3C3874C8E(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x249e9aa3c3874c8eULL, entity0, i1);
+}
+inline bool _0x24A8C3D71998EF09(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x24a8c3d71998ef09ULL, ped0, i1);
+}
+inline bool _0x25561F473062A7F5(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x25561f473062a7f5ULL, ped0, i1);
+}
+inline void _0x25AB50A437E9F166(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x25ab50a437e9f166ULL, ped0);
+}
+inline float _0x25E96F6F9C85BA19(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x25e96f6f9c85ba19ULL, ped0);
+}
+inline void _0x26786801348803FD() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x26786801348803fdULL);
+}
+inline void _0x2753BEA2BB08AA07(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2753bea2bb08aa07ULL, ped0, b1);
+}
+inline void _0x2769FFACB6A9A4A5(Base::Ped ped0, int i1, int i2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2769ffacb6a9a4a5ULL, ped0, i1, i2, b3);
+}
+inline void _0x27BE6103257184C7(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x27be6103257184c7ULL, ped0, i1);
+}
+inline void _0x281F2AEA2300C516(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x281f2aea2300c516ULL, f0);
+}
+inline Base::Any _0x2871A7B6560A108E(int i0, Base::Vector3 vec1, float f2, bool b3, bool b4, bool b5, Base::Any any6, bool b7, float f8, Base::Any any9, int i10) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x2871a7b6560a108eULL, i0, vec1, f2, b3, b4, b5, any6, b7, f8, any9, i10);
+}
+inline float _0x28911C5889C05756(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x28911c5889c05756ULL, ped0);
+}
+inline void _0x28F4896160DE2579(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x28f4896160de2579ULL, entity0, entity1);
+}
+inline void _0x2A14D691EE772826(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2a14d691ee772826ULL, ped0, i1);
+}
+inline void _0x2B125D88CA7D6825(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2b125d88ca7d6825ULL, ped0);
+}
+inline void _0x2C5522121E4C41F8(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2c5522121e4c41f8ULL, ped0, i1, b2);
+}
+inline void _0x2D409706ACA59955(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2d409706aca59955ULL, i0, i1);
+}
+inline void _0x2DBA2FFFBC28D8D8(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2dba2fffbc28d8d8ULL, ped0);
+}
+inline std::uint32_t _0x2DCDECD1DE3C225A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x2dcdecd1de3c225aULL, i0);
+}
+inline void _0x2EE5142344976F73(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2ee5142344976f73ULL, entity0);
+}
+inline void _0x2FA6155207FE6D2E(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2fa6155207fe6d2eULL, f0);
+}
+inline void _0x2FCC5740A93ADE31(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2fcc5740a93ade31ULL, ped0, hash1);
+}
+inline void _0x3063EDA694C26A7B() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3063eda694c26a7bULL);
+}
+inline bool _0x306AFA331466B2DB() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x306afa331466b2dbULL);
+}
+inline void _0x30C33E1C061B4932(Base::Ped ped0, std::uint32_t hash1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x30c33e1c061b4932ULL, ped0, hash1, i2);
+}
+inline void _0x30C5016110C16335(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x30c5016110c16335ULL, i0, i1, i2);
+}
+inline void _0x30F42CC01F24E325(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x30f42cc01f24e325ULL, ped0, any1);
+}
+inline void _0x313A665390F9BECD(Base::Any any0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x313a665390f9becdULL, any0, any1);
+}
+inline void _0x33850F3023300CD0(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x33850f3023300cd0ULL, i0, f1);
+}
+inline void _0x344739AAF8F29535(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x344739aaf8f29535ULL, ped0, i1);
+}
+inline bool _0x35AA1A4E49E43CEA(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x35aa1a4e49e43ceaULL, i0, i1);
+}
+inline bool _0x379EC409C764E2E7(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x379ec409c764e2e7ULL, ped0);
+}
+inline bool _0x37CC393D1535153C(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x37cc393d1535153cULL, vec0);
+}
+inline bool _0x3807D83E3CB68889(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3807d83e3cb68889ULL, ped0, i1);
+}
+inline void _0x382010F8E2E729CB(Base::Ped ped0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x382010f8e2e729cbULL, ped0, i1, f2);
+}
+inline int _0x383FE10E9DA2DA5C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x383fe10e9da2da5cULL, i0);
+}
+inline Base::Any _0x3879AA499D7513C7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x3879aa499d7513c7ULL, i0);
+}
+inline bool _0x388DC74CB5038D77(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x388dc74cb5038d77ULL, entity0);
+}
+inline void _0x38CE207FD2689242(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x38ce207fd2689242ULL, ped0);
+}
+inline void _0x399E0B206844DDFF(Base::Any any0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x399e0b206844ddffULL, any0, any1);
+}
+inline void _0x3A50383585BB93AA(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a50383585bb93aaULL, ped0, i1);
+}
+inline void _0x3AF3ADE13DC2D490(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3af3ade13dc2d490ULL, ped0, b1);
+}
+inline void _0x3C237D14184A9CF6(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3c237d14184a9cf6ULL, ped0, f1);
+}
+inline void _0x3C57127C15FAD15A(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3c57127c15fad15aULL, hash0);
+}
+inline int _0x3C60D2EF44883225() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3c60d2ef44883225ULL);
+}
+inline void _0x3CF6F9E680CEF858(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3cf6f9e680cef858ULL, i0);
+}
+inline bool _0x3E488E76D2A7A0E1(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3e488e76d2a7a0e1ULL, i0, any1);
+}
+inline void _0x3E81CFC1C0233E07(Base::Ped ped0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3e81cfc1c0233e07ULL, ped0, i1, f2);
+}
+inline float _0x3EBFABE9D5A7677E(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x3ebfabe9d5a7677eULL, ped0);
+}
+inline Base::Entity _0x3F087225A764EE54(bool b0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x3f087225a764ee54ULL, b0, b1);
+}
+inline void _0x3F2BDF2ECE34FAD6(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3f2bdf2ece34fad6ULL, ped0);
+}
+inline void _0x42048AA32DF5BD8A(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x42048aa32df5bd8aULL, ped0, i1);
+}
+inline bool _0x421D6E6469061F64(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x421d6e6469061f64ULL, entity0, entity1);
+}
+inline Base::Entity _0x42FA75E5B4CCD887(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x42fa75e5b4ccd887ULL, any0);
+}
+inline float _0x42FC214F767259A1(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x42fc214f767259a1ULL, ped0);
+}
+inline void _0x4370DDF79A0D1F61(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4370ddf79a0d1f61ULL, ped0, any1);
+}
+inline void _0x438EF01B6A17C8D7(Base::Ped ped0, float f1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x438ef01b6a17c8d7ULL, ped0, f1, i2);
+}
+inline int _0x45651669594B90BA(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x45651669594b90baULL, i0);
+}
+inline void _0x45B71D2E50847A12(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x45b71d2e50847a12ULL, ped0);
+}
+inline Base::Vector3 _0x46B2A15AF2D22DCF(Base::Vector3 vec0, float f1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x46b2a15af2d22dcfULL, vec0, f1, i2);
+}
+inline int _0x47E1A0E4C2A8730C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x47e1a0e4c2a8730cULL, i0);
+}
+inline void _0x48726646BBCF10AC(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x48726646bbcf10acULL, ped0);
+}
+inline float _0x48DD2B067C5F1F11(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x48dd2b067c5f1f11ULL, entity0);
+}
+inline bool _0x4983A0AA5394A213(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4983a0aa5394a213ULL, ped0);
+}
+inline void _0x49BF8B0B044F142F(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x49bf8b0b044f142fULL, ped0, f1);
+}
+inline bool _0x4A3021953243129D(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4a3021953243129dULL, ped0);
+}
+inline void _0x4B39FA852F2923A8(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4b39fa852f2923a8ULL, i0);
+}
+inline void _0x4B7555797DC86C67(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4b7555797dc86c67ULL, f0);
+}
+inline void _0x4BAA8037E4C3064B(Base::Ped ped0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4baa8037e4c3064bULL, ped0, f1, b2);
+}
+inline float _0x4C68AA237855126A(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x4c68aa237855126aULL, ped0);
+}
+inline void _0x4D29D2CF663C93A0(Base::Ped ped0, std::uint32_t hash1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4d29d2cf663c93a0ULL, ped0, hash1, f2);
+}
+inline std::uint32_t _0x4DDFB6DC7BD01457(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x4ddfb6dc7bd01457ULL, ped0, i1);
+}
+inline void _0x4E2FDF60E29312C1(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4e2fdf60e29312c1ULL, ped0);
+}
+inline void _0x4E6F915D5756A313(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4e6f915d5756a313ULL, entity0, b1);
+}
+inline void _0x4ED9C8D299271553(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4ed9c8d299271553ULL, i0, hash1);
+}
+inline void _0x5002B783FE5F3AED(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5002b783fe5f3aedULL, ped0, hash1);
+}
+inline void _0x5024FE6DF99FBFD5(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5024fe6df99fbfd5ULL, ped0, f1);
+}
+inline bool _0x5079DD0EC2ECD28B() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5079dd0ec2ecd28bULL);
+}
+inline void _0x5117488EEC420EA9(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5117488eec420ea9ULL, ped0, i1);
+}
+inline void _0x516322E6F37A93FD(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x516322e6f37a93fdULL, ped0, hash1);
+}
+inline bool _0x516A49E480F6F6A7(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x516a49e480f6f6a7ULL, ped0, i1);
+}
+inline void _0x519147A7E5AB0182(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x519147a7e5ab0182ULL, ped0, b1);
+}
+inline bool _0x5342057DE5A227FD(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5342057de5a227fdULL, ped0, hash1);
+}
+inline void _0x545B9DF63BF0C37A(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x545b9df63bf0c37aULL, ped0, b1);
+}
+inline bool _0x54B629567F80CD9A(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x54b629567f80cd9aULL, ped0, any1);
+}
+inline void _0x54D7E080B8E64ED9(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54d7e080b8e64ed9ULL, ped0);
+}
+inline void _0x55B556B1A49A69CE(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x55b556b1a49a69ceULL, ped0, i1);
+}
+inline bool _0x55F58B62FE399A9B(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x55f58b62fe399a9bULL, ped0, i1);
+}
+inline bool _0x56F4844DF08DFD65(Base::Entity entity0, int i1, int i2, int i3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x56f4844df08dfd65ULL, entity0, i1, i2, i3, i4);
+}
+inline void _0x575318448FBD32EA(Base::Ped ped0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x575318448fbd32eaULL, ped0, i1, i2);
+}
+inline bool _0x57EBCFE1329660B8(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x57ebcfe1329660b8ULL, ped0);
+}
+inline void _0x582CE5FAC780410F(Base::Entity entity0, Base::Vector3 vec1, float f2, int i3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x582ce5fac780410fULL, entity0, vec1, f2, i3, b4);
+}
+inline void _0x59791CA11BEAE9E6(Base::Ped ped0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x59791ca11beae9e6ULL, ped0, i1, i2);
+}
+inline void _0x5B0D5C1759968CEC(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b0d5c1759968cecULL, ped0, b1);
+}
+inline void _0x5CC0CC02DE7DCDBB() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5cc0cc02de7dcdbbULL);
+}
+inline void _0x5EBF4ADCC6B66A5A(Base::Ped ped0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5ebf4adcc6b66a5aULL, ped0, entity1);
+}
+inline float _0x5F561C8939A0B416(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x5f561c8939a0b416ULL, ped0, i1);
+}
+inline void _0x61911F28A157AEF7(bool b0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x61911f28a157aef7ULL, b0, b1, b2);
+}
+inline void _0x6210BAEAC5E57E0E(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6210baeac5e57e0eULL, ped0);
+}
+inline Base::Vector3 _0x637CD35DA1190333(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x637cd35da1190333ULL, entity0);
+}
+inline bool _0x6428F39CE8F198F5(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6428f39ce8f198f5ULL, ped0, i1);
+}
+inline void _0x645D354421E46E97(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x645d354421e46e97ULL, ped0);
+}
+inline void _0x65906998C42CE8FF(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x65906998c42ce8ffULL, ped0, hash1);
+}
+inline void _0x6652173C0D388D13(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6652173c0d388d13ULL, ped0);
+}
+inline void _0x66E4AFB22913D6D9(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x66e4afb22913d6d9ULL, ped0, i1);
+}
+inline void _0x67530AF895703165(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x67530af895703165ULL, ped0, b1);
+}
+inline void _0x67CE305FCA5A9DD2(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x67ce305fca5a9dd2ULL, ped0);
+}
+inline void _0x67DFC8F39FF4422D(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x67dfc8f39ff4422dULL, ped0);
+}
+inline int _0x6816C417B7191100(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6816c417b7191100ULL, ped0, i1);
+}
+inline void _0x6878AF0098D7DBAE(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6878af0098d7dbaeULL, i0, i1);
+}
+inline void _0x68915BF02FAFDE5E(Base::Ped ped0, std::uint32_t hash1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x68915bf02fafde5eULL, ped0, hash1, i2);
+}
+inline void _0x68EF9B06B8871B09(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x68ef9b06b8871b09ULL, f0);
+}
+inline float _0x69E888B9B88DD7CB(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x69e888b9b88dd7cbULL, ped0, i1);
+}
+inline bool _0x6A3DF5ED54C0F230(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6a3df5ed54c0f230ULL, entity0, entity1);
+}
+inline void _0x6A46AA81E4012DFB(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6a46aa81e4012dfbULL, ped0, b1);
+}
+inline void _0x6ABA2E98BEFAF6EC() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6aba2e98befaf6ecULL);
+}
+inline void _0x6B61356A2F44E035(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6b61356a2f44e035ULL, ped0, hash1);
+}
+inline void _0x6D678B0C53CF4581(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6d678b0c53cf4581ULL, ped0, f1);
+}
+inline void _0x6FFAB5DFE61D6A06(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6ffab5dfe61d6a06ULL, ped0, b1);
+}
+inline void _0x70B54640DE6D2450(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x70b54640de6d2450ULL, ped0);
+}
+inline void _0x70D4F90A3421A63B(Base::Ped ped0, std::uint32_t hash1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x70d4f90a3421a63bULL, ped0, hash1, f2);
+}
+inline void _0x710D79102609B4E2(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x710d79102609b4e2ULL, f0);
+}
+inline int _0x71BFC8A6314BF498(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x71bfc8a6314bf498ULL, i0);
+}
+inline std::uint32_t _0x722A762503ED00B8(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x722a762503ed00b8ULL, ped0, b1);
+}
+inline void _0x72B00F2F7F2ACB0B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x72b00f2f7f2acb0bULL, i0);
+}
+inline Base::Entity _0x73E621B80D6D9247(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x73e621b80d6d9247ULL, ped0);
+}
+inline void _0x7407071E26401238(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7407071e26401238ULL, ped0, b1);
+}
+inline void _0x74F8B4CEE63F4C87(std::uint32_t hash0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x74f8b4cee63f4c87ULL, hash0, b1);
+}
+inline void _0x75691FE93672D757(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x75691fe93672d757ULL, ped0, any1);
+}
+inline bool _0x759F299DA10575C2(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x759f299da10575c2ULL, ped0, hash1);
+}
+inline void _0x762C1D88D60CAC6E(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x762c1d88d60cac6eULL, ped0, i1);
+}
+inline void _0x76C62781469099DD(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x76c62781469099ddULL, ped0);
+}
+inline void _0x778EAF02CB3EEEEB(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x778eaf02cb3eeeebULL, ped0, i1);
+}
+inline void _0x78C7A7C05A6882F3(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x78c7a7c05a6882f3ULL, ped0, i1);
+}
+inline std::uint32_t _0x7B4746AD264EF619(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x7b4746ad264ef619ULL, ped0);
+}
+inline void _0x7C2F08A9C0A19B60(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7c2f08a9c0a19b60ULL, ped0);
+}
+inline bool _0x80307B0A1C8EFD21(Base::Ped ped0, bool b1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x80307b0a1c8efd21ULL, ped0, b1, b2);
+}
+inline bool _0x8056C6514B649B62(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8056c6514b649b62ULL, ped0);
+}
+inline bool _0x809AA2B646E54C41(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x809aa2b646e54c41ULL, ped0);
+}
+inline void _0x8260873322470EBB(Base::Ped ped0, std::uint32_t hash1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8260873322470ebbULL, ped0, hash1, f2);
+}
+inline void _0x82BB5D1CB8C31D00(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x82bb5d1cb8c31d00ULL, ped0);
+}
+inline void _0x82DFA1E171C31EAE(Base::Ped ped0, Base::Vector3 vec1, float f2, float f3, bool b4, bool b5, bool b6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x82dfa1e171c31eaeULL, ped0, vec1, f2, f3, b4, b5, b6);
+}
+inline void _0x851C5AEB9521BC54(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x851c5aeb9521bc54ULL, entity0);
+}
+inline bool _0x856018E0E00F1318() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x856018e0e00f1318ULL);
+}
+inline bool _0x8576510E08CD8533(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8576510e08cd8533ULL, ped0, i1, i2);
+}
+inline bool _0x85BB783A449A3082(Base::Ped ped0, Base::Entity entity1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x85bb783a449a3082ULL, ped0, entity1, b2);
+}
+inline void _0x86791FDDB8F1D6FA(Base::Ped ped0, Base::Any* ref1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x86791fddb8f1d6faULL, ped0, ref1, b2);
+}
+inline void _0x868F9DEF81AE7A46(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x868f9def81ae7a46ULL, entity0, i1);
+}
+inline bool _0x886750AC410F0141(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x886750ac410f0141ULL, entity0, any1);
+}
+inline Base::Entity _0x8CC0BAF364B79654(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x8cc0baf364b79654ULL, i0);
+}
+inline void _0x8CC3E571D2F493D1(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8cc3e571d2f493d1ULL, ped0, i1);
+}
+inline void _0x8D486C72956C89A0(Base::Any any0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d486c72956c89a0ULL, any0, any1);
+}
+inline int _0x8D4CF3094A393F5F(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8d4cf3094a393f5fULL, ped0);
+}
+inline void _0x8FF7D24E3A0C8899(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8ff7d24e3a0c8899ULL, ped0, i1);
+}
+inline void _0x90274C7480ABFF2E(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x90274c7480abff2eULL, b0);
+}
+inline void _0x934298353F8068EE(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x934298353f8068eeULL, ped0, i1);
+}
+inline void _0x93FD186DEF384C9D(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x93fd186def384c9dULL, ped0, i1);
+}
+inline bool _0x941D764977A4B9B6(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x941d764977a4b9b6ULL, hash0);
+}
+inline void _0x966C42A658E1B4E8(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x966c42a658e1b4e8ULL, ped0, f1);
+}
+inline void _0x98BD55FC51470162(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x98bd55fc51470162ULL, ped0, hash1);
+}
+inline void _0x98CB030ADFD471EF(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x98cb030adfd471efULL, b0);
+}
+inline void _0x98EC55ADF4C56654(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x98ec55adf4c56654ULL, entity0);
+}
+inline void _0x99493085D9FE3483(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x99493085d9fe3483ULL, f0);
+}
+inline bool _0x9B018BA07C9BDEA3(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9b018ba07c9bdea3ULL, ped0, i1);
+}
+inline void _0x9BA014F6206A6627(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9ba014f6206a6627ULL, ped0, i1);
+}
+inline void _0x9DE5C2D4763927E9(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9de5c2d4763927e9ULL, ped0, any1);
+}
+inline bool _0x9F5C423BCDBE8347(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9f5c423bcdbe8347ULL, ped0, i1);
+}
+inline bool _0xA037B6BDB9712179(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa037b6bdb9712179ULL, ped0, i1);
+}
+inline int _0xA0A8E2F9BB2F0509(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa0a8e2f9bb2f0509ULL, i0);
+}
+inline Base::Any _0xA1607A446D5B2865(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xa1607a446d5b2865ULL, hash0);
+}
+inline void _0xA21A9B863500F9D0(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa21a9b863500f9d0ULL, entity0);
+}
+inline void _0xA2EC0942BAD52D3C(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa2ec0942bad52d3cULL, ped0, hash1);
+}
+inline Base::Entity _0xA43BF4BA172830DA(Base::Any* ref0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xa43bf4ba172830daULL, ref0, i1);
+}
+inline void _0xA57AD1B55EB4E1D8(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa57ad1b55eb4e1d8ULL, ped0, i1);
+}
+inline bool _0xA5A0127C4208D043(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa5a0127c4208d043ULL, ped0, i1);
+}
+inline void _0xA5E119F695244DFB(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa5e119f695244dfbULL, i0);
+}
+inline void _0xA61F8F084BE6748A(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa61f8f084be6748aULL, ped0);
+}
+inline void _0xA65A49DF750B91AE(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa65a49df750b91aeULL, ped0, i1);
+}
+inline void _0xA65DE3A60F3447F0(Base::Ped ped0, int i1, int i2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa65de3a60f3447f0ULL, ped0, i1, i2, b3);
+}
+inline bool _0xA82B4234B92EEF97(Base::Entity entity0, Base::Entity entity1, int i2, float f3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa82b4234b92eef97ULL, entity0, entity1, i2, f3);
+}
+inline void _0xA87E58867CC7A463(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa87e58867cc7a463ULL, ped0);
+}
+inline void _0xAB23D30A68850FA4(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xab23d30a68850fa4ULL, ped0);
+}
+inline void _0xACB7F5570B7A3CA0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xacb7f5570b7a3ca0ULL, i0);
+}
+inline void _0xACC25696A15377DC(Base::Ped ped0, Base::Entity entity1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xacc25696a15377dcULL, ped0, entity1, i2);
+}
+inline bool _0xAD99F2BEBF0B1BA8(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xad99f2bebf0b1ba8ULL, i0);
+}
+inline void _0xAFD758C5B0C02604(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xafd758c5b0c02604ULL, ped0, hash1);
+}
+inline bool _0xB02B860C01D73770(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb02b860c01d73770ULL, i0);
+}
+inline void _0xB1F8CF64CD9B6CBB(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb1f8cf64cd9b6cbbULL, ped0);
+}
+inline void _0xB296653CEE857CE8(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb296653cee857ce8ULL, ped0, b1);
+}
+inline void _0xB31DFDF237EA0F9A(Base::Ped ped0, int i1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb31dfdf237ea0f9aULL, ped0, i1, ref2);
+}
+inline bool _0xB35BDC5ED8786CF9(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb35bdc5ed8786cf9ULL, ped0);
+}
+inline void _0xB43236C66B9511CB(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb43236c66b9511cbULL, i0, i1);
+}
+inline void _0xB5A5A173743AAAFC(std::uint32_t hash0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb5a5a173743aaafcULL, hash0, any1);
+}
+inline void _0xB60F8316E79B116D(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb60f8316e79b116dULL, ped0, b1);
+}
+inline void _0xB666544A553F11C4(Base::Ped ped0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb666544a553f11c4ULL, ped0, entity1);
+}
+inline void _0xB715BE854CEFEE53(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb715be854cefee53ULL, i0);
+}
+inline void _0xB7E47CDFD0425CF1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb7e47cdfd0425cf1ULL, i0);
+}
+inline void _0xB80152FBA17FCA26(Base::Object object0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb80152fba17fca26ULL, object0);
+}
+inline void _0xB81803F7C1D71069(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb81803f7c1d71069ULL, ped0);
+}
+inline void _0xB8BE88D853EF6F30(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb8be88d853ef6f30ULL, i0, any1);
+}
+inline float _0xB91B80B6976DC1F1(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xb91b80b6976dc1f1ULL, ped0);
+}
+inline void _0xB9779FC2E144E599(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb9779fc2e144e599ULL, i0, b1);
+}
+inline void _0xB9C4B7B3F8775C43(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb9c4b7b3f8775c43ULL, i0);
+}
+inline void _0xBA5FD42BD0178906(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba5fd42bd0178906ULL, ped0);
+}
+inline void _0xBA8FE47081B718C3(Base::Ped ped0, Base::Object object1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba8fe47081b718c3ULL, ped0, object1, b2);
+}
+inline bool _0xBAC8226ED3D4F272(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbac8226ed3d4f272ULL, any0);
+}
+inline void _0xBB571B3FB0D89FC1(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbb571b3fb0d89fc1ULL, ped0, i1, b2);
+}
+inline int _0xBC408BA01CA9B0AA(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xbc408ba01ca9b0aaULL, ped0);
+}
+inline void _0xBE805B0AA4322FE8(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbe805b0aa4322fe8ULL, ped0);
+}
+inline bool _0xBE80DABA3149E5B4(Base::Ped ped0, Base::Vehicle vehicle1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbe80daba3149e5b4ULL, ped0, vehicle1);
+}
+inline void _0xBF02DDDA499ADDB5(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf02ddda499addb5ULL, ped0, f1);
+}
+inline void _0xBF113FA5B6CEF325(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf113fa5b6cef325ULL, ped0, b1);
+}
+inline std::uint32_t _0xBF2AA3CD5056E70C(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xbf2aa3cd5056e70cULL, ped0);
+}
+inline bool _0xBF558117C8A3D062(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbf558117c8a3d062ULL, ped0);
+}
+inline void _0xBFAF3D9680FAF84A(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbfaf3d9680faf84aULL, ped0, b1);
+}
+inline void _0xC1ADE66288E969C9(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc1ade66288e969c9ULL, ped0, hash1);
+}
+inline Base::Any _0xC3A8018F37C83A00(Base::Any any0, Base::Vector3 vec1, float f2, bool b3, bool b4, Base::Any any5, Base::Any any6, int i7, bool b8, Base::Entity entity9, int i10) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc3a8018f37c83a00ULL, any0, vec1, f2, b3, b4, any5, any6, i7, b8, entity9, i10);
+}
+inline bool _0xC50B713D7C403882(Base::Entity entity0, Base::Any* ref1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc50b713d7c403882ULL, entity0, ref1, ref2);
+}
+inline void _0xC5F52DB2A1AC9E26() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc5f52db2a1ac9e26ULL);
+}
+inline int _0xC70D608404473FE8(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc70d608404473fe8ULL, ped0);
+}
+inline void _0xC753288C9B024633(Base::Ped ped0, Base::Ped ped1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc753288c9b024633ULL, ped0, ped1, b2, b3);
+}
+inline void _0xC9B528B5CB1222A6(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc9b528b5cb1222a6ULL, ped0, any1);
+}
+inline bool _0xCA018921C3D2107A(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xca018921c3d2107aULL, ped0);
+}
+inline bool _0xCAFD8DEBD7A755B7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcafd8debd7a755b7ULL, i0);
+}
+inline void _0xCC6FFA99B91E0EFC(Base::Ped ped0, int i1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcc6ffa99b91e0efcULL, ped0, i1, b2, b3);
+}
+inline bool _0xCD6103EB2469194B() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcd6103eb2469194bULL);
+}
+inline bool _0xCE9DC6B2D62696E0(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xce9dc6b2d62696e0ULL, ped0);
+}
+inline void _0xCF589DFC76C97EBE(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcf589dfc76c97ebeULL, ped0, i1);
+}
+inline Base::Any _0xCF902F3C2A90438D(int i0, Base::Vector3 vec1, float f2, bool b3, bool b4, bool b5, Base::Any any6, bool b7, float f8, Base::Any any9, int i10) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xcf902f3c2a90438dULL, i0, vec1, f2, b3, b4, b5, any6, b7, f8, any9, i10);
+}
+inline bool _0xCFA7227120B4BF6D(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcfa7227120b4bf6dULL, entity0, i1);
+}
+inline void _0xCFD4D778F92C407C(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcfd4d778f92c407cULL, ped0);
+}
+inline int _0xD02624B2F79FC723(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd02624b2f79fc723ULL, ped0);
+}
+inline Base::Entity _0xD067A1AF27B1112F(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xd067a1af27b1112fULL, any0);
+}
+inline void _0xD1E1C64DF6DEA04F(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd1e1c64df6dea04fULL, ped0, i1, b2);
+}
+inline std::uint32_t _0xD2089D29DD0ED348(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xd2089d29dd0ed348ULL, ped0);
+}
+inline void _0xD34A375954DCB0DA(Base::Ped ped0, std::uint32_t hash1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd34a375954dcb0daULL, ped0, hash1, b2);
+}
+inline void _0xD3D194E53D8A2876(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd3d194e53d8a2876ULL, entity0);
+}
+inline void _0xD4284D0DB6C62766(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd4284d0db6c62766ULL, ped0, i1);
+}
+inline void _0xD5EB02416EA6AA82(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd5eb02416ea6aa82ULL, ped0, b1);
+}
+inline int _0xD694CD2B5ED980B4(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd694cd2b5ed980b4ULL, ped0);
+}
+inline std::uint32_t _0xD7A983AE08CAD2D6(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xd7a983ae08cad2d6ULL, ped0);
+}
+inline bool _0xD90C8057DCE6B7D1(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd90c8057dce6b7d1ULL, ped0);
+}
+inline void _0xD97D0242193AB931(Base::Ped ped0, float f1, std::uint32_t hash2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd97d0242193ab931ULL, ped0, f1, hash2);
+}
+inline bool _0xD9AFB32292EBFD3B(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd9afb32292ebfd3bULL, ped0);
+}
+inline void _0xD9EA3C9383EA2D5F(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd9ea3c9383ea2d5fULL, any0);
+}
+inline Base::Any _0xDA5A36CE85898F68(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xda5a36ce85898f68ULL, hash0);
+}
+inline void _0xDB77266A4B13AB46(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdb77266a4b13ab46ULL, ped0, hash1);
+}
+inline bool _0xDC00F71BFBAAAB90(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdc00f71bfbaaab90ULL, entity0);
+}
+inline bool _0xDC5C6EEADB8B5D41(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdc5c6eeadb8b5d41ULL, i0);
+}
+inline bool _0xDD4463DDB0170BA1(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdd4463ddb0170ba1ULL, ped0);
+}
+inline void _0xDD8467BEF78551EA(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdd8467bef78551eaULL, i0, hash1);
+}
+inline void _0xDECA532CA1D5FD7E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdeca532ca1d5fd7eULL, i0);
+}
+inline void _0xE15FC0E50D632A34(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe15fc0e50d632a34ULL, ped0);
+}
+inline void _0xE25769A7AD5DB275(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe25769a7ad5db275ULL, ped0, i1, b2);
+}
+inline bool _0xE635BEA1F614CD7F(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe635bea1f614cd7fULL, ped0);
+}
+inline int _0xE8C86614412E22BD(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe8c86614412e22bdULL, ped0, i1);
+}
+inline void _0xE938BD84E5FBA373(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe938bd84e5fba373ULL, ped0, i1);
+}
+inline void _0xE949B37B74251850(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe949b37b74251850ULL, ped0, i1);
+}
+inline void _0xE9B709953296CC38(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe9b709953296cc38ULL, i0, i1);
+}
+inline float _0xE9FD50E9639E69CC(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xe9fd50e9639e69ccULL, ped0);
+}
+inline bool _0xEA1AD4B9D17F9CB9(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xea1ad4b9d17f9cb9ULL, ped0);
+}
+inline void _0xEA1AD9F269938B4E(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xea1ad9f269938b4eULL, ped0, b1);
+}
+inline int _0xEA39920003C072AF(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xea39920003c072afULL, ped0, i1);
+}
+inline void _0xEA8C9C6AE5A5C392(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xea8c9c6ae5a5c392ULL, ped0, i1, b2);
+}
+inline int _0xEAEE5B3A3646ABBF(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xeaee5b3a3646abbfULL, i0, i1);
+}
+inline void _0xEBAC1F71D1A4A2E0(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xebac1f71d1a4a2e0ULL, ped0, i1);
+}
+inline void _0xEBD9415696ACCF5C(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xebd9415696accf5cULL, ped0);
+}
+inline bool _0xEC17EE9CC45CD0F3(Base::Ped ped0, Base::Any* ref1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xec17ee9cc45cd0f3ULL, ped0, ref1, b2);
+}
+inline bool _0xEC62D94C3159124C(Base::Ped ped0, Base::Vehicle vehicle1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xec62d94c3159124cULL, ped0, vehicle1);
+}
+inline void _0xECDECAA4EBA97F19(Base::Ped ped0, bool b1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xecdecaa4eba97f19ULL, ped0, b1, i2);
+}
+inline void _0xEE6A12B8EBB94842(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee6a12b8ebb94842ULL, ped0, hash1);
+}
+inline Base::Vector3 _0xEF631C3EEEA7FB66(Base::Ped ped0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xef631c3eeea7fb66ULL, ped0, f1);
+}
+inline void _0xEFD72B9234D304F3(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xefd72b9234d304f3ULL, ped0, i1);
+}
+inline void _0xF06F288995004337(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf06f288995004337ULL, ped0, b1);
+}
+inline void _0xF0959BCF3DE80019(Base::Any any0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf0959bcf3de80019ULL, any0, any1);
+}
+inline void _0xF2E666008D26ABD8(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf2e666008d26abd8ULL, ped0);
+}
+inline void _0xF3043095112DFF9F(Base::Ped ped0, Base::Ped ped1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf3043095112dff9fULL, ped0, ped1, b2, b3);
+}
+inline float _0xF377EDDFD1720842(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xf377eddfd1720842ULL, ped0, i1);
+}
+inline void _0xF390851D9963DA7B(Base::Entity entity0, Base::Vehicle vehicle1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf390851d9963da7bULL, entity0, vehicle1);
+}
+inline Base::Any _0xF70DA920004908BA(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xf70da920004908baULL, ped0);
+}
+inline void _0xF7502F4A60B3D0A0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf7502f4a60b3d0a0ULL, i0);
+}
+inline void _0xF83F8C7E731618B1(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf83f8c7e731618b1ULL, ped0);
+}
+inline void _0xF9FD66AF8509B6C3(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf9fd66af8509b6c3ULL, f0);
+}
+inline bool _0xFA97E4101A5D2F1E(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfa97e4101a5d2f1eULL, entity0, entity1);
+}
+inline void _0xFACA287A3CDA126B(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfaca287a3cda126bULL, ped0, i1);
+}
+inline bool _0xFD2A24DE2B008690(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfd2a24de2b008690ULL, ped0);
+}
+inline void _0xFD9C071918446FC4(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfd9c071918446fc4ULL, ped0, f1);
+}
+inline bool _0xFDAB495C21F6C315(Base::Ped ped0, int i1, float f2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfdab495c21f6c315ULL, ped0, i1, f2);
+}
+inline void _0xFDF5C2281251A7EC(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfdf5c2281251a7ecULL, ped0, i1);
+}
+inline void _0xFE4BBB412D32DD2E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfe4bbb412d32dd2eULL);
+}
+inline bool _0xFEFB9B03C69ACE9A(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfefb9b03c69ace9aULL, ped0);
+}
 } // namespace PED
 
 namespace PERSCHAR {
@@ -4237,6 +7737,13 @@ inline void _SET_PERSCHAR_OUTFIT(int p0, int p1) noexcept {
 }
 inline void _SET_PERSCHAR_SCHEDULE(int p0, int p1) noexcept {
   Base::NativeInvoker::Invoke<void>(0x513a2986e7829a0cULL, p0, p1);
+}
+
+inline int VI_GET_PERSCHAR_CHARACTER_HASH(Base::Entity persChar) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe14d40f7f7b2b95dULL, persChar);
+}
+inline Base::Entity VI_GET_PERSISTENT_CHARACTER(std::uint32_t characterHash) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xcff4391aeed220a9ULL, characterHash);
 }
 } // namespace PERSCHAR
 
@@ -4477,6 +7984,1259 @@ inline void _SPECIAL_ABILITY_SET_DISABLED(Base::Entity p0, int p1,
                                           int p2) noexcept {
   Base::NativeInvoker::Invoke<void>(0x10fe878a519c8447ULL, p0, p1, p2);
 }
+
+inline void GIVE_PLAYER_RAGDOLL_CONTROL(Base::Ped player, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc10b2518dedec47cULL, player, toggle);
+}
+inline bool IS_PLAYER_BEING_ARRESTED_C7F3() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc7f3eaefab7558edULL);
+}
+inline bool IS_PLAYER_ONLINE() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbd224f14acbc17c1ULL);
+}
+inline void REMOVE_SCRIPT_FIRE_POSITION() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x35decf1a3b15507bULL);
+}
+inline void SET_DISABLE_AMBIENT_MELEE_MOVE(Base::Ped player, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe34ddddeb5dce9f9ULL, player, toggle);
+}
+inline void SET_POLICE_IGNORE_PLAYER(Base::Ped player, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3cdc5451252f7504ULL, player, toggle);
+}
+inline void SET_WANTED_LEVEL_DIFFICULTY(Base::Ped player, float difficulty) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6a7eca88bd1256ceULL, player, difficulty);
+}
+inline void VI_CHARGE_SPECIAL_ABILITY(Base::Ped ped, int abilityType, float amount, bool flagA, bool flagB) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8c63a2329e25363cULL, ped, abilityType, amount, flagA, flagB);
+}
+inline void VI_FILL_PLAYER_SPECIAL_ABILITY_PART(Base::Ped ped, int abilityType, int part) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfbaec2554bc03245ULL, ped, abilityType, part);
+}
+inline int VI_GET_PLAYER_CHARACTER_HASH(int playerIndex) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6bb683fc651cce47ULL, playerIndex);
+}
+inline float VI_GET_PLAYER_SPECIAL_ABILITY_AMOUNT(Base::Ped ped, int abilityType) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xcb46515410d66217ULL, ped, abilityType);
+}
+inline Base::Entity VI_GET_SECONDARY_PLAYER_PED() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xda47d31e9be29968ULL);
+}
+inline void VI_RAISE_PLAYER_WANTED_LEVEL(Base::Ped player, int level) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x88c97e5e37d82c5fULL, player, level);
+}
+inline void VI_RESET_PLAYER_SPECIAL_ABILITY(Base::Ped ped, int abilityType) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5c6f8422c801ae63ULL, ped, abilityType);
+}
+
+inline void _0x00F6E2618E1D85F7(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x00f6e2618e1d85f7ULL, i0);
+}
+inline bool _0x0250A25D02FF11AC() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0250a25d02ff11acULL);
+}
+inline bool _0x0272DACEE5EA99AD(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0272dacee5ea99adULL, i0, ref1);
+}
+inline void _0x0321DB0FF7E8A7FE(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0321db0ff7e8a7feULL, i0, i1);
+}
+inline void _0x05A8BB5E53B65B80(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x05a8bb5e53b65b80ULL, i0);
+}
+inline int _0x079CC8ACD422F8FD() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x079cc8acd422f8fdULL);
+}
+inline bool _0x07A98578D6B1A671(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x07a98578d6b1a671ULL, i0);
+}
+inline bool _0x0872A3BC859C70FC(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0872a3bc859c70fcULL, i0, i1, ref2);
+}
+inline void _0x095E71ED26659C90(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x095e71ed26659c90ULL, i0, i1);
+}
+inline void _0x0BEF45D465F8523F(Base::Vector3 vec0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0bef45d465f8523fULL, vec0, f1);
+}
+inline bool _0x0C6D702E1CFE82CE(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0c6d702e1cfe82ceULL, any0);
+}
+inline void _0x0CC0B6F6B3F609C7(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0cc0b6f6b3f609c7ULL, i0, i1);
+}
+inline void _0x0CF3C62C507E765A(bool b0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0cf3c62c507e765aULL, b0, i1);
+}
+inline Base::Any _0x0D705C30D6E46F42(Base::Ped ped0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x0d705c30d6e46f42ULL, ped0, i1, any2, i3);
+}
+inline std::uint32_t _0x0E602F844822A017(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0e602f844822a017ULL, any0);
+}
+inline void _0x0F47A25C1177B3F4(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0f47a25c1177b3f4ULL, any0);
+}
+inline void _0x0F8559501E73048A(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0f8559501e73048aULL, i0, i1);
+}
+inline bool _0x10117A64433BD4FA(Base::Vector3 vec0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x10117a64433bd4faULL, vec0, i1, any2);
+}
+inline std::uint32_t _0x1042FF45EADB37E1() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x1042ff45eadb37e1ULL);
+}
+inline void _0x105DBD64EA6217F7(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x105dbd64ea6217f7ULL, ped0);
+}
+inline bool _0x11826210DD9800F0() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x11826210dd9800f0ULL);
+}
+inline std::uint32_t _0x11FC6C41BCF22916(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x11fc6c41bcf22916ULL, ref0);
+}
+inline void _0x120682EEA28614CE(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x120682eea28614ceULL, ref0);
+}
+inline bool _0x127634E91716C1A1(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x127634e91716c1a1ULL, i0, b1);
+}
+inline void _0x1347937AA833A71A(int i0, Base::Vector3 vec1, Base::Entity entity2, bool b3, int i4, float f5, Base::Vector3 vec6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1347937aa833a71aULL, i0, vec1, entity2, b3, i4, f5, vec6);
+}
+inline void _0x1398B9B9FEC0649D(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1398b9b9fec0649dULL, i0, ref1);
+}
+inline void _0x15233839FD942F2F(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x15233839fd942f2fULL, i0, b1);
+}
+inline int _0x1686F04F5757B0FB() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1686f04f5757b0fbULL);
+}
+inline bool _0x16C336425232BA14(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x16c336425232ba14ULL, any0);
+}
+inline void _0x16CA1E254AE061BD(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x16ca1e254ae061bdULL, i0, f1);
+}
+inline void _0x19029EC4DFC9512D(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x19029ec4dfc9512dULL, i0, hash1);
+}
+inline void _0x1932244C80CF42D2(int i0, Base::Any any1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1932244c80cf42d2ULL, i0, any1, i2, i3);
+}
+inline void _0x19FD7C058006B8CD(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x19fd7c058006b8cdULL, i0, ref1);
+}
+inline void _0x1A909A105245CF7D(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1a909a105245cf7dULL, entity0, i1);
+}
+inline int _0x1AD78A0216DC5A93(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1ad78a0216dc5a93ULL, i0);
+}
+inline void _0x1B4FFB599E891ED5(int i0, int i1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1b4ffb599e891ed5ULL, i0, i1, any2);
+}
+inline void _0x1BEBB141206D576B(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1bebb141206d576bULL, i0, i1);
+}
+inline bool _0x1D3E605C8C266E8F(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1d3e605c8c266e8fULL, i0, any1);
+}
+inline void _0x1E2183CFA8476A5B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1e2183cfa8476a5bULL, i0);
+}
+inline void _0x1F8E421B2B0BE4E2(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1f8e421b2b0be4e2ULL, i0);
+}
+inline bool _0x1F92EB6E86D71533(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1f92eb6e86d71533ULL, i0, i1, i2, ref3);
+}
+inline void _0x1FA587E85DE97A2A(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1fa587e85de97a2aULL, ped0, b1);
+}
+inline bool _0x2082B2A2816D154D(int i0, int i1, int i2, Base::Vector3* outVec3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2082b2a2816d154dULL, i0, i1, i2, outVec3);
+}
+inline void _0x21568C7116B0B85B(Base::Ped ped0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x21568c7116b0b85bULL, ped0, b1, b2);
+}
+inline void _0x23B6603D00ED49EC(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x23b6603d00ed49ecULL, any0);
+}
+inline void _0x255C369E30953857(int i0, Base::Vector3 vec1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x255c369e30953857ULL, i0, vec1, b2, b3);
+}
+inline bool _0x28C9D763666638E0(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x28c9d763666638e0ULL, i0);
+}
+inline int _0x2914A92283CD0C67(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2914a92283cd0c67ULL, i0);
+}
+inline void _0x2A5FB5EBF1CD7145(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2a5fb5ebf1cd7145ULL, i0);
+}
+inline int _0x2B0F9CBA8D1367CD(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any* ref4, Base::Any any5, Base::Any any6, Base::Any any7, Base::Any* ref8, Base::Any any9, Base::Any any10, Base::Any any11, Base::Any any12, Base::Any any13, Base::Any any14, Base::Any any15, Base::Any* ref16, Base::Any any17, Base::Any any18, Base::Any any19, Base::Any* ref20, int i21) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2b0f9cba8d1367cdULL, any0, any1, any2, any3, ref4, any5, any6, any7, ref8, any9, any10, any11, any12, any13, any14, any15, ref16, any17, any18, any19, ref20, i21);
+}
+inline bool _0x2B97DF47AF6EA711() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2b97df47af6ea711ULL);
+}
+inline void _0x2BE0C75F0255927C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2be0c75f0255927cULL, i0);
+}
+inline std::uint32_t _0x2C9D74213EE6EBC6(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x2c9d74213ee6ebc6ULL, any0);
+}
+inline void _0x2DE77B7763A8DBB0(Base::Entity entity0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2de77b7763a8dbb0ULL, entity0, i1, f2);
+}
+inline void _0x2DF725BF818561D3(int i0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2df725bf818561d3ULL, i0, i1, i2, i3);
+}
+inline void _0x30C8ED8D2018A988(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x30c8ed8d2018a988ULL, i0, f1);
+}
+inline void _0x30E8571B2AD85E6A(Base::Ped ped0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x30e8571b2ad85e6aULL, ped0, f1, f2);
+}
+inline Base::Entity _0x310E70095B7F69CA(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x310e70095b7f69caULL, i0, i1);
+}
+inline bool _0x317FC19343F91A7B(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x317fc19343f91a7bULL, ped0);
+}
+inline float _0x31E7474CF5A25DAC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x31e7474cf5a25dacULL, i0);
+}
+inline void _0x33C12DA87A6E1196(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x33c12da87a6e1196ULL, i0, b1);
+}
+inline void _0x33D253FD995F1CE2(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x33d253fd995f1ce2ULL, hash0, i1);
+}
+inline void _0x33E6427C2AD626D6(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x33e6427c2ad626d6ULL, i0);
+}
+inline int _0x344BA8917949F47F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x344ba8917949f47fULL, i0);
+}
+inline bool _0x3485F4AEA9569DED(int i0, int i1, Base::Vector3* outVec2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3485f4aea9569dedULL, i0, i1, outVec2);
+}
+inline void _0x34F56E76DC3AA7C8(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x34f56e76dc3aa7c8ULL, b0);
+}
+inline void _0x35C0E668B47569B5(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x35c0e668b47569b5ULL, i0);
+}
+inline void _0x35C71FAC24C9D519(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x35c71fac24c9d519ULL, i0, vec1);
+}
+inline bool _0x36281907A619C964(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x36281907a619c964ULL, entity0, i1);
+}
+inline float _0x3667B44F0B027E92(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x3667b44f0b027e92ULL, entity0, i1);
+}
+inline void _0x36689205015F57C6(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x36689205015f57c6ULL, i0, vec1);
+}
+inline void _0x370CEFE995818886(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x370cefe995818886ULL, f0);
+}
+inline void _0x37108DFD10146EFA(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x37108dfd10146efaULL, b0);
+}
+inline bool _0x379D9C2ABBEBA368() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x379d9c2abbeba368ULL);
+}
+inline bool _0x382E44B1F99F91B5(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x382e44b1f99f91b5ULL, i0, ref1);
+}
+inline Base::Any _0x3917CCB414B4228D(int i0, int i1, int i2, bool b3, Base::Any any4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x3917ccb414b4228dULL, i0, i1, i2, b3, any4, i5);
+}
+inline bool _0x3960C73EA0A64600(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3960c73ea0a64600ULL, i0);
+}
+inline void _0x3A33291F0FB70F9A() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a33291f0fb70f9aULL);
+}
+inline void _0x3AF152C8B50EC629(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3af152c8b50ec629ULL, i0, f1);
+}
+inline int _0x3BD829C2732F126A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3bd829c2732f126aULL, i0);
+}
+inline void _0x3CEB6BF68C309CC0(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3ceb6bf68c309cc0ULL, i0, i1);
+}
+inline void _0x3D243633C505CAE3(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3d243633c505cae3ULL, i0, f1);
+}
+inline float _0x3D2CC1941DB023F0(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x3d2cc1941db023f0ULL, i0);
+}
+inline void _0x3DF5AF260BEF017B(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3df5af260bef017bULL, i0, i1);
+}
+inline void _0x3E19E6E89A725429(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3e19e6e89a725429ULL, i0, ref1);
+}
+inline void _0x3EE8264B24D69DA8(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3ee8264b24d69da8ULL, i0, f1);
+}
+inline void _0x3F29BC097139E9E0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3f29bc097139e9e0ULL, i0);
+}
+inline void _0x3F46B351D9994B21(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3f46b351d9994b21ULL, i0, hash1);
+}
+inline void _0x3F4D07D3293F5738(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3f4d07d3293f5738ULL, ped0, b1);
+}
+inline bool _0x40077D8A2516D4DC() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x40077d8a2516d4dcULL);
+}
+inline void _0x4095C5D4D9C37B64(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4095c5d4d9c37b64ULL, i0, f1);
+}
+inline void _0x40BAB5B3BF4A5426(Base::Entity entity0, bool b1, int i2, float f3, float f4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x40bab5b3bf4a5426ULL, entity0, b1, i2, f3, f4);
+}
+inline void _0x40CFD84F380A3AC0(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x40cfd84f380a3ac0ULL, i0, ref1);
+}
+inline bool _0x40EE23F48CCDCC65(Base::Vector3 vec0, Base::Vector3 vec1, int i2, Base::Ped ped3, int i4, bool b5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x40ee23f48ccdcc65ULL, vec0, vec1, i2, ped3, i4, b5);
+}
+inline bool _0x4120447EF3E09F9E(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4120447ef3e09f9eULL, i0, any1);
+}
+inline int _0x43248C3614268FBD(Base::Any* ref0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x43248c3614268fbdULL, ref0, ref1);
+}
+inline void _0x43DE909335093488(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x43de909335093488ULL, i0);
+}
+inline bool _0x4433B5071F5FDAB2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4433b5071f5fdab2ULL, i0);
+}
+inline bool _0x452DF102B925F743(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x452df102b925f743ULL, i0, i1, ref2);
+}
+inline void _0x4541F51EECC19AE1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4541f51eecc19ae1ULL, i0);
+}
+inline bool _0x45CF7A3B32D3D988(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x45cf7a3b32d3d988ULL, i0, entity1);
+}
+inline void _0x45D685814FA02FEC(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x45d685814fa02fecULL, i0, f1);
+}
+inline bool _0x45E7400267E0181B(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x45e7400267e0181bULL, i0, i1, i2, ref3);
+}
+inline void _0x476D759F624BD885(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x476d759f624bd885ULL, i0, hash1);
+}
+inline bool _0x481800777FFB3580(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x481800777ffb3580ULL, vehicle0);
+}
+inline bool _0x484BDE13288DF543(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x484bde13288df543ULL, i0, i1, i2, ref3);
+}
+inline bool _0x48C6960883FA7617(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x48c6960883fa7617ULL, i0, i1, ref2);
+}
+inline bool _0x4940038CC22DA48C(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4940038cc22da48cULL, entity0);
+}
+inline void _0x49C4F0018C4927CC(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x49c4f0018c4927ccULL, i0, ref1);
+}
+inline void _0x49FA947272EDF6CF(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x49fa947272edf6cfULL, any0);
+}
+inline void _0x4A36708A59FA5270(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4a36708a59fa5270ULL, i0, any1);
+}
+inline float _0x4A845CCF34305926(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x4a845ccf34305926ULL, i0);
+}
+inline void _0x4A921D6297615511(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4a921d6297615511ULL, i0);
+}
+inline bool _0x4C2A12F35187DD87(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4c2a12f35187dd87ULL, vehicle0);
+}
+inline int _0x4C941FA2C85614FE(std::uint32_t hash0, Base::Vector3 vec1, Base::Entity entity2, Base::Vector3 vec3, bool b4, bool b5, int i6, bool b7, bool b8) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4c941fa2c85614feULL, hash0, vec1, entity2, vec3, b4, b5, i6, b7, b8);
+}
+inline bool _0x4C95611645602345(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4c95611645602345ULL, hash0);
+}
+inline void _0x4D5F7DEC800379F1(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4d5f7dec800379f1ULL, i0, entity1);
+}
+inline bool _0x4DE9EE52F9F0508C(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4de9ee52f9f0508cULL, i0, ref1);
+}
+inline bool _0x4E2819059500D803(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4e2819059500d803ULL, i0, i1, ref2);
+}
+inline void _0x4EC4A0C4EDAF53C4(Base::Entity entity0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4ec4a0c4edaf53c4ULL, entity0, i1, f2);
+}
+inline void _0x4EF83194F9141FBD(Base::Any any0, int i1, bool b2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4ef83194f9141fbdULL, any0, i1, b2, i3);
+}
+inline Base::Entity _0x4F82B1292711B1BA(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x4f82b1292711b1baULL, i0, i1);
+}
+inline void _0x4FA3A918D3A62600(std::uint32_t hash0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4fa3a918d3a62600ULL, hash0, f1);
+}
+inline void _0x4FBF328F0E1881D9(int i0, Base::Entity entity1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4fbf328f0e1881d9ULL, i0, entity1, b2);
+}
+inline void _0x500B1E24F3ADC6D1(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x500b1e24f3adc6d1ULL, i0, i1, i2);
+}
+inline int _0x5200D00C0C67AB21(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5200d00c0c67ab21ULL, i0);
+}
+inline void _0x5223E33416987939(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5223e33416987939ULL, i0, ref1);
+}
+inline void _0x52BAA7CC38F38D5B(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x52baa7cc38f38d5bULL, any0);
+}
+inline void _0x52D6F505B13A14A4(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x52d6f505b13a14a4ULL, i0);
+}
+inline void _0x54A7A9BEF9C3D1B2(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54a7a9bef9c3d1b2ULL, i0, b1);
+}
+inline float _0x54EB353FB695866D(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x54eb353fb695866dULL, ped0);
+}
+inline void _0x57B35A271FB52BD2(Base::Ped ped0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x57b35a271fb52bd2ULL, ped0, f1, b2);
+}
+inline int _0x57CE93EFA49B9295(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x57ce93efa49b9295ULL, hash0, i1);
+}
+inline void _0x58ECF63BF0556EC8(int i0, Base::Vector3 vec1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x58ecf63bf0556ec8ULL, i0, vec1, f2);
+}
+inline void _0x58ED5B3D7759DB80(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x58ed5b3d7759db80ULL, i0, f1);
+}
+inline void _0x5960D85E51D7D4E1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5960d85e51d7d4e1ULL, i0);
+}
+inline void _0x5A42A88C8E7AD8BB(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a42a88c8e7ad8bbULL, i0, i1, i2);
+}
+inline void _0x5A8ADE4B0F7A70F5(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a8ade4b0f7a70f5ULL, i0, i1);
+}
+inline void _0x5B05B42C8B16249B(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b05b42c8b16249bULL, b0);
+}
+inline void _0x5BAF165C48306867() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5baf165c48306867ULL);
+}
+inline void _0x5C14911DCD0BCDF9(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5c14911dcd0bcdf9ULL, ped0, f1);
+}
+inline Base::Entity _0x5C2CB31B3FF34ADB() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x5c2cb31b3ff34adbULL);
+}
+inline void _0x5C7300FDB87C96D6(Base::Ped ped0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5c7300fdb87c96d6ULL, ped0, b1, b2);
+}
+inline void _0x5C99C16D0BAD88EF(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5c99c16d0bad88efULL, entity0, i1);
+}
+inline void _0x5CFF2D77BF7C43F5(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5cff2d77bf7c43f5ULL, i0);
+}
+inline void _0x5D4685E6C5EFEE4F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5d4685e6c5efee4fULL);
+}
+inline void _0x5E217FC139B197E3(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5e217fc139b197e3ULL, i0, ref1);
+}
+inline void _0x5F097CD78E049BE2() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5f097cd78e049be2ULL);
+}
+inline bool _0x5F1FCCF0AE7A57DB(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5f1fccf0ae7a57dbULL, i0);
+}
+inline void _0x5FA7F3EA1E9AB816(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5fa7f3ea1e9ab816ULL, any0);
+}
+inline bool _0x6123E19EF13A5583(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6123e19ef13a5583ULL, i0);
+}
+inline void _0x6176263D9ADFEB38(std::uint32_t hash0, Base::Entity entity1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6176263d9adfeb38ULL, hash0, entity1, any2);
+}
+inline bool _0x618C23260BB535A9() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x618c23260bb535a9ULL);
+}
+inline bool _0x61A08CBC8E835091(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x61a08cbc8e835091ULL, i0, i1);
+}
+inline bool _0x6289CDECA0F87635(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6289cdeca0f87635ULL, entity0, i1);
+}
+inline void _0x62D6FDFEA82F839E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x62d6fdfea82f839eULL, i0);
+}
+inline void _0x6377BDA09140EF83(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6377bda09140ef83ULL, i0, i1);
+}
+inline void _0x644F42ECD6C19481(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x644f42ecd6c19481ULL, b0);
+}
+inline void _0x6462C1BE6BD5B700(std::uint32_t hash0, Base::Entity entity1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6462c1be6bd5b700ULL, hash0, entity1, any2);
+}
+inline bool _0x6537F43C1BA186C5(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6537f43c1ba186c5ULL, i0, i1, ref2);
+}
+inline bool _0x653DF80E741CFB2E(int i0, Base::Vehicle vehicle1, Base::Vector3 vec2, float f3, float f4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x653df80e741cfb2eULL, i0, vehicle1, vec2, f3, f4);
+}
+inline bool _0x65C66DBA6C3C6A4B(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x65c66dba6c3c6a4bULL, i0, i1, i2, ref3);
+}
+inline bool _0x66290311F0CBB909() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x66290311f0cbb909ULL);
+}
+inline bool _0x67EA04702D722FD5(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x67ea04702d722fd5ULL, i0, i1, ref2);
+}
+inline int _0x67F00F0822E9711A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x67f00f0822e9711aULL, i0);
+}
+inline void _0x6835F9ADE2D4DF71(int i0, bool b1, float f2, bool b3, float f4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6835f9ade2d4df71ULL, i0, b1, f2, b3, f4);
+}
+inline void _0x6880512C68E877A4(int i0, std::uint32_t hash1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6880512c68e877a4ULL, i0, hash1, i2);
+}
+inline void _0x68AB1A770D784686(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x68ab1a770d784686ULL, i0, f1);
+}
+inline bool _0x68BFF247DAC48441(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x68bff247dac48441ULL, i0, entity1);
+}
+inline bool _0x6A6B0A7AC35D2D29(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6a6b0a7ac35d2d29ULL, i0, i1, i2, ref3);
+}
+inline void _0x6A9862855B3B2CB4(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6a9862855b3b2cb4ULL, any0);
+}
+inline bool _0x6AB115D955C103DB(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6ab115d955c103dbULL, i0, any1);
+}
+inline void _0x6BE770A989A03770() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6be770a989a03770ULL);
+}
+inline bool _0x6C86541175C8A400(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6c86541175c8a400ULL, i0, i1, any2);
+}
+inline bool _0x6CCA5195C8F61FA8(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6cca5195c8f61fa8ULL, hash0);
+}
+inline void _0x6D028598F91FEBEC(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6d028598f91febecULL, i0, vec1);
+}
+inline void _0x6DE1B7DFF88BCCBE(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6de1b7dff88bccbeULL, i0, vec1);
+}
+inline void _0x6FA839AEDCE7E1F0(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6fa839aedce7e1f0ULL, b0);
+}
+inline void _0x6FB943AA32795E6E(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6fb943aa32795e6eULL, i0, i1);
+}
+inline int _0x6FD083FFCF8D1155(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6fd083ffcf8d1155ULL, hash0);
+}
+inline void _0x7042B9CCAD69C9EC(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7042b9ccad69c9ecULL, i0, b1);
+}
+inline void _0x738CECCD5D3E098C(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x738ceccd5d3e098cULL, i0, ref1);
+}
+inline void _0x74C5D2DAF356C98E(Base::Ped ped0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x74c5d2daf356c98eULL, ped0, i1, f2);
+}
+inline bool _0x760409C0C75079C0() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x760409c0c75079c0ULL);
+}
+inline void _0x77F2547ADB18F370(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x77f2547adb18f370ULL, i0, f1);
+}
+inline int _0x77F6F7E56E58787C() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x77f6f7e56e58787cULL);
+}
+inline bool _0x78E472443269B83F(int i0, Base::Vector3 vec1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x78e472443269b83fULL, i0, vec1, b2, b3);
+}
+inline void _0x78EDA3613BACC1C1(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x78eda3613bacc1c1ULL, f0);
+}
+inline void _0x792FBBF0DA35D0F9() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x792fbbf0da35d0f9ULL);
+}
+inline Base::Entity _0x7BD20023EF9828A2(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x7bd20023ef9828a2ULL, i0, i1, i2);
+}
+inline int _0x7BEA0023BBB4007C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x7bea0023bbb4007cULL, i0);
+}
+inline void _0x7C0C547C04BDE545(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7c0c547c04bde545ULL, i0, b1);
+}
+inline bool _0x7C8D371B53AD0347(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7c8d371b53ad0347ULL, i0, i1, i2, ref3);
+}
+inline void _0x7CFBFA5CE1F132D0(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7cfbfa5ce1f132d0ULL, f0);
+}
+inline void _0x7EB0DE33FDE2E64E(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7eb0de33fde2e64eULL, i0, f1);
+}
+inline void _0x7EC277E8679C958F(std::uint32_t hash0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7ec277e8679c958fULL, hash0, b1);
+}
+inline void _0x7F915646B0FA53CA(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7f915646b0fa53caULL, i0, f1);
+}
+inline void _0x7FB384F8DD8F14DF(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7fb384f8dd8f14dfULL, i0, b1);
+}
+inline bool _0x7FDE211BF54D8DD8() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7fde211bf54d8dd8ULL);
+}
+inline int _0x80354D9FD1E3C19F(int i0, Base::Vector3 vec1, Base::Entity entity2, Base::Vector3 vec3, bool b4, bool b5, int i6, bool b7) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x80354d9fd1e3c19fULL, i0, vec1, entity2, vec3, b4, b5, i6, b7);
+}
+inline bool _0x80DAB6C990766F75(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x80dab6c990766f75ULL, hash0);
+}
+inline void _0x8157FC4FAB4EF884(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8157fc4fab4ef884ULL, i0, b1);
+}
+inline bool _0x81CF99FFBB51FFFD() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x81cf99ffbb51fffdULL);
+}
+inline bool _0x822CE9FAF9E9B7DE(bool b0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x822ce9faf9e9b7deULL, b0);
+}
+inline bool _0x838FC95D5910AAFA(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x838fc95d5910aafaULL, i0, i1, ref2);
+}
+inline void _0x83F2E001054E1B01(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x83f2e001054e1b01ULL, i0, f1);
+}
+inline void _0x8472E3D7B337BF50(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8472e3d7b337bf50ULL, i0, b1);
+}
+inline void _0x85D46A373AFC11FC(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x85d46a373afc11fcULL, i0, ref1);
+}
+inline void _0x86172DA55B3ACE36(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x86172da55b3ace36ULL, entity0);
+}
+inline void _0x878AF648126F5AA0(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x878af648126f5aa0ULL, i0, i1);
+}
+inline void _0x87AEEACD9CD27646(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x87aeeacd9cd27646ULL, hash0, i1);
+}
+inline void _0x8858FA4DABAF01CF(int i0, int i1, float f2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8858fa4dabaf01cfULL, i0, i1, f2, f3);
+}
+inline void _0x8A31B74018B9ED44(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8a31b74018b9ed44ULL, i0, b1);
+}
+inline void _0x8A98AA610C184525(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8a98aa610c184525ULL, i0, ref1);
+}
+inline bool _0x8BA5CC8DCA89ED52(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8ba5cc8dca89ed52ULL, i0);
+}
+inline bool _0x8C7E3B143C915291(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8c7e3b143c915291ULL, i0, any1);
+}
+inline void _0x8D5494F147225499(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d5494f147225499ULL, i0, b1);
+}
+inline int _0x8E7E5529D775CC9F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8e7e5529d775cc9fULL, i0);
+}
+inline bool _0x8F65275C99A73674(int i0, int i1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8f65275c99a73674ULL, i0, i1, b2, b3);
+}
+inline float _0x90E741FD01D39097() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x90e741fd01d39097ULL);
+}
+inline void _0x91076E7ED67819C1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x91076e7ed67819c1ULL, i0);
+}
+inline void _0x924B1FEF0B26A913(bool b0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x924b1fef0b26a913ULL, b0, i1);
+}
+inline bool _0x930F936E10AE013E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x930f936e10ae013eULL, i0);
+}
+inline void _0x948B0AEE2B0AB789(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x948b0aee2b0ab789ULL, i0, i1, i2);
+}
+inline int _0x96151F28F799DF19(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x96151f28f799df19ULL, i0, i1);
+}
+inline void _0x96E1A749575028DD(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x96e1a749575028ddULL, i0, f1);
+}
+inline void _0x9716FF6D86EA6F24(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9716ff6d86ea6f24ULL, i0, f1);
+}
+inline void _0x985271180EE35A67(int i0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x985271180ee35a67ULL, i0, any1, i2);
+}
+inline bool _0x98DD4F2C716723DD(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x98dd4f2c716723ddULL, i0, i1);
+}
+inline void _0x99F1DCCA3222B48B(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x99f1dcca3222b48bULL, i0, i1, i2);
+}
+inline void _0x9A558B3E4F762C70(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9a558b3e4f762c70ULL, i0, i1, b2);
+}
+inline void _0x9A6A856B3A41D3AB(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9a6a856b3a41d3abULL, b0);
+}
+inline void _0x9AFBCFD872BA77EC(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9afbcfd872ba77ecULL, i0, ref1);
+}
+inline void _0x9BC489587F2FAA6A(Base::Vector3 vec0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9bc489587f2faa6aULL, vec0, f1, b2);
+}
+inline void _0x9CC6DDA5C7E2C82E(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9cc6dda5c7e2c82eULL, i0, ref1);
+}
+inline void _0x9CDD08BFDE9ED873(std::uint32_t hash0, int i1, int i2, int i3, int i4, int i5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9cdd08bfde9ed873ULL, hash0, i1, i2, i3, i4, i5);
+}
+inline void _0x9D082B7562BFD308(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9d082b7562bfd308ULL, i0, any1);
+}
+inline void _0x9D6986B2C94D16FD(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9d6986b2c94d16fdULL, i0);
+}
+inline Base::Any _0x9E4F889A82485E21(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x9e4f889a82485e21ULL, i0, any1, i2);
+}
+inline Base::Any _0x9F27CDC3B3F9CCBF(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x9f27cdc3b3f9ccbfULL, any0, i1);
+}
+inline void _0x9F9B421BBF06A4A4(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9f9b421bbf06a4a4ULL, i0, ref1);
+}
+inline bool _0xA04DB08D465E063D(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa04db08d465e063dULL, i0, ref1);
+}
+inline void _0xA0FF88CCEB14A8C0(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa0ff88cceb14a8c0ULL, i0, ref1);
+}
+inline void _0xA124491FF5466661() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa124491ff5466661ULL);
+}
+inline int _0xA165B007F6008060(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa165b007f6008060ULL, i0);
+}
+inline void _0xA39FA4DD3F91F338(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa39fa4dd3f91f338ULL, i0);
+}
+inline bool _0xA490FD69BDBE9F54(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa490fd69bdbe9f54ULL, i0);
+}
+inline bool _0xA4C7A256FEF781ED() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa4c7a256fef781edULL);
+}
+inline void _0xA60F156AFF14261A(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa60f156aff14261aULL, i0, b1);
+}
+inline bool _0xA70D7ED4A603BE28(int i0, std::uint32_t hash1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa70d7ed4a603be28ULL, i0, hash1, ref2);
+}
+inline bool _0xA879DC766CAD02DF(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa879dc766cad02dfULL, i0, i1, any2);
+}
+inline void _0xA8EB713BC9EADFD5(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa8eb713bc9eadfd5ULL, i0, i1);
+}
+inline void _0xA99AE56F6F8C13AB(int i0, Base::Ped ped1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa99ae56f6f8c13abULL, i0, ped1);
+}
+inline void _0xA9E47CBABF8E33DD(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa9e47cbabf8e33ddULL, b0);
+}
+inline Base::Any _0xAA91E3E128F036AA() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xaa91e3e128f036aaULL);
+}
+inline bool _0xAAA541CDE20D92EE() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaaa541cde20d92eeULL);
+}
+inline Base::Any _0xAAB1DA038E5C18C0(Base::Ped ped0, int i1, int i2, Base::Any any3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xaab1da038e5c18c0ULL, ped0, i1, i2, any3, i4);
+}
+inline void _0xABFD1F427D5D3214(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xabfd1f427d5d3214ULL, i0);
+}
+inline void _0xAC416AA38CE5CC87(int i0, Base::Entity entity1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xac416aa38ce5cc87ULL, i0, entity1, ref2);
+}
+inline Base::Any _0xAC4EF8F92E5C040C(int i0, int i1, bool b2, Base::Any any3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xac4ef8f92e5c040cULL, i0, i1, b2, any3, i4);
+}
+inline void _0xAE02983B35A67F71(int i0, Base::Entity entity1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xae02983b35a67f71ULL, i0, entity1, ref2);
+}
+inline void _0xAE493F570ABD521B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xae493f570abd521bULL, i0);
+}
+inline Base::Entity _0xAFEFEECB03608D2A(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xafefeecb03608d2aULL, i0, i1);
+}
+inline bool _0xB0376315DFDECD2D(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb0376315dfdecd2dULL, i0, i1, ref2);
+}
+inline std::uint32_t _0xB25C555AF7717B77(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xb25c555af7717b77ULL, entity0);
+}
+inline Base::Any _0xB330F335BBABBCF7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb330f335bbabbcf7ULL, i0);
+}
+inline void _0xB38E458478468B1A(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb38e458478468b1aULL, vehicle0, b1);
+}
+inline void _0xB448D91A495F1B5F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb448d91a495f1b5fULL);
+}
+inline void _0xB47AFE1F79A7F3AB(Base::Ped ped0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb47afe1f79a7f3abULL, ped0, b1, b2);
+}
+inline bool _0xB48A4EDED52CC46D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb48a4eded52cc46dULL, i0);
+}
+inline void _0xB4C04754C63F26C5(int i0, Base::Vector3 vec1, Base::Entity entity2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb4c04754c63f26c5ULL, i0, vec1, entity2, i3);
+}
+inline void _0xB73A05ABFF4ED420(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb73a05abff4ed420ULL, i0);
+}
+inline void _0xB75562FC1AFDD722(int i0, Base::Entity entity1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb75562fc1afdd722ULL, i0, entity1, b2);
+}
+inline void _0xB7B70316C9EB9659(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb7b70316c9eb9659ULL, i0);
+}
+inline void _0xB916583434FD0762(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb916583434fd0762ULL, i0, f1);
+}
+inline void _0xB97DFBC724BFCF47(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb97dfbc724bfcf47ULL, i0);
+}
+inline void _0xB99A6A1A02BBBC84(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb99a6a1a02bbbc84ULL, b0);
+}
+inline void _0xB99BA0E3611EFFBB(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb99ba0e3611effbbULL, i0, i1);
+}
+inline bool _0xBA435D08165B8026(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xba435d08165b8026ULL, i0, i1, ref2);
+}
+inline bool _0xBB8624235B4B2E37(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbb8624235b4b2e37ULL, i0, i1, ref2);
+}
+inline void _0xBB8CF52675D3F118(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbb8cf52675d3f118ULL, hash0);
+}
+inline void _0xBC6DD5B70B37AD93(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbc6dd5b70b37ad93ULL, i0, f1);
+}
+inline void _0xBC6E96708F707FD3(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbc6e96708f707fd3ULL, i0);
+}
+inline bool _0xBEBA30120A24985E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbeba30120a24985eULL, i0);
+}
+inline bool _0xBECF73D91A46571D(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbecf73d91a46571dULL, i0, i1, i2, ref3);
+}
+inline bool _0xBF3072E0CFFAE89E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbf3072e0cffae89eULL, i0);
+}
+inline bool _0xBFAB5EA7388E1A98() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbfab5ea7388e1a98ULL);
+}
+inline void _0xBFECBD7BB26944AA(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbfecbd7bb26944aaULL, i0, f1);
+}
+inline void _0xC049EED3DA515380(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc049eed3da515380ULL, i0, b1);
+}
+inline void _0xC0A47B91D6754971(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc0a47b91d6754971ULL, i0);
+}
+inline void _0xC0AA44A215CB8933(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc0aa44a215cb8933ULL, i0, ref1);
+}
+inline void _0xC0BACCE30B51C3D2(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc0bacce30b51c3d2ULL, i0, vec1);
+}
+inline void _0xC1633965659D7DBA(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc1633965659d7dbaULL, ped0, b1);
+}
+inline std::uint32_t _0xC1C129DDC33173A2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xc1c129ddc33173a2ULL, i0);
+}
+inline void _0xC38B72A5450365B5(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc38b72a5450365b5ULL, i0, i1);
+}
+inline void _0xC450180DA3DD9F1F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc450180da3dd9f1fULL);
+}
+inline void _0xC4ED6B529523720E(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc4ed6b529523720eULL, i0, i1, i2);
+}
+inline bool _0xC564DBE7301F124C(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc564dbe7301f124cULL, i0, i1, any2);
+}
+inline void _0xC62EB7180D2D9B96(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc62eb7180d2d9b96ULL, i0, b1);
+}
+inline bool _0xC6396759E4A85D45(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc6396759e4a85d45ULL, i0, i1, ref2);
+}
+inline void _0xC6BE24CDE9C138D4(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc6be24cde9c138d4ULL, i0);
+}
+inline void _0xC728BBA9810D5D01(int i0, int i1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc728bba9810d5d01ULL, i0, i1, b2, b3);
+}
+inline bool _0xC7AE675388554FF1(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc7ae675388554ff1ULL, entity0, i1);
+}
+inline void _0xC8CDC967C4EE1412(Base::Vector3 vec0, bool b1, float f2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc8cdc967c4ee1412ULL, vec0, b1, f2, i3);
+}
+inline int _0xC8DE3428BE5FEAE4() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc8de3428be5feae4ULL);
+}
+inline void _0xCAD84A37FF790367(Base::Any any0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcad84a37ff790367ULL, any0, ref1);
+}
+inline void _0xCBF2E7041A83E514(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcbf2e7041a83e514ULL, i0);
+}
+inline void _0xCC94A82A03884C23(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcc94a82a03884c23ULL, ped0, b1);
+}
+inline bool _0xCD925ECB4523357F(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcd925ecb4523357fULL, i0, ref1);
+}
+inline int _0xCE0179A02562841D(Base::Any any0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xce0179a02562841dULL, any0, i1, i2);
+}
+inline void _0xCE0D593AE3BF0383(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xce0d593ae3bf0383ULL, any0);
+}
+inline void _0xCEB595D07A05F84F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xceb595d07a05f84fULL);
+}
+inline bool _0xCEB79E5C9BB2370A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xceb79e5c9bb2370aULL, i0);
+}
+inline void _0xCFA33217B89C90E4(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcfa33217b89c90e4ULL, i0, hash1);
+}
+inline void _0xD00BBC05BA38C563(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd00bbc05ba38c563ULL, i0);
+}
+inline void _0xD05CADA973CF184D(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd05cada973cf184dULL, i0, hash1);
+}
+inline Base::Entity _0xD17899AA468EB30F() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xd17899aa468eb30fULL);
+}
+inline void _0xD19125F05C349A7D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd19125f05c349a7dULL, i0);
+}
+inline void _0xD27A4E61E75152D3(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd27a4e61e75152d3ULL, i0, any1);
+}
+inline void _0xD3A9B7AF2AB611C6(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd3a9b7af2ab611c6ULL, i0);
+}
+inline int _0xD3CF049D2B06083D(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, Base::Any any7, Base::Any any8, Base::Any any9, Base::Any any10, Base::Any any11, Base::Any any12, Base::Any any13, Base::Any any14, Base::Any any15, Base::Any any16, Base::Any any17) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd3cf049d2b06083dULL, any0, any1, any2, any3, any4, any5, any6, any7, any8, any9, any10, any11, any12, any13, any14, any15, any16, any17);
+}
+inline bool _0xD4A05A2A942363DA(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd4a05a2a942363daULL, i0, i1, i2, ref3);
+}
+inline bool _0xD4CB61185D342A33(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd4cb61185d342a33ULL, i0, i1);
+}
+inline void _0xD4F9C2B334B25C21(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd4f9c2b334b25c21ULL, i0, i1);
+}
+inline void _0xD54B365970D5FA20(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd54b365970d5fa20ULL, i0);
+}
+inline void _0xD552A25ECFC8B5DD(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd552a25ecfc8b5ddULL, ped0, i1);
+}
+inline void _0xD5763288B2950DA6(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd5763288b2950da6ULL, i0);
+}
+inline void _0xD5BE0FA996E3E704(int i0, int i1, float f2, float f3, int i4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd5be0fa996e3e704ULL, i0, i1, f2, f3, i4, f5);
+}
+inline void _0xD83F573FD2C90F1C(Base::Entity entity0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd83f573fd2c90f1cULL, entity0, i1, f2);
+}
+inline void _0xD887F29B1E4B71CB() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd887f29b1e4b71cbULL);
+}
+inline void _0xD8D8F1CE7E5BC02B(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd8d8f1ce7e5bc02bULL, ped0);
+}
+inline bool _0xD91F18C8268DCF73() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd91f18c8268dcf73ULL);
+}
+inline void _0xD9EE36D7A7D55161(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd9ee36d7a7d55161ULL, i0, i1, i2);
+}
+inline void _0xDA932CAEE92F54FB(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xda932caee92f54fbULL, i0, any1);
+}
+inline void _0xDAAF288E4A0E2383(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdaaf288e4a0e2383ULL, i0);
+}
+inline std::uint32_t _0xDAE6089FC1D93D22(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xdae6089fc1d93d22ULL, i0);
+}
+inline void _0xDB92BB9C153F1B6B(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdb92bb9c153f1b6bULL, vehicle0, b1);
+}
+inline void _0xDBAEABF8D0727603(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdbaeabf8d0727603ULL, b0);
+}
+inline float _0xDBC5FD94E329B1B7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xdbc5fd94e329b1b7ULL, i0);
+}
+inline void _0xDCB62106D19F9F6E(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdcb62106d19f9f6eULL, i0, f1);
+}
+inline void _0xDE0658B8A0336CC0(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xde0658b8a0336cc0ULL, i0, ref1);
+}
+inline void _0xDE8BEF85898FC871(bool b0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xde8bef85898fc871ULL, b0, b1);
+}
+inline bool _0xDEDAFF13C9A5FF1F(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdedaff13c9a5ff1fULL, i0, any1);
+}
+inline void _0xDF53BC95D788C9F5(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdf53bc95d788c9f5ULL, hash0);
+}
+inline bool _0xE039897F40DCC014(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe039897f40dcc014ULL, i0, i1, ref2);
+}
+inline void _0xE0550C30FFE276C6(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe0550c30ffe276c6ULL, i0, i1, b2);
+}
+inline bool _0xE05F82BA56E21D23(Base::Vector3 vec0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe05f82ba56e21d23ULL, vec0, b1);
+}
+inline void _0xE0D1FF3D2AB4AA5C(Base::Entity entity0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe0d1ff3d2ab4aa5cULL, entity0, i1, f2);
+}
+inline void _0xE269CCAD7058F5EE(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe269ccad7058f5eeULL, i0);
+}
+inline void _0xE41ABC868C0EEA17(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe41abc868c0eea17ULL, any0);
+}
+inline void _0xE511D254B392363D(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe511d254b392363dULL, i0, i1);
+}
+inline void _0xE51744387071BD00(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe51744387071bd00ULL, b0);
+}
+inline void _0xE5D63792B56C6889(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe5d63792b56c6889ULL, i0);
+}
+inline void _0xE62D59D72E80E65E(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe62d59d72e80e65eULL, entity0, i1);
+}
+inline void _0xE63049942B4F0B55(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe63049942b4f0b55ULL, i0, b1);
+}
+inline void _0xE682DACD61620579() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe682dacd61620579ULL);
+}
+inline int _0xE6A54FA37EBEEFF1(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe6a54fa37ebeeff1ULL, i0, b1);
+}
+inline void _0xE7AB508CEB716DB9(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe7ab508ceb716db9ULL, i0, i1);
+}
+inline void _0xE7F3E8D743D569FC(Base::Any* ref0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe7f3e8d743d569fcULL, ref0, i1);
+}
+inline void _0xE8BB5A4A12A329E1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe8bb5a4a12a329e1ULL, i0);
+}
+inline bool _0xE8EB16D7A1645CA2() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe8eb16d7a1645ca2ULL);
+}
+inline void _0xE998671F8936516F(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe998671f8936516fULL, i0, b1);
+}
+inline int _0xEA6D2F94BF0EA4A4(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xea6d2f94bf0ea4a4ULL, i0);
+}
+inline bool _0xEA6D46237CA963C7(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xea6d46237ca963c7ULL, entity0, i1);
+}
+inline void _0xEB7F0F5F5731E5B8() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeb7f0f5f5731e5b8ULL);
+}
+inline bool _0xEDA1A08A5A88D791(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xeda1a08a5a88d791ULL, i0, i1, i2, ref3);
+}
+inline void _0xEDDAD55304277265(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeddad55304277265ULL, i0);
+}
+inline void _0xEE166C178BAE6C3F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee166c178bae6c3fULL, i0);
+}
+inline void _0xEE180F2C60D99935(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee180f2c60d99935ULL, i0);
+}
+inline void _0xEE600F22A0657B1F(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee600f22a0657b1fULL, i0, i1);
+}
+inline void _0xEE97F74570FB187B(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee97f74570fb187bULL, i0, i1);
+}
+inline void _0xEEBFB3D7E307FE5E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeebfb3d7e307fe5eULL);
+}
+inline void _0xEEDC4C8A4BC07989(int i0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeedc4c8a4bc07989ULL, i0, any1, i2);
+}
+inline float _0xEF7E0783BE5A240B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xef7e0783be5a240bULL, i0);
+}
+inline void _0xF01696A418381024(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf01696a418381024ULL, i0, f1);
+}
+inline void _0xF0A78BF97A818BD1(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf0a78bf97a818bd1ULL, i0, hash1);
+}
+inline bool _0xF1249BCCAA424A1E() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf1249bccaa424a1eULL);
+}
+inline Base::Entity _0xF2713A2FA9ED06EC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xf2713a2fa9ed06ecULL, i0);
+}
+inline std::uint32_t _0xF29380B47E3A6801(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xf29380b47e3a6801ULL, i0);
+}
+inline int _0xF3C87E2F9F2FF6B1() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf3c87e2f9f2ff6b1ULL);
+}
+inline bool _0xF43518F1377A2AB1() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf43518f1377a2ab1ULL);
+}
+inline void _0xF4450B5400C2BB2D(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf4450b5400c2bb2dULL, hash0);
+}
+inline void _0xF48DDC9DEA4ABEAA(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf48ddc9dea4abeaaULL, i0, any1);
+}
+inline void _0xF4E59044312A85F6(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf4e59044312a85f6ULL, i0);
+}
+inline Base::Any _0xF5232E6708E87849(Base::Any any0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xf5232e6708e87849ULL, any0, i1, any2, i3);
+}
+inline void _0xF5D69687CA910266(Base::Entity entity0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf5d69687ca910266ULL, entity0, i1, f2);
+}
+inline void _0xF634C00BC3BB6355(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf634c00bc3bb6355ULL, i0, i1);
+}
+inline void _0xF646A4510EBC893F(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf646a4510ebc893fULL, i0, b1);
+}
+inline void _0xF6D6BFE6D03EA251(Base::Ped ped0, int i1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf6d6bfe6d03ea251ULL, ped0, i1, any2);
+}
+inline void _0xF707E2C0E9A5A84B(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf707e2c0e9a5a84bULL, ped0);
+}
+inline bool _0xF7EA3C00D74A1F86(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf7ea3c00d74a1f86ULL, vehicle0);
+}
+inline void _0xF876C0378780331F(int i0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf876c0378780331fULL, i0, f1, f2);
+}
+inline void _0xF9576EEE796A546A(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf9576eee796a546aULL, entity0, i1);
+}
+inline void _0xFA3EA7E79BDE845D(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfa3ea7e79bde845dULL, hash0);
+}
+inline void _0xFB6FD02E5B5417ED(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfb6fd02e5b5417edULL, ped0, f1);
+}
+inline bool _0xFB7F68BFFB948678(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfb7f68bffb948678ULL, ped0);
+}
+inline void _0xFB9613A8A15AECAF(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfb9613a8a15aecafULL, i0, i1);
+}
+inline bool _0xFC9DAA97C5BAA3B1() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfc9daa97c5baa3b1ULL);
+}
+inline float _0xFCF65A8A1F781AF0(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xfcf65a8a1f781af0ULL, i0);
+}
+inline void _0xFD87F42BFDE69021(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfd87f42bfde69021ULL, i0, b1);
+}
+inline void _0xFF04DAC2F12D72B5(int i0, int i1, int i2, int i3, int i4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xff04dac2f12d72b5ULL, i0, i1, i2, i3, i4, f5);
+}
+inline void _0xFFE8FBF09FF2555D(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xffe8fbf09ff2555dULL, any0, i1);
+}
+inline void _0xFFF1E79D2F051FFC(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfff1e79d2f051ffcULL, i0, f1);
+}
 } // namespace PLAYER
 
 namespace POPULATION {
@@ -4504,6 +9264,13 @@ inline void _REMOVE_AMBIENT_AVOIDANCE_RESTRICTION(int p0) noexcept {
 inline void _SET_PED_SHOULD_IGNORE_AVOIDANCE_VOLUMES(Base::Entity p0,
                                                      int p1) noexcept {
   Base::NativeInvoker::Invoke<void>(0xbfe6d77b08b1ecb0ULL, p0, p1);
+}
+
+inline std::uint32_t _0xA95B3C2418E398C3(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xa95b3c2418e398c3ULL, vehicle0);
+}
+inline int _0xD619914E19AA62DD() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd619914e19aa62ddULL);
 }
 } // namespace POPULATION
 
@@ -4571,6 +9338,86 @@ inline Base::Any _GET_HASH_OF_THREAD(int p0) noexcept {
 inline void _REQUEST_THREAD_EXIT(int p0) noexcept {
   Base::NativeInvoker::Invoke<void>(0xa8529b93821b9bceULL, p0);
 }
+
+inline bool DOES_SCRIPT_EXIST(int scriptName) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa30f4c78c1697e9dULL, scriptName);
+}
+inline Base::Vector3 VI_GET_AREA_COORDS(int area) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xf77f6f37ab9b41baULL, area);
+}
+inline int VI_GET_SCRIPT_AREA_BY_NAME(int nameHash) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2c024b662d58a645ULL, nameHash);
+}
+inline Base::Any VI_GET_SCRIPT_ARRAY_BY_NAME(std::uint32_t nameHash) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x131bb29dfa1db33cULL, nameHash);
+}
+inline int VI_GET_SCRIPT_ARRAY_ELEMENT_BY_NAME(std::uint32_t nameHash, int index) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa74f3e653f07cf97ULL, nameHash, index);
+}
+inline int VI_GET_SCRIPT_ARRAY_LENGTH_BY_NAME(std::uint32_t nameHash) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd7871df8f0309f1aULL, nameHash);
+}
+inline Base::Entity VI_GET_SCRIPT_ENTITY_BY_NAME(std::uint32_t nameHash) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x35ac71f2b30d834bULL, nameHash);
+}
+inline int VI_GET_SCRIPT_INDEX_BY_NAME(std::uint32_t nameHash) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x56681708268ee031ULL, nameHash);
+}
+inline Base::Entity VI_GET_SCRIPT_PERSCHAR_BY_NAME(std::uint32_t nameHash) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x3a50de2ea1caa9ddULL, nameHash);
+}
+inline Base::Entity VI_GET_SCRIPT_PROP_BY_NAME(std::uint32_t nameHash) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x50b831d1e99f53a5ULL, nameHash);
+}
+inline Base::Entity VI_GET_SCRIPT_VEHICLE_BY_NAME(std::uint32_t nameHash) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xeb4fcc8e8a932c82ULL, nameHash);
+}
+inline bool VI_IS_POINT_IN_AREA(int area, Base::Vector3 coords) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0ec7d28323e8ff56ULL, area, coords);
+}
+inline bool VI_SET_SCRIPT_ENTITY_BY_NAME(std::uint32_t nameHash, Base::Entity ped) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9c8b8128c3fa0054ULL, nameHash, ped);
+}
+inline bool VI_SET_SCRIPT_PROP_BY_NAME(std::uint32_t nameHash, Base::Entity prop) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x81a8462ce17bb2c0ULL, nameHash, prop);
+}
+inline bool VI_SET_SCRIPT_VEHICLE_BY_NAME(std::uint32_t nameHash, Base::Entity vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x926d3ff8c25a2a61ULL, nameHash, vehicle);
+}
+
+inline void _0x03ED278E087DC09F(std::uint32_t hash0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x03ed278e087dc09fULL, hash0, any1, b2);
+}
+inline int _0x1BB5DAAD21AA23D1(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1bb5daad21aa23d1ULL, vec0);
+}
+inline void _0x34C4F8991623E404(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x34c4f8991623e404ULL, any0);
+}
+inline bool _0x42781B0042461BAD(Base::Object object0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x42781b0042461badULL, object0, ref1);
+}
+inline std::uint32_t _0x6A1E5D2F30F2398B(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x6a1e5d2f30f2398bULL, hash0, i1);
+}
+inline bool _0x969E32AABA75C352(int i0, int i1, int i2, Base::Entity entity3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x969e32aaba75c352ULL, i0, i1, i2, entity3, any4);
+}
+inline void _0x9F6BE602193BA61B(int i0, int i1, int i2, Base::Entity entity3, Base::Any* ref4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9f6be602193ba61bULL, i0, i1, i2, entity3, ref4);
+}
+inline void _0xA1CFFEF1A3F42846(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa1cffef1a3f42846ULL, i0, i1);
+}
+inline bool _0xC20997AF2658F6AD(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc20997af2658f6adULL, i0, i1, any2);
+}
+inline bool _0xE4F7CE1717B715B2(std::uint32_t hash0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe4f7ce1717b715b2ULL, hash0, i1, ref2);
+}
+inline void _0xEF59D745E01C1081(std::uint32_t hash0, bool b1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xef59d745e01c1081ULL, hash0, b1, b2, b3);
+}
 } // namespace SCRIPT
 
 namespace SHAPETEST {
@@ -4610,6 +9457,22 @@ inline int START_SHAPE_TEST_SWEPT_SPHERE(Base::Vector3 p0, Base::Vector3 p1,
   return Base::NativeInvoker::Invoke<int>(0xf608cdcf55a4837cULL, p0, p1, p2, p3,
                                           p4, p5);
 }
+
+inline void _0x0D8AD85198086247(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0d8ad85198086247ULL, any0);
+}
+inline void _0x418326E5C44A0CB2(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x418326e5c44a0cb2ULL, ref0);
+}
+inline void _0x4FE0642E29F94E2F(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4fe0642e29f94e2fULL, any0);
+}
+inline int _0x50842C300C43409C(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2, Base::Any any3, int i4, int i5, int i6) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x50842c300c43409cULL, vec0, vec1, vec2, any3, i4, i5, i6);
+}
+inline void _0x805795B80008F164(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x805795b80008f164ULL, ped0, i1);
+}
 } // namespace SHAPETEST
 
 namespace STATS {
@@ -4642,6 +9505,23 @@ inline void _STAT_ID_INCREMENT_FLOAT(Base::Any p0, float p1) noexcept {
 }
 inline void _STAT_ID_INCREMENT_INT(Base::Any p0, int p1) noexcept {
   Base::NativeInvoker::Invoke<void>(0xfb320da195fe7b16ULL, p0, p1);
+}
+
+inline bool CHAL_MISSION_IS_GOAL_COMPLETE(std::uint32_t missionHash, std::uint32_t goalHash) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x964f8e147088502aULL, missionHash, goalHash);
+}
+inline bool STAT_ID_GET_DATE(Base::Any* statId, Base::Any* date, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x870f945df6893c47ULL, statId, date, i2);
+}
+inline bool STAT_IS_PLAYER_VEHICLE_ABOVE_OCEAN() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa9d50fc8edc2d109ULL);
+}
+
+inline bool _0xA2198AE3A7ABEE4B(Base::Any any0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa2198ae3a7abee4bULL, any0, ref1);
+}
+inline void _0xFE12A1B36E5B0A71(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfe12a1b36e5b0a71ULL, any0, i1);
 }
 } // namespace STATS
 
@@ -4756,6 +9636,128 @@ inline bool _IS_MODEL_AN_OBJECT(Base::Any p0) noexcept {
 }
 inline bool _REMOVE_SCENARIO_ASSET(int p0) noexcept {
   return Base::NativeInvoker::Invoke<bool>(0x35a5067ab1222616ULL, p0);
+}
+
+inline std::uint32_t GET_NUMBER_OF_STREAMING_REQUESTS() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x5e5f5d677af55278ULL);
+}
+inline bool HAS_ANIM_SET_LOADED(int animSet) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaa54b6477a470fbaULL, animSet);
+}
+inline bool HAS_COLLISION_FOR_MODEL_LOADED(std::uint32_t model, Base::Ped ped1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaf22f749c8dec91cULL, model, ped1);
+}
+inline bool IPL_GROUP_SWAP_IS_ACTIVE() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0f62045b14d3b3b1ULL);
+}
+inline void REMOVE_ANIM_SET(int animSet) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8fbdcb9f60cb7219ULL, animSet);
+}
+inline void REQUEST_COLLISION_FOR_MODEL(std::uint32_t model) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8c866061fc2240d2ULL, model);
+}
+inline void SET_PLAYER_SWITCH_OUTRO(Base::Vector3 cameraCoord, Base::Vector3 camRotation, float camFov, float camFarClip, int rotationOrder) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc13aa2ad9e8b21b2ULL, cameraCoord, camRotation, camFov, camFarClip, rotationOrder);
+}
+
+inline void _0x02D2C54BC7F55EA8() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x02d2c54bc7f55ea8ULL);
+}
+inline void _0x05E8F916B13E5B9F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x05e8f916b13e5b9fULL);
+}
+inline void _0x060375BA5678B755(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x060375ba5678b755ULL, i0);
+}
+inline void _0x0FA73EDF06E56BE5(int i0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0fa73edf06e56be5ULL, i0, b1, b2);
+}
+inline std::uint32_t _0x1C5FD52FA5B1E5BE(int i0, int i1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x1c5fd52fa5b1e5beULL, i0, i1, b2, b3);
+}
+inline void _0x24F432657ED52B5A(Base::Any any0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x24f432657ed52b5aULL, any0, any1);
+}
+inline bool _0x2E10519A07E5E22B(std::uint32_t hash0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2e10519a07e5e22bULL, hash0, i1, ref2);
+}
+inline void _0x307E2A711E175731(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x307e2a711e175731ULL, i0, i1);
+}
+inline bool _0x3666A6F0D1E16AE4(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3666a6f0d1e16ae4ULL, ped0, i1, i2);
+}
+inline bool _0x36EB3900A8A0EB2F(Base::Any any0, Base::Any any1, Base::Object object2, int i3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x36eb3900a8a0eb2fULL, any0, any1, object2, i3, b4);
+}
+inline bool _0x40685E48ED5D7DE5(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x40685e48ed5d7de5ULL, entity0);
+}
+inline void _0x444D4E68C11F28C9() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x444d4e68c11f28c9ULL);
+}
+inline void _0x4820097651A478B6() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4820097651a478b6ULL);
+}
+inline void _0x56BA69A9C1652B41() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x56ba69a9c1652b41ULL);
+}
+inline void _0x67680E44A9AF860E(int i0, Base::Ped ped1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x67680e44a9af860eULL, i0, ped1);
+}
+inline bool _0x6935E212F470F8EE(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6935e212f470f8eeULL, ped0, i1);
+}
+inline bool _0x7DE5578A4424564E(Base::Ped ped0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7de5578a4424564eULL, ped0, i1, b2);
+}
+inline bool _0x81BF65AC657CD72E() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x81bf65ac657cd72eULL);
+}
+inline void _0x8CD770D90B402AE8(Base::Any any0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8cd770d90b402ae8ULL, any0, b1);
+}
+inline void _0x92EB55352A36EB37() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x92eb55352a36eb37ULL);
+}
+inline bool _0x96C24F740576EE02(int i0, Base::Entity entity1, bool b2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x96c24f740576ee02ULL, i0, entity1, b2, any3);
+}
+inline void _0x96C6E47F52783B96(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x96c6e47f52783b96ULL, i0, i1);
+}
+inline bool _0xAE5032B6D67DF055(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xae5032b6d67df055ULL, ped0, i1, i2);
+}
+inline bool _0xBB37C9E0E033A2A5(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbb37c9e0e033a2a5ULL, hash0);
+}
+inline void _0xC1C7C0904B53C419(Base::Entity entity0, int i1, Base::Entity entity2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc1c7c0904b53c419ULL, entity0, i1, entity2, i3);
+}
+inline void _0xC2195EB4C8D8B319(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc2195eb4c8d8b319ULL, i0, any1);
+}
+inline void _0xCDF4D1D82322E8B4() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcdf4d1d82322e8b4ULL);
+}
+inline void _0xD0C1413D14AC9171() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd0c1413d14ac9171ULL);
+}
+inline void _0xD40E14D34DE9A5BE() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd40e14d34de9a5beULL);
+}
+inline bool _0xD987FDDB1BFED843(Base::Object object0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd987fddb1bfed843ULL, object0, ref1);
+}
+inline void _0xD9EAEE483BF333D0(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd9eaee483bf333d0ULL, hash0);
+}
+inline std::uint32_t _0xE1B0BCC79A07F917(int i0, int i1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xe1b0bcc79a07f917ULL, i0, i1, b2, b3);
+}
+inline void _0xFD5D0406E0A81C8A(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfd5d0406e0a81c8aULL, i0, b1);
 }
 } // namespace STREAMING
 
@@ -5751,6 +10753,515 @@ inline void _TASK_VEHICLE_DRIVE_TO_POINT_2(Base::Entity p0, Base::Vector3 p1,
                                            int p4) noexcept {
   Base::NativeInvoker::Invoke<void>(0xe17418369adb5767ULL, p0, p1, p2, p3, p4);
 }
+
+inline bool DOES_SCRIPTED_COVER_POINT_EXIST_AT_COORDS(Base::Ped p0, Base::Vehicle p1, bool p2, bool p3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaae34b2f8af34c8eULL, p0, p1, p2, p3);
+}
+inline void SET_NEXT_DESIRED_MOVE_STATE(Base::Vehicle vehicle0, float nextMoveState) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf8608bd96bb7a1e7ULL, vehicle0, nextMoveState);
+}
+inline void TASK_FOLLOW_POINT_ROUTE(Base::Entity entity0, Base::Ped ped, Base::Any p1, Base::Any p2, Base::Any* ref4, Base::Any p3, Base::Any p4, Base::Any p5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x11decfabea00d8d0ULL, entity0, ped, p1, p2, ref4, p3, p4, p5);
+}
+inline void TASK_GO_TO_COORD_ANY_MEANS_EXTRA_PARAMS_WITH_CRUISE_SPEED(Base::Ped ped, Base::Vector3 coords, float moveBlendRatio, Base::Vehicle vehicle, bool useLongRangeVehiclePathing, std::uint32_t drivingFlags, float maxRangeToShootTargets, float extraVehToTargetDistToPreferVehicle, float driveStraightLineDistance, int extraFlags, float cruiseSpeed, float targetArriveDist, const char* str12) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xace584fd471329e0ULL, ped, coords, moveBlendRatio, vehicle, useLongRangeVehiclePathing, drivingFlags, maxRangeToShootTargets, extraVehToTargetDistToPreferVehicle, driveStraightLineDistance, extraFlags, cruiseSpeed, targetArriveDist, str12);
+}
+inline void TASK_GOTO_ENTITY_OFFSET(Base::Ped ped, Base::Entity entity, int time, float seekRadius, float seekAngleDeg, float moveBlendRatio, int gotoEntityOffsetFlags) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x021421d81c64b00bULL, ped, entity, time, seekRadius, seekAngleDeg, moveBlendRatio, gotoEntityOffsetFlags);
+}
+inline void TASK_PLANE_TAXI(Base::Ped pilot, Base::Vehicle aircraft, Base::Vector3 vec2, Base::Vector3 coords, float targetReached) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf6ee7295731a94aULL, pilot, aircraft, vec2, coords, targetReached);
+}
+inline void TASK_PLANT_BOMB(Base::Ped ped, Base::Vector3 coords, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x77f8b2c300962d33ULL, ped, coords, i2);
+}
+inline bool TASK_POLICE(Base::Ped ped, bool p1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa3f46d34a1c2db17ULL, ped, p1);
+}
+inline void UPDATE_TASK_SWEEP_AIM_POSITION(Base::Ped ped, Base::Vector3 coords) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2018d503e01ec7b9ULL, ped, coords);
+}
+inline bool WAYPOINT_PLAYBACK_GET_IS_AIMING(Base::Ped ped) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf2c2773992b8f9d5ULL, ped);
+}
+
+inline void _0x004EEA922F2370BD(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x004eea922f2370bdULL, vehicle0, f1);
+}
+inline void _0x028F05B3DB4CB0FA(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x028f05b3db4cb0faULL, i0, i1);
+}
+inline void _0x02E327438D4413F4(Base::Entity entity0, Base::Entity entity1, Base::Entity entity2, Base::Vector3 vec3, float f4, int i5, int i6, bool b7, bool b8, Base::Vector3 vec9) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x02e327438d4413f4ULL, entity0, entity1, entity2, vec3, f4, i5, i6, b7, b8, vec9);
+}
+inline bool _0x03660B6150CC4169(Base::Ped ped0, bool b1, bool b2, int i3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x03660b6150cc4169ULL, ped0, b1, b2, i3, b4);
+}
+inline int _0x0550D1281090D5CA(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0550d1281090d5caULL, any0);
+}
+inline int _0x079672557DDCDDD8(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x079672557ddcddd8ULL, any0);
+}
+inline void _0x08C4045CB9167622(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x08c4045cb9167622ULL, i0, i1, b2);
+}
+inline bool _0x08D576189DCC9F68(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x08d576189dcc9f68ULL, i0, b1);
+}
+inline void _0x1003CB0EF3DBFA1A(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1003cb0ef3dbfa1aULL, vehicle0, f1);
+}
+inline bool _0x11C1D3EABE30EAC3() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x11c1d3eabe30eac3ULL);
+}
+inline void _0x1379A0B8ED06694C(Base::Entity entity0, Base::Entity entity1, int i2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1379a0b8ed06694cULL, entity0, entity1, i2, f3);
+}
+inline bool _0x142630B569C4048E() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x142630b569c4048eULL);
+}
+inline void _0x147BAA06E0592E15() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x147baa06e0592e15ULL);
+}
+inline void _0x152651B84D5E9BBB(Base::Entity entity0, Base::Vector3 vec1, Base::Entity entity2, float f3, float f4, int i5, int i6, std::uint32_t hash7, Base::Entity entity8) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x152651b84d5e9bbbULL, entity0, vec1, entity2, f3, f4, i5, i6, hash7, entity8);
+}
+inline void _0x1787362C8E3DD9D5(Base::Entity entity0, Base::Vector3* outVec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1787362c8e3dd9d5ULL, entity0, outVec1);
+}
+inline void _0x18C6D4AAB7600333(Base::Entity entity0, Base::Ped ped1, bool b2, bool b3, float f4, float f5, Base::Any any6, float f7, float f8, float f9, float f10, int i11, Base::Entity entity12) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x18c6d4aab7600333ULL, entity0, ped1, b2, b3, f4, f5, any6, f7, f8, f9, f10, i11, entity12);
+}
+inline void _0x19790927DA74AB5D(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x19790927da74ab5dULL, entity0, i1, b2);
+}
+inline void _0x1AAE83F90616AE5E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1aae83f90616ae5eULL);
+}
+inline void _0x1DA56D83E2C2BCFF(Base::Entity entity0, Base::Vector3 vec1, int i2, Base::Vector3 vec3, Base::Any any4, float f5, int i6, Base::Entity entity7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1da56d83e2c2bcffULL, entity0, vec1, i2, vec3, any4, f5, i6, entity7);
+}
+inline void _0x204C99396C7344D9(Base::Entity entity0, Base::Ped ped1, bool b2, float f3, float f4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x204c99396c7344d9ULL, entity0, ped1, b2, f3, f4, f5);
+}
+inline void _0x20A01C981840D3DE(Base::Entity entity0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x20a01c981840d3deULL, entity0, f1);
+}
+inline Base::Entity _0x20B4D7A044EE231D(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x20b4d7a044ee231dULL, ped0);
+}
+inline void _0x21B3BCF476A90367(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x21b3bcf476a90367ULL, entity0, i1);
+}
+inline void _0x22A0B8AD97FCFB23(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x22a0b8ad97fcfb23ULL, any0);
+}
+inline void _0x2532048ECA2A8720(Base::Entity entity0, Base::Entity entity1, Base::Vector3 vec2, float f3, float f4, int i5, int i6, std::uint32_t hash7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2532048eca2a8720ULL, entity0, entity1, vec2, f3, f4, i5, i6, hash7);
+}
+inline bool _0x257073C642C90323(int i0, Base::Vector3 vec1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x257073c642c90323ULL, i0, vec1, i2);
+}
+inline bool _0x26DCE7A7FFB4EFE4(Base::Entity entity0, Base::Any* ref1, int i2, Base::Any any3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x26dce7a7ffb4efe4ULL, entity0, ref1, i2, any3, any4);
+}
+inline void _0x2C6E0E183E98C78F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2c6e0e183e98c78fULL, i0);
+}
+inline void _0x2CADEF1668B9A779(Base::Entity entity0, Base::Entity entity1, Base::Entity entity2, float f3, float f4, int i5, int i6, std::uint32_t hash7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2cadef1668b9a779ULL, entity0, entity1, entity2, f3, f4, i5, i6, hash7);
+}
+inline int _0x31226DE2E6DC2476(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x31226de2e6dc2476ULL, ped0, b1);
+}
+inline std::uint32_t _0x333B03B7D4BE2E66(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x333b03b7d4be2e66ULL, i0, i1);
+}
+inline bool _0x36B0DA5231CFE40B(Base::Entity entity0, Base::Any any1, int i2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x36b0da5231cfe40bULL, entity0, any1, i2, b3);
+}
+inline void _0x393BD1B3CEC6C703(Base::Entity entity0, Base::Entity entity1, int i2, int i3, bool b4, bool b5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x393bd1b3cec6c703ULL, entity0, entity1, i2, i3, b4, b5);
+}
+inline bool _0x3C43E9F6C5800962(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3c43e9f6c5800962ULL, any0);
+}
+inline void _0x3DDECB7038C26DBE(Base::Entity entity0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3ddecb7038c26dbeULL, entity0, ref1);
+}
+inline void _0x3DEF4CA9E27DFDD0() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3def4ca9e27dfdd0ULL);
+}
+inline void _0x42DF04CF8F2D2B40(Base::Entity entity0, Base::Ped ped1, float f2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x42df04cf8f2d2b40ULL, entity0, ped1, f2, f3);
+}
+inline void _0x43ACC5F135472E82(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x43acc5f135472e82ULL, i0);
+}
+inline void _0x43D5F41AED047FF0(float f0, float f1, float f2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x43d5f41aed047ff0ULL, f0, f1, f2, i3);
+}
+inline void _0x44726F38EDF74992(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x44726f38edf74992ULL, entity0, hash1);
+}
+inline void _0x45F6FB2EF464C2C6(Base::Entity entity0, Base::Entity entity1, float f2, std::uint32_t hash3, Base::Vector3 vec4, Base::Vector3 vec5, float f6, float f7, float f8, float f9, bool b10) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x45f6fb2ef464c2c6ULL, entity0, entity1, f2, hash3, vec4, vec5, f6, f7, f8, f9, b10);
+}
+inline bool _0x485347F7F7732E64(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x485347f7f7732e64ULL, entity0, any1);
+}
+inline void _0x49303FCBD8C84B2C(Base::Entity entity0, Base::Vector3 vec1, float f2, int i3, int i4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x49303fcbd8c84b2cULL, entity0, vec1, f2, i3, i4, f5);
+}
+inline void _0x4CA70A8B038A94FB(Base::Vehicle vehicle0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4ca70a8b038a94fbULL, vehicle0, vec1);
+}
+inline bool _0x4D0BFDB9EB2EF3F4() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4d0bfdb9eb2ef3f4ULL);
+}
+inline bool _0x4DD86ACDC0807F1A() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4dd86acdc0807f1aULL);
+}
+inline bool _0x4ED3FB8C7EAA94AF(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4ed3fb8c7eaa94afULL, vehicle0);
+}
+inline void _0x523FF6AA89343261() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x523ff6aa89343261ULL);
+}
+inline void _0x54D905CE96338FCF(Base::Entity entity0, bool b1, float f2, Base::Vector3 vec3, Base::Entity entity4, float f5, float f6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54d905ce96338fcfULL, entity0, b1, f2, vec3, entity4, f5, f6);
+}
+inline void _0x54FFAD20089058F9(Base::Entity entity0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54ffad20089058f9ULL, entity0, i1, i2);
+}
+inline bool _0x5680856F01EE7C7F(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5680856f01ee7c7fULL, ped0, any1);
+}
+inline void _0x56AB15273612967B(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x56ab15273612967bULL, i0, i1, i2);
+}
+inline void _0x590A808DDABEEE4A(Base::Entity entity0, Base::Ped ped1, bool b2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x590a808ddabeee4aULL, entity0, ped1, b2, f3);
+}
+inline void _0x593B20376E51EA4A(Base::Entity entity0, Base::Ped ped1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any* ref6, Base::Any any7, Base::Any any8, Base::Any any9, Base::Any* ref10, Base::Any any11, Base::Any any12, Base::Any any13, Base::Any* ref14, Base::Any any15, Base::Any any16, Base::Any any17, Base::Entity entity18, Base::Any* ref19, Base::Any any20) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x593b20376e51ea4aULL, entity0, ped1, any2, any3, any4, any5, ref6, any7, any8, any9, ref10, any11, any12, any13, ref14, any15, any16, any17, entity18, ref19, any20);
+}
+inline void _0x5A6D974A56FD1096(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a6d974a56fd1096ULL, entity0);
+}
+inline void _0x5BECFEAEC355D2C9(Base::Entity entity0, Base::Entity entity1, bool b2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5becfeaec355d2c9ULL, entity0, entity1, b2, f3);
+}
+inline void _0x5CDA93460596EBD1(Base::Object object0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5cda93460596ebd1ULL, object0, i1);
+}
+inline int _0x5EBD4F93250CD485(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5ebd4f93250cd485ULL, entity0);
+}
+inline void _0x6031E80E0CB40FCC(Base::Entity entity0, Base::Entity entity1, Base::Entity entity2, float f3, std::uint32_t hash4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6031e80e0cb40fccULL, entity0, entity1, entity2, f3, hash4, f5);
+}
+inline void _0x62B93B18D3732493(Base::Ped ped0, Base::Any any1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x62b93b18d3732493ULL, ped0, any1, b2, b3);
+}
+inline void _0x634900612E798E5C() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x634900612e798e5cULL);
+}
+inline void _0x6387B378476E7A0A(Base::Entity entity0, Base::Entity entity1, int i2, Base::Vector3 vec3, Base::Any any4, float f5, int i6, Base::Entity entity7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6387b378476e7a0aULL, entity0, entity1, i2, vec3, any4, f5, i6, entity7);
+}
+inline void _0x63FDF019F2DF4564(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x63fdf019f2df4564ULL, i0);
+}
+inline void _0x6670D09317835129(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6670d09317835129ULL, vehicle0, f1);
+}
+inline void _0x6674573ADCBC327A(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6674573adcbc327aULL, b0);
+}
+inline bool _0x6A8C223DC7097FB8(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6a8c223dc7097fb8ULL, i0, i1);
+}
+inline void _0x6C140CF048131153(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6c140cf048131153ULL, vehicle0);
+}
+inline void _0x6E0415B22141DB98(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6e0415b22141db98ULL, i0);
+}
+inline bool _0x715BFA1C508041A0(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x715bfa1c508041a0ULL, ped0);
+}
+inline void _0x71D00491649F6893(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x71d00491649f6893ULL, ped0, i1, b2);
+}
+inline int _0x72E5B1FD17513080(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x72e5b1fd17513080ULL, ped0);
+}
+inline void _0x738FA490DB1C35C1(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x738fa490db1c35c1ULL, entity0, b1);
+}
+inline void _0x73B08EDD443F0130(Base::Ped ped0, bool b1, bool b2, bool b3, bool b4, bool b5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x73b08edd443f0130ULL, ped0, b1, b2, b3, b4, b5);
+}
+inline bool _0x7446FD70077FF260(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7446fd70077ff260ULL, entity0, any1);
+}
+inline void _0x76399274BA3EB397(int i0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x76399274ba3eb397ULL, i0, b1, b2);
+}
+inline void _0x794E332BFAC1C285(Base::Entity entity0, Base::Any any1, Base::Any any2, int i3, bool b4, int i5, Base::Any any6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x794e332bfac1c285ULL, entity0, any1, any2, i3, b4, i5, any6);
+}
+inline void _0x7A6DF518FE8F00DA(Base::Vehicle vehicle0, Base::Vector3 vec1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7a6df518fe8f00daULL, vehicle0, vec1, f2);
+}
+inline std::uint32_t _0x7B1CA18912F391E0(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x7b1ca18912f391e0ULL, ped0);
+}
+inline void _0x7BB997E1B75ED3F8(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7bb997e1b75ed3f8ULL, ped0, i1);
+}
+inline void _0x7BBFF09D6FE42966(Base::Entity entity0, Base::Entity entity1, bool b2, int i3, float f4, float f5, float f6, float f7, int i8) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7bbff09d6fe42966ULL, entity0, entity1, b2, i3, f4, f5, f6, f7, i8);
+}
+inline void _0x80F03F9F84F9BF26(float f0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x80f03f9f84f9bf26ULL, f0, b1);
+}
+inline void _0x85C1827BF34DD7A0(Base::Any* ref0, Base::Any* ref1, Base::Any* ref2, Base::Any* ref3, Base::Any* ref4, Base::Any any5, Base::Any any6, Base::Any any7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x85c1827bf34dd7a0ULL, ref0, ref1, ref2, ref3, ref4, any5, any6, any7);
+}
+inline void _0x85DB40816CF87C8E(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x85db40816cf87c8eULL, any0);
+}
+inline void _0x8BE4B2446849EF14(Base::Entity entity0, Base::Entity entity1, float f2, int i3, Base::Entity entity4, Base::Entity entity5, bool b6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8be4b2446849ef14ULL, entity0, entity1, f2, i3, entity4, entity5, b6);
+}
+inline void _0x8D23E81F25D0258C(Base::Entity entity0, Base::Entity entity1, Base::Entity entity2, int i3, std::uint32_t hash4, int i5, float f6, float f7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d23e81f25d0258cULL, entity0, entity1, entity2, i3, hash4, i5, f6, f7);
+}
+inline void _0x8D9A217ED906DA86(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d9a217ed906da86ULL, ped0);
+}
+inline int _0x8E62ADF720093A6E(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8e62adf720093a6eULL, ped0, b1);
+}
+inline void _0x8F32D78F7BC2CA1D(Base::Entity entity0, Base::Entity entity1, Base::Vector3 vec2, Base::Any any3, Base::Entity entity4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8f32d78f7bc2ca1dULL, entity0, entity1, vec2, any3, entity4);
+}
+inline void _0x90A63DCA0338789C() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x90a63dca0338789cULL);
+}
+inline void _0x93987664031AED3F(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x93987664031aed3fULL, b0);
+}
+inline void _0x95D7E0D259589299(Base::Object object0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x95d7e0d259589299ULL, object0, hash1);
+}
+inline void _0x99E3B31A96BBCDB7(Base::Vector3 vec0, float f1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x99e3b31a96bbcdb7ULL, vec0, f1, i2);
+}
+inline void _0xA012FE5FF833DC7F(Base::Vehicle vehicle0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa012fe5ff833dc7fULL, vehicle0, i1, f2);
+}
+inline void _0xA0F0F71565FF603E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa0f0f71565ff603eULL, i0);
+}
+inline void _0xA15B990021F374EB(Base::Ped ped0, float f1, float f2, float f3, float f4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa15b990021f374ebULL, ped0, f1, f2, f3, f4, f5);
+}
+inline bool _0xA190A50FF5C54423() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa190a50ff5c54423ULL);
+}
+inline void _0xA1EA197B49682366(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa1ea197b49682366ULL, b0);
+}
+inline void _0xA270090D76B26A72(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa270090d76b26a72ULL, ped0, i1, b2);
+}
+inline void _0xA295A3E7493C5D63(Base::Entity entity0, Base::Entity entity1, float f2, int i3, int i4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa295a3e7493c5d63ULL, entity0, entity1, f2, i3, i4, f5);
+}
+inline void _0xA3AE83F2BD1CAD11(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa3ae83f2bd1cad11ULL, ped0);
+}
+inline void _0xA6DB2A5168DC59AD(Base::Entity entity0, Base::Entity entity1, Base::Vector3 vec2, std::uint32_t hash3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa6db2a5168dc59adULL, entity0, entity1, vec2, hash3);
+}
+inline void _0xA7AB46F8C7289882(Base::Entity entity0, Base::Entity entity1, float f2, int i3, int i4, float f5, float f6, float f7, float f8, float f9, bool b10) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa7ab46f8c7289882ULL, entity0, entity1, f2, i3, i4, f5, f6, f7, f8, f9, b10);
+}
+inline void _0xA7C52ECA04D493C8(Base::Entity entity0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa7c52eca04d493c8ULL, entity0, f1);
+}
+inline void _0xACD35AD2F75B0765(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xacd35ad2f75b0765ULL, b0);
+}
+inline void _0xAD1D7BF5EC838174(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xad1d7bf5ec838174ULL, b0);
+}
+inline void _0xAD4B41008393E020(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xad4b41008393e020ULL, i0);
+}
+inline bool _0xADC73992A7F4D4D9() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xadc73992a7f4d4d9ULL);
+}
+inline bool _0xAF1BDB6B235E0019() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaf1bdb6b235e0019ULL);
+}
+inline bool _0xB3BF6B4F52778969(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb3bf6b4f52778969ULL, vehicle0);
+}
+inline void _0xB453528FA42C4386(Base::Entity entity0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb453528fa42c4386ULL, entity0, b1, b2);
+}
+inline bool _0xB5664A396CABC709(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb5664a396cabc709ULL, ped0, b1);
+}
+inline void _0xB79C24D385DE0363(Base::Vehicle vehicle0, int i1, Base::Vector3 vec2, float f3, std::uint32_t hash4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb79c24d385de0363ULL, vehicle0, i1, vec2, f3, hash4);
+}
+inline void _0xB885A724498124A9(Base::Entity entity0, Base::Entity entity1, Base::Vector3 vec2, float f3, int i4, float f5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb885a724498124a9ULL, entity0, entity1, vec2, f3, i4, f5, i6);
+}
+inline void _0xBCAEA8542F700DA7(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbcaea8542f700da7ULL, entity0, b1);
+}
+inline bool _0xBCC93DCE29E0A883(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbcc93dce29e0a883ULL, vehicle0);
+}
+inline Base::Entity _0xBE6D5ABED21E81D5(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xbe6d5abed21e81d5ULL, ped0, b1);
+}
+inline bool _0xBF5E0AC0FB7E20F1(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbf5e0ac0fb7e20f1ULL, ped0);
+}
+inline bool _0xBFCFFA7EB291CB6F() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbfcffa7eb291cb6fULL);
+}
+inline void _0xC16F576B054990AC(Base::Entity entity0, Base::Ped ped1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any* ref6, Base::Any any7, Base::Any any8, Base::Any any9, Base::Any* ref10, Base::Any any11, Base::Any any12, Base::Any any13, Base::Any* ref14, Base::Any any15, Base::Any any16, Base::Any any17, Base::Entity entity18, Base::Any* ref19) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc16f576b054990acULL, entity0, ped1, any2, any3, any4, any5, ref6, any7, any8, any9, ref10, any11, any12, any13, ref14, any15, any16, any17, entity18, ref19);
+}
+inline void _0xC2E08EC7A087E958(Base::Vehicle vehicle0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc2e08ec7a087e958ULL, vehicle0, vec1);
+}
+inline void _0xC4FFB93352332618(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc4ffb93352332618ULL, vehicle0, f1);
+}
+inline void _0xC554E190C71CC675(Base::Entity entity0, Base::Any* ref1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any* ref5, Base::Any any6, Base::Any any7, Base::Any any8, Base::Any* ref9, Base::Any any10, Base::Any any11, Base::Any any12, Base::Any* ref13, Base::Any any14, Base::Any any15, Base::Any any16, bool b17) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc554e190c71cc675ULL, entity0, ref1, any2, any3, any4, ref5, any6, any7, any8, ref9, any10, any11, any12, ref13, any14, any15, any16, b17);
+}
+inline void _0xC5915E096167EC72(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc5915e096167ec72ULL, ped0);
+}
+inline int _0xC76D69C0D24A8814(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc76d69c0d24a8814ULL, i0);
+}
+inline void _0xC794B27456A4CCE0(Base::Entity entity0, Base::Entity entity1, float f2, int i3, float f4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc794b27456a4cce0ULL, entity0, entity1, f2, i3, f4, f5);
+}
+inline void _0xC86FEA3B3089418C(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc86fea3b3089418cULL, ped0, i1);
+}
+inline bool _0xC8F712EF944356CC(int i0, Base::Vector3 vec1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc8f712ef944356ccULL, i0, vec1, i2);
+}
+inline bool _0xCA3844AB49934A59(Base::Vehicle vehicle0, int i1, float f2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xca3844ab49934a59ULL, vehicle0, i1, f2, i3);
+}
+inline void _0xCAB5B4FC7CB24446(Base::Entity entity0, Base::Entity entity1, Base::Vector3 vec2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcab5b4fc7cb24446ULL, entity0, entity1, vec2, i3, i4);
+}
+inline void _0xCC398F7355E68EE2(Base::Entity entity0, Base::Ped ped1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any* ref6, Base::Any any7, Base::Any any8, Base::Any any9, Base::Any* ref10, Base::Any any11, Base::Any any12, Base::Any any13, Base::Any* ref14, Base::Any any15, Base::Any any16, Base::Any any17, bool b18, float f19, float f20, float f21, float f22, float f23) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcc398f7355e68ee2ULL, entity0, ped1, ref2, any3, any4, any5, ref6, any7, any8, any9, ref10, any11, any12, any13, ref14, any15, any16, any17, b18, f19, f20, f21, f22, f23);
+}
+inline bool _0xCEEFB77101293046(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xceefb77101293046ULL, entity0, ref1);
+}
+inline bool _0xD3F95347D3DD9734(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd3f95347d3dd9734ULL, i0);
+}
+inline void _0xD49F6A56CC71810A(Base::Entity entity0, Base::Entity entity1, int i2, float f3, float f4, float f5, float f6, int i7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd49f6a56cc71810aULL, entity0, entity1, i2, f3, f4, f5, f6, i7);
+}
+inline void _0xD55E176AFBCE32A7(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd55e176afbce32a7ULL, entity0);
+}
+inline void _0xD580563EA0D2737B(Base::Entity entity0, Base::Entity entity1, Base::Entity entity2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd580563ea0d2737bULL, entity0, entity1, entity2, i3);
+}
+inline void _0xD62F05CC9AB7E9A5(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd62f05cc9ab7e9a5ULL, ped0, f1);
+}
+inline bool _0xD6634C05C27530A1() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd6634c05c27530a1ULL);
+}
+inline void _0xD718021CFCC036E7(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd718021cfcc036e7ULL, any0);
+}
+inline Base::Any _0xD74DEAB640ACE9DC(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xd74deab640ace9dcULL, entity0);
+}
+inline bool _0xD972C27B2C02FCC7(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd972c27b2c02fcc7ULL, vehicle0);
+}
+inline void _0xDC0D9CA87A56EFA0(Base::Entity entity0, int i1, float f2, float f3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc0d9ca87a56efa0ULL, entity0, i1, f2, f3, b4);
+}
+inline void _0xE0B32438927A18FF(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe0b32438927a18ffULL, ped0);
+}
+inline void _0xE2890029CD45BC3A(Base::Entity entity0, Base::Vector3 vec1, float f2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe2890029cd45bc3aULL, entity0, vec1, f2, f3);
+}
+inline void _0xE4F44DDCE5829C34(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe4f44ddce5829c34ULL, ped0);
+}
+inline void _0xE66892DEEDA3D25F(Base::Entity entity0, Base::Vector3 vec1, int i2, Base::Any any3, float f4, int i5, Base::Entity entity6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe66892deeda3d25fULL, entity0, vec1, i2, any3, f4, i5, entity6);
+}
+inline void _0xE7F6642277E42D09(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe7f6642277e42d09ULL, entity0, i1);
+}
+inline void _0xE94D8ED728CDA515(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe94d8ed728cda515ULL, vehicle0, f1);
+}
+inline void _0xE9ED1A8859FB5412(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe9ed1a8859fb5412ULL, entity0);
+}
+inline void _0xEBD307C0D2ACD155(Base::Ped ped0, Base::Entity entity1, Base::Entity entity2, bool b3, int i4, float f5, float f6, int i7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xebd307c0d2acd155ULL, ped0, entity1, entity2, b3, i4, f5, f6, i7);
+}
+inline void _0xEC879BE0CF4540DF(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xec879be0cf4540dfULL, i0, i1, i2);
+}
+inline void _0xEEA36FAE7FABEB0A(Base::Entity entity0, Base::Entity entity1, int i2, Base::Any any3, float f4, int i5, Base::Entity entity6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeea36fae7fabeb0aULL, entity0, entity1, i2, any3, f4, i5, entity6);
+}
+inline void _0xEF7C1021FB479A54(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xef7c1021fb479a54ULL, entity0);
+}
+inline bool _0xF0472BBAAAD07D6D(Base::Entity entity0, Base::Any any1, int i2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf0472bbaaad07d6dULL, entity0, any1, i2, b3);
+}
+inline void _0xF121C1B254B9E9A0(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf121c1b254b9e9a0ULL, ped0, i1);
+}
+inline void _0xF3B516B4BECDC0B1(Base::Ped ped0, Base::Vector3 vec1, int i2, int i3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf3b516b4becdc0b1ULL, ped0, vec1, i2, i3, b4);
+}
+inline void _0xF59D5BEF7D6BF7CB() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf59d5bef7d6bf7cbULL);
+}
+inline void _0xF658A1A982B7210A(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf658a1a982b7210aULL, ped0, i1);
+}
+inline Base::Entity _0xF7643302E64BE4F1(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xf7643302e64be4f1ULL, ped0, b1);
+}
+inline void _0xFC3DA909062674AE(Base::Entity entity0, Base::Entity entity1, Base::Vector3 vec2, float f3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfc3da909062674aeULL, entity0, entity1, vec2, f3, i4);
+}
 } // namespace TASK
 
 namespace TXD {
@@ -5807,6 +11318,10 @@ inline bool _UNLOCK_IS_LOOTABLE(int p0, int p1) noexcept {
 }
 inline bool _UNLOCK_IS_NEW(int p0, int p1) noexcept {
   return Base::NativeInvoker::Invoke<bool>(0x855b62159bbe9945ULL, p0, p1);
+}
+
+inline bool _0xA690DB2A8556E584(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa690db2a8556e584ULL, hash0, i1);
 }
 } // namespace UNLOCK
 
@@ -6277,6 +11792,941 @@ inline void _TRIGGER_TRAIN_WHISTLE(Base::Vehicle p0, int p1, bool p2,
                                    bool p3) noexcept {
   Base::NativeInvoker::Invoke<void>(0x9ca33d4d301edd13ULL, p0, p1, p2, p3);
 }
+
+inline bool ARE_PLANE_CONTROL_PANELS_INTACT(Base::Vehicle vehicle, bool p1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5d6e3ed8190fb1a0ULL, vehicle, p1);
+}
+inline bool ARE_WINGS_OF_PLANE_INTACT(Base::Vehicle plane) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4563a26f481c4259ULL, plane);
+}
+inline void ATTACH_CONTAINER_TO_HANDLER_FRAME_WHEN_LINED_UP(Base::Vehicle vehicle, Base::Entity entity) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3834f382e4af4596ULL, vehicle, entity);
+}
+inline void ATTACH_VEHICLE_TO_TRAILER(Base::Vehicle vehicle, Base::Vehicle trailer, float radius) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7423906e9a963923ULL, vehicle, trailer, radius);
+}
+inline Base::Entity GET_ENTITY_ATTACHED_TO_CARGOBOB(Base::Vehicle p0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x6f01e9e1dd20e629ULL, p0);
+}
+inline Base::Entity GET_ENTITY_ATTACHED_TO_TOW_TRUCK(Base::Vehicle towTruck) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xc0a55e5736330e13ULL, towTruck);
+}
+inline int GET_LANDING_GEAR_STATE(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe0a329f24c24000fULL, vehicle);
+}
+inline int GET_NUMBER_OF_VEHICLE_COLOURS(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xed2a9000e44053ebULL, vehicle);
+}
+inline int GET_NUMBER_OF_VEHICLE_DOORS(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x187c68171888220cULL, vehicle);
+}
+inline float GET_VEHICLE_ACCELERATION(Base::Vehicle vehicle, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xd4d958dc886674c1ULL, vehicle, i1);
+}
+inline Base::Vehicle GET_VEHICLE_ATTACHED_TO_CARGOBOB(Base::Vehicle cargobob) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vehicle>(0xa6c187f86ae53d5fULL, cargobob);
+}
+inline void GET_VEHICLE_COLOURS(Base::Vehicle vehicle, int* colorPrimary, int* colorSecondary) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9cd285459f2c40f9ULL, vehicle, colorPrimary, colorSecondary);
+}
+inline bool GET_VEHICLE_DOORS_LOCKED_FOR_PLAYER(Base::Vehicle vehicle, Base::Ped player) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbe533ec3a71e2b6eULL, vehicle, player);
+}
+inline float GET_VEHICLE_ENVEFF_SCALE(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xc69fd0ac27ebdcdcULL, vehicle);
+}
+inline int GET_VEHICLE_INDIVIDUAL_DOOR_LOCK_STATUS(Base::Vehicle vehicle, int doorId) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe972168150b97ef6ULL, vehicle, doorId);
+}
+inline bool GET_VEHICLE_IS_DUMMY(Base::Any p0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x34ec359184e16ae4ULL, p0);
+}
+inline std::uint32_t GET_VEHICLE_LAYOUT_HASH(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xb9de77e58b70307fULL, vehicle);
+}
+inline float GET_VEHICLE_NUM_OF_BROKEN_LOOSEN_PARTS(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x44d7211106d733b8ULL, vehicle);
+}
+inline int GET_VEHICLE_NUM_OF_BROKEN_OFF_PARTS(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0c94a506aa60a6c2ULL, vehicle);
+}
+inline std::uint32_t GET_VEHICLE_PLATE_TYPE(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x326d86ce4371b078ULL, vehicle);
+}
+inline bool GET_VEHICLE_TYRES_CAN_BURST(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x04a118052839f2ccULL, vehicle);
+}
+inline bool IS_ENTITY_ATTACHED_TO_HANDLER_FRAME(Base::Vehicle vehicle, Base::Entity entity) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1248df544d54c642ULL, vehicle, entity);
+}
+inline bool IS_HELI_PART_BROKEN(Base::Vehicle vehicle, bool p1, bool p2, bool p3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x573f05454566636aULL, vehicle, p1, p2, p3);
+}
+inline bool IS_VEHICLE_A_CONVERTIBLE(Base::Vehicle vehicle, bool p1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4393c2f18484220cULL, vehicle, p1);
+}
+inline bool IS_VEHICLE_ALARM_ACTIVATED(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbadba0a62170658bULL, vehicle);
+}
+inline bool IS_VEHICLE_EXTRA_TURNED_ON(Base::Vehicle vehicle, int extraId) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdae82bae3137eebdULL, vehicle, extraId);
+}
+inline bool IS_VEHICLE_SIREN_AUDIO_ON(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc32047aeeaf9e21bULL, vehicle);
+}
+inline bool IS_VEHICLE_SIREN_ON(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2bd8340a7e0612f6ULL, vehicle);
+}
+inline bool IS_VEHICLE_SPRAYABLE(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x72a056e47f0055ecULL, vehicle);
+}
+inline bool IS_VEHICLE_STOLEN(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x14e9193cddcca2cfULL, vehicle);
+}
+inline bool IS_VEHICLE_STOPPED_AT_TRAFFIC_LIGHTS(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa6f8f9eadd35f464ULL, vehicle);
+}
+inline bool IS_VEHICLE_STUCK_ON_ROOF(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7a7fc329f4a12926ULL, vehicle);
+}
+inline bool IS_VEHICLE_TYRE_BURST(Base::Vehicle vehicle, int wheelID, bool completely) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0522993d57192214ULL, vehicle, wheelID, completely);
+}
+inline bool IS_VEHICLE_WEAPON_DISABLED(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8153e3b13d5ed0d2ULL, vehicle);
+}
+inline bool IS_VEHICLE_WRECKED(Base::Vehicle vehicle) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3f617f44825b0699ULL, vehicle);
+}
+inline void LOWER_FORKLIFT_FORKS(Base::Vehicle forklift) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b0d1bd10525d76cULL, forklift);
+}
+inline void REMOVE_VEHICLE_COMBAT_AVOIDANCE_AREA(int p0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbcffb9aacdad9eaeULL, p0);
+}
+inline void RESET_VEHICLE_WHEELS(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2d591a002fdd2f1dULL, vehicle, toggle);
+}
+inline void ROLL_DOWN_WINDOW(Base::Vehicle vehicle, int windowIndex) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x295c2a6c00fd3840ULL, vehicle, windowIndex);
+}
+inline void ROLL_DOWN_WINDOWS(Base::Vehicle vehicle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x96baa334b9ddfc73ULL, vehicle);
+}
+inline void ROLL_UP_WINDOW(Base::Vehicle vehicle, int windowIndex) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xda11ea31d6b94ba3ULL, vehicle, windowIndex);
+}
+inline void SET_AMBIENT_VEHICLE_RANGE_MULTIPLIER_THIS_FRAME(float value) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfa3ff61b2cbda50cULL, value);
+}
+inline void SET_BOAT_DISABLE_AVOIDANCE(Base::Vehicle vehicle, bool p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc680d1b468e61ab3ULL, vehicle, p1);
+}
+inline void SET_BOAT_IGNORE_LAND_PROBES(Base::Vehicle p0, bool p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5cfcf7e3ad0088edULL, p0, p1);
+}
+inline void SET_FORCE_HD_VEHICLE(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xedca3a43f7a24c2bULL, vehicle, toggle);
+}
+inline void SET_MISSION_TRAIN_COORDS(Base::Vehicle train, Base::Vector3 coords, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xadcbb200795b4854ULL, train, coords, f2);
+}
+inline void SET_SPECIAL_FLIGHT_MODE_RATIO(Base::Vehicle vehicle, float ratio) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x097595d7b800f25dULL, vehicle, ratio);
+}
+inline void SET_TRANSFORM_RATE_FOR_ANIMATION(Base::Vehicle vehicle, float transformRate) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x99464807e038e5ffULL, vehicle, transformRate);
+}
+inline void SET_VEHICLE_ACT_AS_IF_HAS_SIREN_ON(Base::Vehicle vehicle, bool p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x313396396bbc68b5ULL, vehicle, p1);
+}
+inline void SET_VEHICLE_ACT_AS_IF_HIGH_SPEED_FOR_FRAG_SMASHING(Base::Vehicle vehicle, bool p1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x17df6be4854eee0aULL, vehicle, p1);
+}
+inline void SET_VEHICLE_ACTIVE_DURING_PLAYBACK(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcee10c4718b0d4adULL, vehicle, toggle);
+}
+inline void SET_VEHICLE_ACTIVE_FOR_PED_NAVIGATION(Base::Vehicle vehicle, int toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x10f7701f2cdfdc59ULL, vehicle, toggle);
+}
+inline void SET_VEHICLE_ALARM(Base::Vehicle vehicle, bool state) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaf1b44ade11a2ab3ULL, vehicle, state);
+}
+inline void SET_VEHICLE_ALLOW_HOMING_MISSLE_LOCKON_SYNCED(Base::Vehicle vehicle, bool p2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x330984446da4d737ULL, vehicle, p2);
+}
+inline void SET_VEHICLE_BURNOUT(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x59d3075d3cda5945ULL, vehicle, toggle);
+}
+inline void SET_VEHICLE_CAN_BE_USED_BY_FLEEING_PEDS(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1bb2a2c634077da9ULL, vehicle, toggle);
+}
+inline void SET_VEHICLE_CHEAT_POWER_INCREASE(Base::Vehicle vehicle, float value) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xad41e5e73182066bULL, vehicle, value);
+}
+inline void SET_VEHICLE_FRICTION_OVERRIDE(Base::Vehicle vehicle, float friction) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x080b82b65dbb2dcfULL, vehicle, friction);
+}
+inline void SET_VEHICLE_FULLBEAM(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9408ec238c9c66b2ULL, vehicle, toggle);
+}
+inline void SET_VEHICLE_GRAVITY(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x588adbcc60b33179ULL, vehicle, toggle);
+}
+inline void SET_VEHICLE_HAS_MUTED_SIRENS(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa8f21f3c1960bf50ULL, vehicle, toggle);
+}
+inline void SET_VEHICLE_INDICATOR_LIGHTS(Base::Vehicle vehicle, bool turnSignal, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1561a233a564614aULL, vehicle, turnSignal, toggle);
+}
+inline void SET_VEHICLE_INTERIORLIGHT(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0a0eb658a09199b2ULL, vehicle, toggle);
+}
+inline void SET_VEHICLE_IS_RACING(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8b9e8081d61ec556ULL, vehicle, toggle);
+}
+inline void SET_VEHICLE_LIGHT_MULTIPLIER(Base::Vehicle vehicle, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd5cb7cbd91099b78ULL, vehicle, b1);
+}
+inline void SET_VEHICLE_MAX_SPEED(Base::Vehicle vehicle, float speed) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd264ee6c33562751ULL, vehicle, speed);
+}
+inline void SET_VEHICLE_MOD_KIT(Base::Vehicle vehicle, int modKit) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a33f4f946fa55eeULL, vehicle, modKit);
+}
+inline void SET_VEHICLE_MODEL_IS_SUPPRESSED(std::uint32_t model, bool suppressed) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7991d342a806da20ULL, model, suppressed);
+}
+inline void SET_VEHICLE_OUT_OF_CONTROL(Base::Vehicle vehicle, bool killDriver, bool explodeOnImpact, Base::Entity entity3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6f3c6ea75e7d4d13ULL, vehicle, killDriver, explodeOnImpact, entity3);
+}
+inline void SET_VEHICLE_TYRE_BURST(Base::Vehicle vehicle, int index, bool onRim, float p3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7ebef0d1e7e88c8dULL, vehicle, index, onRim, p3);
+}
+inline void SET_VEHICLE_TYRE_FIXED(Base::Vehicle vehicle, int tyreIndex) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe96df8fd94b93678ULL, vehicle, tyreIndex);
+}
+inline void SET_WHEELIE_ENABLED(Base::Vehicle vehicle, bool enabled) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8fb505306d7a104cULL, vehicle, enabled);
+}
+inline void SKIP_TIME_IN_PLAYBACK_RECORDED_VEHICLE(Base::Vehicle vehicle, float time) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xab0eae71bc5183fcULL, vehicle, time);
+}
+inline void STOP_PLAYBACK_RECORDED_VEHICLE(Base::Vehicle vehicle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x528b413d75a2e3e8ULL, vehicle);
+}
+inline void SUPPRESS_NEONS_ON_VEHICLE(Base::Vehicle vehicle, bool toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2d3301dffc5a2b99ULL, vehicle, toggle);
+}
+inline void TRACK_VEHICLE_VISIBILITY(Base::Vehicle vehicle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x868063aaec38e430ULL, vehicle);
+}
+inline Base::Any VI_CREATE_VEHICLE_ASYNC(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any* ref4, Base::Any any5, Base::Any any6, Base::Any any7, Base::Any* ref8, Base::Any any9, Base::Any any10, Base::Any any11, Base::Any any12, int i13) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe964952958def7b3ULL, any0, any1, any2, any3, ref4, any5, any6, any7, ref8, any9, any10, any11, any12, i13);
+}
+
+inline void _0x00D76C63BC94B752(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x00d76c63bc94b752ULL, vehicle0, b1);
+}
+inline void _0x039B66B0C22181AA(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x039b66b0c22181aaULL, vehicle0, i1, b2);
+}
+inline void _0x045FA25F3C663376(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x045fa25f3c663376ULL, vehicle0, b1);
+}
+inline void _0x04EAE2A0D72C38BF(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x04eae2a0d72c38bfULL, vehicle0, b1);
+}
+inline void _0x05FF605F3F8037EC(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x05ff605f3f8037ecULL, i0);
+}
+inline bool _0x065EEE33E7F82B83(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x065eee33e7f82b83ULL, vehicle0);
+}
+inline void _0x066BB7701A1F08A3(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x066bb7701a1f08a3ULL, vehicle0, i1, b2);
+}
+inline bool _0x070E39257F4E0EF0(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x070e39257f4e0ef0ULL, vehicle0);
+}
+inline bool _0x07B4887FF02E094C(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x07b4887ff02e094cULL, vehicle0);
+}
+inline float _0x08DEC77710F86AAA(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x08dec77710f86aaaULL, vehicle0);
+}
+inline float _0x098A5D55219FEBD4(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x098a5d55219febd4ULL, vehicle0, i1);
+}
+inline void _0x09BC1070B32D8BD9(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x09bc1070b32d8bd9ULL, vehicle0, b1);
+}
+inline std::uint32_t _0x0B586D9EFBE0BE69(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0b586d9efbe0be69ULL, vehicle0);
+}
+inline void _0x0E6AB09603F21411(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0e6ab09603f21411ULL, f0);
+}
+inline void _0x0EF09C0BCE05C4AD(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0ef09c0bce05c4adULL, vehicle0, b1);
+}
+inline void _0x0F456975F69039B3(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0f456975f69039b3ULL, entity0, i1, b2);
+}
+inline bool _0x0FD8AD026B6D9320(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0fd8ad026b6d9320ULL, entity0);
+}
+inline void _0x0FF237CD046BCD0F(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0ff237cd046bcd0fULL, vehicle0, b1);
+}
+inline void _0x0FFFB09603F21411() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0fffb09603f21411ULL);
+}
+inline void _0x10BB3CFC3250A9D5(Base::Vehicle vehicle0, bool b1, bool b2, bool b3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x10bb3cfc3250a9d5ULL, vehicle0, b1, b2, b3, b4);
+}
+inline void _0x112FE25D2FF11EC7(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x112fe25d2ff11ec7ULL, vehicle0, f1);
+}
+inline void _0x119635536CC86D8E(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x119635536cc86d8eULL, vehicle0, b1);
+}
+inline void _0x13BA7A0C119878CD(Base::Entity entity0, Base::Entity entity1, float f2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x13ba7a0c119878cdULL, entity0, entity1, f2, f3);
+}
+inline bool _0x13D369A3CA56FC2B(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x13d369a3ca56fc2bULL, vehicle0);
+}
+inline void _0x13F607AA1635F0E1(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x13f607aa1635f0e1ULL, ped0, f1);
+}
+inline void _0x1440C81C22EFF31E(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1440c81c22eff31eULL, vehicle0, b1);
+}
+inline void _0x148D253A58F70D6A(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x148d253a58f70d6aULL, vehicle0, i1, b2);
+}
+inline bool _0x14E5F2782BB15189(Base::Vehicle vehicle0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x14e5f2782bb15189ULL, vehicle0, i1, i2);
+}
+inline bool _0x1595C752D7F33290(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1595c752d7f33290ULL, vehicle0);
+}
+inline void _0x15A8D414E7A35DC4(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x15a8d414e7a35dc4ULL, vehicle0, f1);
+}
+inline bool _0x15E60C8CAACBDB32(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x15e60c8caacbdb32ULL, i0);
+}
+inline float _0x1721E2C44D50D142(Base::Vehicle vehicle0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x1721e2c44d50d142ULL, vehicle0, b1);
+}
+inline void _0x175210AED6D16017(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x175210aed6d16017ULL, vehicle0, f1);
+}
+inline void _0x1782B2A3176DB5F1(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1782b2a3176db5f1ULL, entity0, entity1);
+}
+inline bool _0x1A7C08EC2F2AD549(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1a7c08ec2f2ad549ULL, entity0, entity1);
+}
+inline void _0x1AE2DB228675D0A9(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1ae2db228675d0a9ULL, vehicle0, b1);
+}
+inline void _0x1B34698A7F7E8794(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1b34698a7f7e8794ULL, vehicle0, i1);
+}
+inline void _0x1B9107B9A2DDFF65(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1b9107b9a2ddff65ULL, vehicle0, b1);
+}
+inline bool _0x1CCF9BB8A9653CFA(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1ccf9bb8a9653cfaULL, vehicle0, i1);
+}
+inline void _0x214452E3787C9FCD(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x214452e3787c9fcdULL, vehicle0, b1);
+}
+inline bool _0x219079AB3CB207EC(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x219079ab3cb207ecULL, vehicle0);
+}
+inline void _0x2190BED3ECEB9AE7(Base::Ped ped0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2190bed3eceb9ae7ULL, ped0, f1, b2);
+}
+inline void _0x22975C2F98FC759A(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x22975c2f98fc759aULL, i0, i1);
+}
+inline bool _0x22DE892D5313DC2E(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x22de892d5313dc2eULL, vehicle0);
+}
+inline Base::Any _0x23ABD12A62A2B452(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x23abd12a62a2b452ULL, any0);
+}
+inline void _0x23E82748BCEE97B8(Base::Vehicle vehicle0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x23e82748bcee97b8ULL, vehicle0, i1, i2, i3);
+}
+inline void _0x2476D3254738006C(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2476d3254738006cULL, entity0, i1);
+}
+inline void _0x251E01C350C5B397(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x251e01c350c5b397ULL, vehicle0, b1);
+}
+inline void _0x25E1A7CCE49C0CF5(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x25e1a7cce49c0cf5ULL, vehicle0, b1);
+}
+inline void _0x266536A8D986F4B2(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x266536a8d986f4b2ULL, any0);
+}
+inline void _0x26C8AB6462ED073B(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x26c8ab6462ed073bULL, vehicle0, i1);
+}
+inline std::uint32_t _0x295D8BE7A3545C70(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x295d8be7a3545c70ULL, any0);
+}
+inline bool _0x2A7DC0588CE58015(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2a7dc0588ce58015ULL, entity0);
+}
+inline void _0x2B88CDD863B13AF6(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2b88cdd863b13af6ULL, ped0, i1);
+}
+inline bool _0x2BDACD959D4223F0(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2bdacd959d4223f0ULL, vehicle0);
+}
+inline void _0x2C292C22B1BE19CE(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2c292c22b1be19ceULL, i0);
+}
+inline void _0x2CA2B25AA4F2F072(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2ca2b25aa4f2f072ULL, vehicle0);
+}
+inline void _0x2EC822AA99C53D68(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2ec822aa99c53d68ULL, vehicle0, i1, b2);
+}
+inline void _0x2FD5AD18F566B6A4(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2fd5ad18f566b6a4ULL, i0, i1, i2);
+}
+inline void _0x322DBCF7D628E999(Base::Vehicle vehicle0, int i1, bool b2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x322dbcf7d628e999ULL, vehicle0, i1, b2, i3, i4);
+}
+inline bool _0x3B8DE6D73078E050(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3b8de6d73078e050ULL, vehicle0);
+}
+inline bool _0x3C606152DC93FBC2(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3c606152dc93fbc2ULL, vehicle0);
+}
+inline bool _0x3C78FFBE0EB10A9B(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3c78ffbe0eb10a9bULL, vehicle0);
+}
+inline void _0x3D4DCE627CB666A2(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3d4dce627cb666a2ULL, vehicle0, b1);
+}
+inline void _0x3DF58423E9949391(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3df58423e9949391ULL, vehicle0, b1);
+}
+inline void _0x40522ACF0F6C96B9(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x40522acf0f6c96b9ULL, b0);
+}
+inline int _0x40A1B1F0CA052032(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x40a1b1f0ca052032ULL, i0);
+}
+inline void _0x422CD0CBFB0FA862(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x422cd0cbfb0fa862ULL, vehicle0);
+}
+inline void _0x4234BF4A3F9303AB(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4234bf4a3f9303abULL, i0, i1);
+}
+inline void _0x44910DF88ADCA835(Base::Vehicle vehicle0, int i1, float f2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x44910df88adca835ULL, vehicle0, i1, f2, f3);
+}
+inline float _0x44C7D18B3358FD04(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x44c7d18b3358fd04ULL, vehicle0);
+}
+inline Base::Entity _0x482590AB1FA75036(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x482590ab1fa75036ULL, vehicle0);
+}
+inline void _0x48E24B3273B0167D(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x48e24b3273b0167dULL, f0);
+}
+inline bool _0x49332DB0E89E355E(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x49332db0e89e355eULL, vehicle0, i1);
+}
+inline bool _0x4A445400B6B64704(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4a445400b6b64704ULL, vehicle0, ref1);
+}
+inline bool _0x4AF6ED37F0E84EF1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4af6ed37f0e84ef1ULL, i0);
+}
+inline void _0x4B9F42360C260690(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4b9f42360c260690ULL, b0);
+}
+inline void _0x4BBD850EEB898E4A(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4bbd850eeb898e4aULL, vehicle0, b1);
+}
+inline bool _0x4CA90C91B5999C20(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4ca90c91b5999c20ULL, entity0);
+}
+inline void _0x4F5D183C846CFE99(Base::Vehicle vehicle0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4f5d183c846cfe99ULL, vehicle0, i1, i2, i3);
+}
+inline bool _0x4F69C0F97CCD0A35(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4f69c0f97ccd0a35ULL, vehicle0);
+}
+inline void _0x50A8695BA4DD157D(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x50a8695ba4dd157dULL, vehicle0, b1);
+}
+inline void _0x50DA6AD7E0691AF6(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x50da6ad7e0691af6ULL, vehicle0, b1);
+}
+inline void _0x52D51748927C61DD(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x52d51748927c61ddULL, vehicle0);
+}
+inline Base::Any _0x5339989DC27B1523(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x5339989dc27b1523ULL, i0);
+}
+inline bool _0x535078529427C5E3(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x535078529427c5e3ULL, any0);
+}
+inline bool _0x53852E42645E00E9(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x53852e42645e00e9ULL, any0);
+}
+inline void _0x545A532061BB3115(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x545a532061bb3115ULL, vehicle0, f1);
+}
+inline void _0x5500241FDEFFE663(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5500241fdeffe663ULL, f0);
+}
+inline void _0x5575CDEB38C8B5A0(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5575cdeb38c8b5a0ULL, vehicle0, f1);
+}
+inline void _0x5860304CCB943C5F(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5860304ccb943c5fULL, any0);
+}
+inline void _0x587DBD5A922CB14D(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x587dbd5a922cb14dULL, vehicle0, b1);
+}
+inline void _0x5B8FBCE89C08F648(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b8fbce89c08f648ULL, vehicle0, b1);
+}
+inline void _0x5FC35E2C773B430B(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5fc35e2c773b430bULL, entity0, entity1);
+}
+inline bool _0x6241EB3F464A92E9(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6241eb3f464a92e9ULL, any0);
+}
+inline void _0x62DC67671EB57C32(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x62dc67671eb57c32ULL, vehicle0, b1);
+}
+inline void _0x644FAD83099BCA80(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x644fad83099bca80ULL, vehicle0, b1);
+}
+inline void _0x656F4E4D7BF52DB0(Base::Vehicle vehicle0, bool b1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x656f4e4d7bf52db0ULL, vehicle0, b1, b2, b3);
+}
+inline void _0x664FF060F67AC7ED(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x664ff060f67ac7edULL, i0, i1, i2);
+}
+inline void _0x67096786675FFCB9(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x67096786675ffcb9ULL, vehicle0, f1);
+}
+inline bool _0x6740619AD7787698(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6740619ad7787698ULL, vehicle0);
+}
+inline float _0x67DBA2EBEC606795(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x67dba2ebec606795ULL, vehicle0);
+}
+inline bool _0x68495DFA15517D68(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x68495dfa15517d68ULL, any0, i1);
+}
+inline bool _0x698DDFF64BCF35EE(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x698ddff64bcf35eeULL, vehicle0);
+}
+inline void _0x6A27F4C73C40C1A5(Base::Ped ped0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6a27f4c73c40c1a5ULL, ped0, vec1);
+}
+inline void _0x6B5AE56CDDA2D72A(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6b5ae56cdda2d72aULL, vehicle0, f1);
+}
+inline void _0x6B7AB5B6B0A7B729(Base::Ped ped0, std::uint32_t hash1, std::uint32_t hash2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6b7ab5b6b0a7b729ULL, ped0, hash1, hash2);
+}
+inline bool _0x6CD4873A6CEDFAC5(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6cd4873a6cedfac5ULL, vehicle0);
+}
+inline bool _0x71BAF6DA5F71A88F(Base::Any any0, Base::Any* ref1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x71baf6da5f71a88fULL, any0, ref1, ref2);
+}
+inline bool _0x72108D977846C5D0(Base::Vehicle vehicle0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x72108d977846c5d0ULL, vehicle0, b1);
+}
+inline std::uint32_t _0x7279FD16F3057A70(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x7279fd16f3057a70ULL, any0);
+}
+inline void _0x72BB4D8B509D51E6(int i0, bool b1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x72bb4d8b509d51e6ULL, i0, b1, b2, b3);
+}
+inline void _0x73406ED11F4030B6(Base::Entity entity0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x73406ed11f4030b6ULL, entity0, f1);
+}
+inline Base::Any _0x745232A5EAF4CDBF(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x745232a5eaf4cdbfULL, i0);
+}
+inline void _0x7467DC6EF5A16C74(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7467dc6ef5a16c74ULL, entity0, b1);
+}
+inline bool _0x75184D8663916D1F(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x75184d8663916d1fULL, vehicle0);
+}
+inline void _0x76FFD428E41FDC9E(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x76ffd428e41fdc9eULL, i0, b1);
+}
+inline void _0x778A1EDA835E6355(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x778a1eda835e6355ULL, entity0, b1);
+}
+inline void _0x79C3A6DD968D5E7B(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x79c3a6dd968d5e7bULL, vehicle0, b1);
+}
+inline void _0x7A846B2858D4E40C(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7a846b2858d4e40cULL, vehicle0, b1);
+}
+inline bool _0x7B709051A1569264(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7b709051a1569264ULL, vehicle0);
+}
+inline void _0x7B82813A5F4CB43F(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7b82813a5f4cb43fULL, vehicle0, b1);
+}
+inline void _0x7DC679BC88D6D0F1(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7dc679bc88d6d0f1ULL, vehicle0, b1);
+}
+inline Base::Vector3 _0x80FEFC7717285E68(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x80fefc7717285e68ULL, entity0);
+}
+inline Base::Entity _0x81289C2011ED8A5D(Base::Vehicle vehicle0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x81289c2011ed8a5dULL, vehicle0, b1);
+}
+inline void _0x815106AA134B48C1(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x815106aa134b48c1ULL, vehicle0, b1);
+}
+inline void _0x82C5FC3BCF4C3D2F(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x82c5fc3bcf4c3d2fULL, i0, b1);
+}
+inline bool _0x8534B36C6846E0EF(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8534b36c6846e0efULL, i0, i1);
+}
+inline void _0x8604DA1A956F997C(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8604da1a956f997cULL, vehicle0, b1);
+}
+inline bool _0x8753EB13DE77F4FC(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8753eb13de77f4fcULL, vehicle0);
+}
+inline void _0x88638E3B8C6873BA(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x88638e3b8c6873baULL, vehicle0, b1);
+}
+inline void _0x88EA2F09E464074E(Base::Entity entity0, Base::Entity entity1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x88ea2f09e464074eULL, entity0, entity1, b2);
+}
+inline Base::Any _0x88F0FDBEF5048BA8(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x88f0fdbef5048ba8ULL, entity0);
+}
+inline bool _0x8CFC4B146284F076(Base::Ped ped0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8cfc4b146284f076ULL, ped0, f1);
+}
+inline bool _0x8E42F445123DFA25(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8e42f445123dfa25ULL, vehicle0, i1);
+}
+inline std::uint32_t _0x8EA42ED715E314E3(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x8ea42ed715e314e3ULL, any0);
+}
+inline void _0x900563B76B45FEF7(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x900563b76b45fef7ULL, vehicle0, f1);
+}
+inline void _0x90DCE48DDC4A0657(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x90dce48ddc4a0657ULL, vehicle0);
+}
+inline bool _0x9189233313C710AC(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9189233313c710acULL, vehicle0);
+}
+inline Base::Any _0x9226881282A84EA0(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x9226881282a84ea0ULL, any0);
+}
+inline Base::Any _0x925CCED065F1D275(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x925cced065f1d275ULL, any0);
+}
+inline void _0x92D2F165D48A28BA(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x92d2f165d48a28baULL, vehicle0, b1);
+}
+inline bool _0x9399B76927E69743(Base::Entity entity0, bool b1, Base::Entity entity2, Base::Any any3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9399b76927e69743ULL, entity0, b1, entity2, any3, any4);
+}
+inline void _0x93B1AD06A957D264(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x93b1ad06a957d264ULL, vehicle0, b1);
+}
+inline void _0x93B934401587D3FF(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x93b934401587d3ffULL, vehicle0, i1, b2);
+}
+inline void _0x94B68849B4AE98AD(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x94b68849b4ae98adULL, vehicle0, b1);
+}
+inline void _0x965BAB901B3D392E(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x965bab901b3d392eULL, vehicle0, b1);
+}
+inline void _0x96FB48A4A6113751(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x96fb48a4a6113751ULL, ped0, any1);
+}
+inline std::uint32_t _0x987CB4E695EEC1BF(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x987cb4e695eec1bfULL, vehicle0);
+}
+inline bool _0x9A0C5429826FCC3C(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9a0c5429826fcc3cULL, vehicle0);
+}
+inline void _0x9C072E35609D58C4(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9c072e35609d58c4ULL, vehicle0, b1);
+}
+inline bool _0x9C80E5122448EE26(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9c80e5122448ee26ULL, vehicle0);
+}
+inline void _0x9D3825FF88C2ACF0(Base::Vehicle vehicle0, Base::Vector3* outVec1, Base::Vector3* outVec2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9d3825ff88c2acf0ULL, vehicle0, outVec1, outVec2);
+}
+inline void _0x9D56A17DE82BD0C7(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9d56a17de82bd0c7ULL, vehicle0, f1);
+}
+inline void _0x9E756C70052AED9B(Base::Ped ped0, bool b1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9e756c70052aed9bULL, ped0, b1, f2);
+}
+inline void _0x9EBFC4FFDE6EFF9F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9ebfc4ffde6eff9fULL, i0);
+}
+inline void _0x9FD6C1648663E139(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9fd6c1648663e139ULL, b0);
+}
+inline bool _0xA10B60B3B7652E54(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa10b60b3b7652e54ULL, i0, ref1);
+}
+inline void _0xA1F1DEE0AEDBD5CF(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa1f1dee0aedbd5cfULL, vehicle0, f1);
+}
+inline bool _0xA2E21E7BB392A436(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa2e21e7bb392a436ULL, i0);
+}
+inline void _0xA44FA5AF6C1D21B8(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa44fa5af6c1d21b8ULL, vehicle0, f1);
+}
+inline void _0xA6EC0A6FABFA920B(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa6ec0a6fabfa920bULL, vehicle0, b1);
+}
+inline bool _0xA6F550B006AEC831(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa6f550b006aec831ULL, vehicle0);
+}
+inline void _0xA7EA74E43F9AD851(Base::Vehicle vehicle0, int i1, std::uint32_t hash2, Base::Vector3 vec3, bool b4, bool b5, bool b6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa7ea74e43f9ad851ULL, vehicle0, i1, hash2, vec3, b4, b5, b6);
+}
+inline void _0xA8021EF79500BB16(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa8021ef79500bb16ULL, vehicle0, b1);
+}
+inline std::uint32_t _0xA81D93C14400F82A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xa81d93c14400f82aULL, i0);
+}
+inline void _0xA8495F4E84092CC4(Base::Entity entity0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa8495f4e84092cc4ULL, entity0, f1);
+}
+inline int _0xAC7E989CA0303B7A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xac7e989ca0303b7aULL, i0);
+}
+inline void _0xAD1695F626AD9EE8(Base::Vehicle vehicle0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xad1695f626ad9ee8ULL, vehicle0, i1, i2);
+}
+inline bool _0xADDC96400AE6FA7A(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaddc96400ae6fa7aULL, i0, hash1);
+}
+inline bool _0xB242861C8F623782(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb242861c8f623782ULL, ped0, any1);
+}
+inline void _0xB355AA74DF65D1B5(Base::Vehicle vehicle0, Base::Any any1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb355aa74df65d1b5ULL, vehicle0, any1, any2);
+}
+inline void _0xB45E11C68DBF9030(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb45e11c68dbf9030ULL, vehicle0, b1);
+}
+inline void _0xB4856771BA4C94BC(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb4856771ba4c94bcULL, i0, b1);
+}
+inline int _0xB5F440FBEDEBC47E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xb5f440fbedebc47eULL, i0);
+}
+inline std::uint32_t _0xB64AF11F02C23FA3(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xb64af11f02c23fa3ULL, vehicle0);
+}
+inline void _0xB720A727ED600671(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb720a727ed600671ULL, i0, i1);
+}
+inline void _0xB7820AED37E20D40(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb7820aed37e20d40ULL, vehicle0, b1);
+}
+inline bool _0xB9874E62FB539C94(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb9874e62fb539c94ULL, any0);
+}
+inline std::uint32_t _0xB9A1D69F41F0839E(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xb9a1d69f41f0839eULL, vehicle0);
+}
+inline bool _0xBA26F0546829725B(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xba26f0546829725bULL, vehicle0);
+}
+inline void _0xBC58A442E1F84703(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbc58a442e1f84703ULL, vehicle0, b1);
+}
+inline void _0xBD1954EDD1219FC6(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbd1954edd1219fc6ULL, vehicle0, b1);
+}
+inline void _0xBF127666B81CD656(Base::Vehicle vehicle0, int i1, int i2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf127666b81cd656ULL, vehicle0, i1, i2, i3, i4);
+}
+inline void _0xBF8DB1700AE93DC1(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf8db1700ae93dc1ULL, vehicle0, b1);
+}
+inline bool _0xC08ADF8833F50C7F(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc08adf8833f50c7fULL, i0, i1, ref2);
+}
+inline std::uint32_t _0xC25D404CF77FA2CD(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xc25d404cf77fa2cdULL, any0);
+}
+inline void _0xC29302BCC12E9057(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc29302bcc12e9057ULL, vehicle0, b1);
+}
+inline bool _0xC427798F0A4DD78D(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc427798f0a4dd78dULL, vehicle0);
+}
+inline void _0xC4988093EB9C438F(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc4988093eb9c438fULL, entity0, i1);
+}
+inline int _0xC5FDA9F7CD48D9FF(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc5fda9f7cd48d9ffULL, vehicle0);
+}
+inline bool _0xC6283BF84E39FF5B(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc6283bf84e39ff5bULL, vehicle0);
+}
+inline void _0xC8BFEBB65D78B4E6(Base::Vehicle vehicle0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc8bfebb65d78b4e6ULL, vehicle0, i1, f2);
+}
+inline bool _0xC981A23D29869D65(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc981a23d29869d65ULL, ped0, hash1);
+}
+inline bool _0xCF8C9C9D77880E7A(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcf8c9c9d77880e7aULL, entity0, entity1);
+}
+inline void _0xCFC712C3B62452DB(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcfc712c3b62452dbULL, b0);
+}
+inline bool _0xD1B461FC37233075(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd1b461fc37233075ULL, vehicle0, ref1);
+}
+inline void _0xD1C9210493224FBF(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd1c9210493224fbfULL, vehicle0, f1);
+}
+inline void _0xD377B03B40FA2AC5(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd377b03b40fa2ac5ULL, b0);
+}
+inline void _0xD5DF19643D726C73(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd5df19643d726c73ULL, vehicle0, b1);
+}
+inline bool _0xD6AEBF3B054E328C(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd6aebf3b054e328cULL, any0, i1);
+}
+inline Base::Any _0xDA34BB10F77B476C(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xda34bb10f77b476cULL, i0, any1, i2);
+}
+inline void _0xDC187D6CAD049810(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc187d6cad049810ULL, i0, i1);
+}
+inline void _0xDC8C912209CD9763(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc8c912209cd9763ULL, vehicle0, i1);
+}
+inline void _0xDD0FC4180A6C4582(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdd0fc4180a6c4582ULL, vehicle0, b1);
+}
+inline void _0xE01AA75E6EB59490(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe01aa75e6eb59490ULL, vehicle0, f1);
+}
+inline void _0xE0650B81A99AC517(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe0650b81a99ac517ULL, f0);
+}
+inline void _0xE0EF4FFB6A7C23C7(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe0ef4ffb6a7c23c7ULL, vehicle0, b1);
+}
+inline void _0xE385B1084ABE6B63(Base::Vehicle vehicle0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe385b1084abe6b63ULL, vehicle0, i1, f2);
+}
+inline void _0xE4DD7ADCA161102B(Base::Vehicle vehicle0, int i1, bool b2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe4dd7adca161102bULL, vehicle0, i1, b2, i3, i4);
+}
+inline void _0xE56DFA02B0C7B1A4(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe56dfa02b0c7b1a4ULL, ped0, i1, b2);
+}
+inline void _0xE58DF7C6A242574A(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe58df7c6a242574aULL, vehicle0, b1);
+}
+inline void _0xE6589CA2122D5D42(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe6589ca2122d5d42ULL, vehicle0, b1);
+}
+inline void _0xE692876F0EBD24C2(Base::Entity entity0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe692876f0ebd24c2ULL, entity0, f1);
+}
+inline void _0xE80895E54AD301C5(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe80895e54ad301c5ULL, vehicle0, b1);
+}
+inline bool _0xE8C4A6C5DC9806C9(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe8c4a6c5dc9806c9ULL, vehicle0);
+}
+inline void _0xE92A63AAFC1B8176(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe92a63aafc1b8176ULL, i0, b1);
+}
+inline bool _0xEAFCEB0E8164EABF(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xeafceb0e8164eabfULL, any0);
+}
+inline void _0xEE1A7C2D94AC0B47(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee1a7c2d94ac0b47ULL, vehicle0, b1);
+}
+inline void _0xEEDDB7D504899937(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeeddb7d504899937ULL, i0, i1, b2);
+}
+inline void _0xEF04CB3267A60B06(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xef04cb3267a60b06ULL, entity0);
+}
+inline void _0xEF7185CF3B34C7C6(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xef7185cf3b34c7c6ULL, vehicle0, b1);
+}
+inline void _0xF130C437FD58B580(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf130c437fd58b580ULL, vehicle0, i1, b2);
+}
+inline void _0xF1A556FF345A1F7A(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf1a556ff345a1f7aULL, vehicle0, b1);
+}
+inline void _0xF293FF178DF6CD4B(Base::Object object0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf293ff178df6cd4bULL, object0, b1);
+}
+inline void _0xF572D40E6E37C972(Base::Vehicle vehicle0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf572d40e6e37c972ULL, vehicle0, i1, i2, i3);
+}
+inline Base::Any _0xF5794C05D9290ABC(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xf5794c05d9290abcULL, vehicle0);
+}
+inline bool _0xF6EEA69D3C3FC26A(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf6eea69d3c3fc26aULL, vehicle0);
+}
+inline void _0xF93F240A8AF21800(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf93f240a8af21800ULL, i0, i1);
+}
+inline void _0xFA465116B7A4FA10(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfa465116b7a4fa10ULL, vehicle0, b1);
+}
+inline void _0xFA91C563F03ADBB8(Base::Vector3 vec0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfa91c563f03adbb8ULL, vec0, i1);
+}
+inline bool _0xFC851E041F21E0DA(Base::Vehicle vehicle0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any* ref5, Base::Any any6, Base::Any any7, Base::Any any8, Base::Any* ref9, Base::Any any10, Base::Any any11, Base::Any any12) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfc851e041f21e0daULL, vehicle0, any1, any2, any3, any4, ref5, any6, any7, any8, ref9, any10, any11, any12);
+}
+inline void _0xFED1D54B28B0B6C3(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfed1d54b28b0b6c3ULL, vehicle0, b1);
+}
+inline void _0xFFE64C367C8FF442(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xffe64c367c8ff442ULL, ped0, b1);
+}
 } // namespace VEHICLE
 
 namespace VOLUME {
@@ -6326,8 +12776,7 @@ inline Base::Any _CREATE_SPEED_VOLUME(Base::Any p0, Base::Any p1, Base::Any p2,
                                       Base::Any p6, Base::Any p7, Base::Any p8,
                                       Base::Any p9, Base::Any p10,
                                       Base::Any p11) noexcept {
-  return Base::NativeInvoker::Invoke<Base::Any>(
-      0x51891f834418971cULL, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
+  return Base::NativeInvoker::Invoke<Base::Any>(0x51891f834418971cULL, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11);
 }
 inline int _CREATE_VOLUME_BY_HASH(int p0, Base::Entity p1, Base::Entity p2,
                                   Base::Entity p3) noexcept {
@@ -6346,6 +12795,22 @@ inline void _MODIFY_VOLUME_LOCK_LOCATION(int p0, Base::Entity p1) noexcept {
 inline void _RELEASE_LOCK_VOLUME(int p0, int p1) noexcept {
   Base::NativeInvoker::Invoke<void>(0x1bb6e1ee02013391ULL, p0, p1);
 }
+
+inline std::uint32_t _0x48D47A74CAE28E47(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x48d47a74cae28e47ULL, i0);
+}
+inline void _0xAA1583712AD20CFC(int i0, Base::Ped ped1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaa1583712ad20cfcULL, i0, ped1, b2);
+}
+inline std::uint32_t _0xBE72557D090ABB82(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xbe72557d090abb82ULL, entity0);
+}
+inline void _0xD9EA41BA8BC5573A(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd9ea41ba8bc5573aULL, i0, i1);
+}
+inline Base::Entity _0xF3A2846480287202(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xf3a2846480287202ULL, i0);
+}
 } // namespace VOLUME
 
 namespace WATER {
@@ -6359,6 +12824,10 @@ inline Base::Any TEST_VERTICAL_PROBE_AGAINST_ALL_WATER(Base::Vector3 p0, int p1,
                                                        Base::Any p2) noexcept {
   return Base::NativeInvoker::Invoke<Base::Any>(0xe1cebd1dd4cbae05ULL, p0, p1,
                                                 p2);
+}
+
+inline void SET_CALMED_WAVE_HEIGHT_SCALER(float height) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x72311b09cc69cacfULL, height);
 }
 } // namespace WATER
 
@@ -6582,6 +13051,113 @@ inline void _SET_PED_WEAPON_ATTACH_POINT_VISIBILITY(Base::Entity p0, int p1,
                                                     int p2) noexcept {
   Base::NativeInvoker::Invoke<void>(0xa3f368f3981de533ULL, p0, p1, p2);
 }
+
+inline int GET_WEAPON_OBJECT_TINT_INDEX(Base::Object weapon) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xcbf8b37fbb89eb79ULL, weapon);
+}
+inline bool HAS_VEHICLE_GOT_PROJECTILE_ATTACHED(Base::Ped driver, Base::Vehicle vehicle, std::uint32_t weaponHash, int p3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb82ff7b0b35a7223ULL, driver, vehicle, weaponHash, p3);
+}
+inline void HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE(Base::Ped ped, int toggle) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x68f53f867a8bbed0ULL, ped, toggle);
+}
+inline bool IS_WEAPON_REPEATER(std::uint32_t weaponHash) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4ff564622cf523faULL, weaponHash);
+}
+inline void SET_PED_CHANCE_OF_FIRING_BLANKS(Base::Ped ped, float xBias, float yBias) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6dd4fce4589628acULL, ped, xBias, yBias);
+}
+inline Base::Any VI_CREATE_WORLD_ITEM_ASYNC(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, Base::Any any7, Base::Any any8, Base::Any any9, Base::Any any10, Base::Any any11, Base::Any any12, Base::Any any13, Base::Any any14, Base::Any any15, Base::Any any16, Base::Any any17, Base::Any any18, int i19) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x369b62e9f091ca37ULL, any0, any1, any2, any3, any4, any5, any6, any7, any8, any9, any10, any11, any12, any13, any14, any15, any16, any17, any18, i19);
+}
+inline Base::Any VI_GIVE_ITEM_TO_PED_ASYNC(Base::Entity entity0, Base::Any* ref1, Base::Any any2, Base::Any* ref3, Base::Any any4, Base::Any any5, Base::Any any6, Base::Any any7, int i8) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xf6b90b9a3b4f8493ULL, entity0, ref1, any2, ref3, any4, any5, any6, any7, i8);
+}
+
+inline bool _0x0BBE7D0D80981DB3(Base::Object object0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0bbe7d0d80981db3ULL, object0, i1);
+}
+inline bool _0x0D4F891477B49152(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0d4f891477b49152ULL, i0);
+}
+inline bool _0x0F57373710CB6546(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0f57373710cb6546ULL, i0);
+}
+inline void _0x1ACCEB7BC3D619F5(Base::Ped ped0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1acceb7bc3d619f5ULL, ped0, b1, b2);
+}
+inline bool _0x1DCC2C16FEAFF6BF(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1dcc2c16feaff6bfULL, ped0, i1);
+}
+inline bool _0x23E46AC6F4B2895F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x23e46ac6f4b2895fULL, i0);
+}
+inline bool _0x265C17461535BA26(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x265c17461535ba26ULL, i0);
+}
+inline void _0x293DE5FCF74F740B(Base::Ped ped0, bool b1, std::uint32_t hash2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x293de5fcf74f740bULL, ped0, b1, hash2);
+}
+inline void _0x2B04D92D74EB602D(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2b04d92d74eb602dULL, vehicle0, b1);
+}
+inline void _0x2D1DB6A23A7663B3(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2d1db6a23a7663b3ULL, ped0);
+}
+inline void _0x5BA70317CD6A8746(Base::Ped ped0, Base::Any any1, std::uint32_t hash2, bool b3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5ba70317cd6a8746ULL, ped0, any1, hash2, b3, b4);
+}
+inline bool _0x62B352DAB29E44CC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x62b352dab29e44ccULL, i0);
+}
+inline void _0x74A4D9418BADF123(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x74a4d9418badf123ULL, ped0, b1);
+}
+inline Base::Entity _0x857FC6ADF8EBF50C(Base::Ped ped0, Base::Any any1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x857fc6adf8ebf50cULL, ped0, any1, b2, b3);
+}
+inline bool _0x86E1DE5EAF482B6F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x86e1de5eaf482b6fULL, i0);
+}
+inline bool _0xA3A19F618E10F58D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa3a19f618e10f58dULL, i0);
+}
+inline bool _0xB83C8C83636098C5(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb83c8c83636098c5ULL, i0);
+}
+inline void _0xB97496400434A90C(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb97496400434a90cULL, ped0, b1);
+}
+inline bool _0xC0BFA362BBC41735(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc0bfa362bbc41735ULL, i0);
+}
+inline bool _0xC498B5E24B6DE1D7(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc498b5e24b6de1d7ULL, ped0, any1);
+}
+inline bool _0xC6F47CEF4B193234(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc6f47cef4b193234ULL, i0);
+}
+inline bool _0xC76FC0DF746C020C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc76fc0df746c020cULL, i0);
+}
+inline bool _0xD1DAA875D0BA4118(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd1daa875d0ba4118ULL, i0);
+}
+inline bool _0xDC355DE13BB7DFB8(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdc355de13bb7dfb8ULL, i0);
+}
+inline bool _0xDCA728E5A6798C28(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdca728e5a6798c28ULL, i0);
+}
+inline bool _0xF73BB8B4588F1292(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf73bb8b4588f1292ULL, ped0);
+}
+inline bool _0xF7B925104D03C73F(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf7b925104d03c73fULL, ped0, i1);
+}
+inline bool _0xFE84299D7CB33EB1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfe84299d7cb33eb1ULL, i0);
+}
 } // namespace WEAPON
 
 namespace DRAW {
@@ -6703,5 +13279,8517 @@ inline bool IS_CONTROL_PRESSED(int control, int action) noexcept {
                                            action);
 }
 } // namespace DRAW
+
+
+namespace _UNNAMED {
+inline void _0x0027EED4D15D9B32() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0027eed4d15d9b32ULL);
+}
+inline void _0x002A59EEA87021CF(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x002a59eea87021cfULL, hash0);
+}
+inline Base::Entity _0x004F03956E95666E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x004f03956e95666eULL, i0);
+}
+inline std::uint32_t _0x0067EE82A39D21CF() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0067ee82a39d21cfULL);
+}
+inline bool _0x00C44276B5567FED(std::uint32_t hash0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x00c44276b5567fedULL, hash0, hash1);
+}
+inline void _0x00D2F92BE706DCA6(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x00d2f92be706dca6ULL, ped0);
+}
+inline Base::Any _0x00D31BCE46639701(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x00d31bce46639701ULL, object0);
+}
+inline void _0x00E281C3F67257A4(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x00e281c3f67257a4ULL, outVec0, any1, ref2, any3, any4, any5, i6);
+}
+inline bool _0x015459341C6A1F83(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x015459341c6a1f83ULL, i0, i1);
+}
+inline void _0x01668BE528FB3042(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x01668be528fb3042ULL, any0);
+}
+inline void _0x017A5FD5D6677F0C(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x017a5fd5d6677f0cULL, vehicle0, i1);
+}
+inline bool _0x018EAFFAA2C501E5(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x018eaffaa2c501e5ULL, any0);
+}
+inline bool _0x01905CE10F8F2159(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x01905ce10f8f2159ULL, ped0, i1);
+}
+inline int _0x01E80CB455F4D57A(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x01e80cb455f4d57aULL, i0, ref1);
+}
+inline void _0x01FA1D628C520E9D(Base::Ped ped0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x01fa1d628c520e9dULL, ped0, b1, b2);
+}
+inline void _0x021990947F4E56D6(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x021990947f4e56d6ULL, i0, hash1);
+}
+inline void _0x023176B41DE41F5D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x023176b41de41f5dULL, i0);
+}
+inline bool _0x024B350665F335D4(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x024b350665f335d4ULL, ped0);
+}
+inline void _0x0261F9CB4CC307DC(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0261f9cb4cc307dcULL, vehicle0);
+}
+inline int _0x0278580BE56C28AC(std::uint32_t hash0, Base::Entity entity1, Base::Entity entity2, Base::Entity entity3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0278580be56c28acULL, hash0, entity1, entity2, entity3);
+}
+inline void _0x029900C58121D059(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x029900c58121d059ULL, any0);
+}
+inline bool _0x02A538AE86A73FC5(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x02a538ae86a73fc5ULL, i0, i1);
+}
+inline Base::Entity _0x02ABA24F57D5672D(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x02aba24f57d5672dULL, entity0, hash1);
+}
+inline void _0x02F2A0E141F18198(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x02f2a0e141f18198ULL, i0, i1, i2);
+}
+inline int _0x03029916C19AE4B1(Base::Entity entity0, Base::Any* ref1, Base::Any any2, bool b3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x03029916c19ae4b1ULL, entity0, ref1, any2, b3, b4);
+}
+inline bool _0x0307BB72CAD44418(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0307bb72cad44418ULL, i0, any1, i2);
+}
+inline Base::Any _0x030D885829952274(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x030d885829952274ULL, any0);
+}
+inline std::uint32_t _0x030E16E5AB6D70F9(Base::Ped ped0, int i1, bool b2, bool b3, bool b4, bool b5) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x030e16e5ab6d70f9ULL, ped0, i1, b2, b3, b4, b5);
+}
+inline void _0x031736BF9126F80D(Base::Object object0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x031736bf9126f80dULL, object0, i1, i2);
+}
+inline bool _0x0328E842CB0780BF(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0328e842cb0780bfULL, i0, i1, i2, ref3);
+}
+inline bool _0x0333B71EC5ECD7C7(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0333b71ec5ecd7c7ULL, i0, ref1);
+}
+inline Base::Any _0x034AA91DFBAF133D(Base::Ped ped0, Base::Any any1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x034aa91dfbaf133dULL, ped0, any1, any2);
+}
+inline bool _0x038E89DC55611D55(Base::Vector3 vec0, bool b1, std::uint32_t hash2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x038e89dc55611d55ULL, vec0, b1, hash2, i3);
+}
+inline void _0x03E1D92B25423A35(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x03e1d92b25423a35ULL, b0);
+}
+inline bool _0x03E9775F2B4218A4(std::uint32_t hash0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x03e9775f2b4218a4ULL, hash0, i1, any2);
+}
+inline bool _0x03F6C255F1B3A65F(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x03f6c255f1b3a65fULL, ped0);
+}
+inline int _0x040A2DCCD0A3E2E6(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x040a2dccd0a3e2e6ULL, i0, any1);
+}
+inline void _0x041DB127F268CA75(int i0, std::uint32_t hash1, int i2, int i3, int i4, int i5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x041db127f268ca75ULL, i0, hash1, i2, i3, i4, i5, i6);
+}
+inline bool _0x046647A0E676706E(std::uint32_t hash0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x046647a0e676706eULL, hash0, i1, any2);
+}
+inline std::uint32_t _0x04B1499DB603A82E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x04b1499db603a82eULL, i0);
+}
+inline bool _0x04B2C374EA2D9616(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x04b2c374ea2d9616ULL, i0, i1, i2, ref3);
+}
+inline bool _0x04D5B3652DDC5779(Base::Entity entity0, int i1, int i2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x04d5b3652ddc5779ULL, entity0, i1, i2, any3);
+}
+inline bool _0x051A91985E653B3A(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x051a91985e653b3aULL, i0, b1);
+}
+inline void _0x052867662CC3A791(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x052867662cc3a791ULL, i0);
+}
+inline bool _0x053DFCF9204C3328(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x053dfcf9204c3328ULL, i0, any1, i2);
+}
+inline int _0x0556C8FC52328DC2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0556c8fc52328dc2ULL, i0);
+}
+inline bool _0x0570E526EFE38435(std::uint32_t hash0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0570e526efe38435ULL, hash0, hash1);
+}
+inline float _0x0576C0D444F18393(Base::Entity entity0, std::uint32_t hash1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x0576c0d444f18393ULL, entity0, hash1, i2);
+}
+inline bool _0x05A39E4AC2EB3F37(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x05a39e4ac2eb3f37ULL, i0, i1);
+}
+inline void _0x05ACF97CB2FF90DC(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x05acf97cb2ff90dcULL, vehicle0, b1);
+}
+inline int _0x05DB53CE80F94EE6(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x05db53ce80f94ee6ULL, entity0, i1);
+}
+inline void _0x05EEB529A39B2789(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x05eeb529a39b2789ULL, ped0, any1);
+}
+inline bool _0x05F23D92E3E4FE8D(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x05f23d92e3e4fe8dULL, i0, ref1);
+}
+inline void _0x05F33D59170214EA(Base::Any any0, Base::Any* ref1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x05f33d59170214eaULL, any0, ref1, i2);
+}
+inline Base::Entity _0x060CE1CFB5EC3AE0(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x060ce1cfb5ec3ae0ULL, ped0);
+}
+inline bool _0x0621945AFE1CE937(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0621945afe1ce937ULL, hash0);
+}
+inline Base::Any _0x0644E68779ADDFB5(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x0644e68779addfb5ULL, any0, any1);
+}
+inline void _0x06553FFF8EA70F66(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x06553fff8ea70f66ULL, any0, i1);
+}
+inline Base::Entity _0x0655B748BDA840CC(float f0, float f1, float f2, float f3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x0655b748bda840ccULL, f0, f1, f2, f3, any4);
+}
+inline Base::Entity _0x067936C0C47A72C9(Base::Vector3 vec0, float f1, Base::Any any2, int i3, Base::Entity entity4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x067936c0c47a72c9ULL, vec0, f1, any2, i3, entity4);
+}
+inline int _0x0679B1B4C9972BAE(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0679b1b4c9972baeULL, i0, i1);
+}
+inline bool _0x067B9E561DF371FB(Base::Ped ped0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x067b9e561df371fbULL, ped0, ref1);
+}
+inline bool _0x067CE418333A1B8A(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x067ce418333a1b8aULL, i0, i1);
+}
+inline void _0x0681EF3CF8D7BDD6(Base::Any any0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0681ef3cf8d7bdd6ULL, any0, ref1);
+}
+inline void _0x06AE570AB66D82EB(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x06ae570ab66d82ebULL, b0);
+}
+inline void _0x06CF752F2E7B4B9C(Base::Ped ped0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x06cf752f2e7b4b9cULL, ped0, any1, i2);
+}
+inline void _0x06E9466BDBC31217() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x06e9466bdbc31217ULL);
+}
+inline void _0x06F21BD7CCDA4770(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x06f21bd7ccda4770ULL, vehicle0, b1);
+}
+inline Base::Vector3 _0x06F98A13115019C0(Base::Vector3 vec0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x06f98a13115019c0ULL, vec0, vec1);
+}
+inline void _0x06FB542BB1BCCDC7(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x06fb542bb1bccdc7ULL, i0, i1);
+}
+inline void _0x072D43FA5D8F67C2(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x072d43fa5d8f67c2ULL, i0);
+}
+inline void _0x074EB246A5DC4D0B(int i0, Base::Any any1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x074eb246a5dc4d0bULL, i0, any1, any2);
+}
+inline Base::Any _0x077C944C9453210E() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x077c944c9453210eULL);
+}
+inline void _0x077EC09603F21411(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x077ec09603f21411ULL, i0, b1);
+}
+inline Base::Any _0x07951F625AC95F4E(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x07951f625ac95f4eULL, any0, any1);
+}
+inline void _0x07ADF76021B07857(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x07adf76021b07857ULL, b0);
+}
+inline int _0x07AE058BDDD392EC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x07ae058bddd392ecULL, i0);
+}
+inline void _0x07B8F9CD43E93C89(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x07b8f9cd43e93c89ULL, entity0);
+}
+inline void _0x07D64BA4BED55C55(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x07d64ba4bed55c55ULL, entity0);
+}
+inline int _0x07DF407B3A0722FF(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x07df407b3a0722ffULL, i0);
+}
+inline void _0x07E9C92EEC14D8A4(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x07e9c92eec14d8a4ULL, vehicle0, b1);
+}
+inline std::uint32_t _0x07F708582FFBA237(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x07f708582ffba237ULL, i0, i1, any2);
+}
+inline bool _0x07F7AC553636FE1F(int i0, Base::Entity entity1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x07f7ac553636fe1fULL, i0, entity1, i2);
+}
+inline bool _0x080ED752EDC9FB6E(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x080ed752edc9fb6eULL, ped0, any1);
+}
+inline void _0x080FFE81EDA3499E(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x080ffe81eda3499eULL, i0, b1);
+}
+inline int _0x083361F73537FD2C(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x083361f73537fd2cULL, entity0);
+}
+inline bool _0x084EA65F90B3C606(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x084ea65f90b3c606ULL, i0, i1, any2);
+}
+inline void _0x08584BD1E6D5028F(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x08584bd1e6d5028fULL, ped0);
+}
+inline void _0x0888FECCDB7E6084(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0888feccdb7e6084ULL, b0);
+}
+inline bool _0x08A5D54B45F63C56(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x08a5d54b45f63c56ULL, i0, i1, ref2);
+}
+inline Base::Any _0x08B4C7DCDAD55422(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x08b4c7dcdad55422ULL, entity0, b1);
+}
+inline void _0x08E7C6BC9F842D48(Base::Any* ref0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x08e7c6bc9f842d48ULL, ref0, f1);
+}
+inline void _0x08FF8E6019BAF963(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x08ff8e6019baf963ULL, f0);
+}
+inline std::uint32_t _0x0915253D05EC4541(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0915253d05ec4541ULL, i0);
+}
+inline int _0x091F78A6E0F81670(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x091f78a6e0f81670ULL, hash0);
+}
+inline void _0x093061ED44F74207() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x093061ed44f74207ULL);
+}
+inline Base::Entity _0x094D350D658FC9FF(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x094d350d658fc9ffULL, i0, i1);
+}
+inline void _0x096670BC462BAF50(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x096670bc462baf50ULL, i0);
+}
+inline int _0x0966BC4A9F574FC6(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0966bc4a9f574fc6ULL, entity0, i1);
+}
+inline bool _0x097C22FBD51D88D4(Base::Object object0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x097c22fbd51d88d4ULL, object0, i1);
+}
+inline std::uint32_t _0x0982690E6B551B14(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0982690e6b551b14ULL, i0, i1);
+}
+inline void _0x098B4FCD5AC5BBC7() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x098b4fcd5ac5bbc7ULL);
+}
+inline bool _0x099EECD180E7F9E9(Base::Vector3 vec0, float f1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x099eecd180e7f9e9ULL, vec0, f1, i2, ref3);
+}
+inline void _0x09E3FC0CC35714E5(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x09e3fc0cc35714e5ULL, i0, i1);
+}
+inline void _0x0A0B3C3BB7F62F27(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0a0b3c3bb7f62f27ULL, b0);
+}
+inline std::uint32_t _0x0A39FD3BB0CC7794(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0a39fd3bb0cc7794ULL, entity0);
+}
+inline void _0x0A5431A08E00733E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0a5431a08e00733eULL);
+}
+inline float _0x0A701377E82B5CF3(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x0a701377e82b5cf3ULL, vehicle0);
+}
+inline void _0x0A928622DD3031B6(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0a928622dd3031b6ULL, entity0, b1);
+}
+inline Base::Any _0x0AA0D35B0AD89469() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x0aa0d35b0ad89469ULL);
+}
+inline bool _0x0AAC99DD4E228B5E(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0aac99dd4e228b5eULL, i0, any1);
+}
+inline bool _0x0AB768C90340657C(int i0, Base::Ped ped1, bool b2, bool b3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0ab768c90340657cULL, i0, ped1, b2, b3, b4);
+}
+inline Base::Vector3 _0x0AD17D3FEACC4526(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x0ad17d3feacc4526ULL, i0, b1);
+}
+inline void _0x0AD4C346F4CD486B(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0ad4c346f4cd486bULL, i0, f1);
+}
+inline bool _0x0AEFBBF666EBA88C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0aefbbf666eba88cULL, i0);
+}
+inline bool _0x0B4FE790A3F92FF0(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0b4fe790a3f92ff0ULL, entity0, hash1);
+}
+inline bool _0x0B88DA9E042A8057(int i0, int i1, int i2, Base::Any* ref3, Base::Entity entity4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0b88da9e042a8057ULL, i0, i1, i2, ref3, entity4);
+}
+inline void _0x0B980F3A6C922340(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0b980f3a6c922340ULL, i0, b1);
+}
+inline bool _0x0BA017E7BE1AA375(Base::Entity entity0, int i1, int i2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0ba017e7be1aa375ULL, entity0, i1, i2, any3);
+}
+inline bool _0x0BA06E2224DE73DF(float f0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0ba06e2224de73dfULL, f0, f1);
+}
+inline int _0x0BB20F74B5A25613() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0bb20f74b5a25613ULL);
+}
+inline void _0x0BB4E5BDAF5B995F(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0bb4e5bdaf5b995fULL, b0);
+}
+inline bool _0x0BBFCA70F8D303A0(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0bbfca70f8d303a0ULL, i0, ref1);
+}
+inline bool _0x0BD67FB8D7739376(Base::Vehicle vehicle0, int i1, int i2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0bd67fb8d7739376ULL, vehicle0, i1, i2, i3);
+}
+inline bool _0x0BE9ACFC940DE496(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0be9acfc940de496ULL, vehicle0);
+}
+inline void _0x0C193C41D7E53FD3(Base::Ped ped0, bool b1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0c193c41d7e53fd3ULL, ped0, b1, i2);
+}
+inline float _0x0C1B0CE52D9F9DE1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x0c1b0ce52d9f9de1ULL, i0);
+}
+inline Base::Entity _0x0C201D841C5F1050(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x0c201d841c5f1050ULL, hash0);
+}
+inline void _0x0C32ECC43A566964(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0c32ecc43a566964ULL, f0);
+}
+inline void _0x0C684A9E1350568E(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0c684a9e1350568eULL, i0, b1);
+}
+inline bool _0x0C76704333786CA0(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0c76704333786ca0ULL, ped0);
+}
+inline bool _0x0C9944B00BBAAA5B(Base::Vehicle vehicle0, int i1, int i2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0c9944b00bbaaa5bULL, vehicle0, i1, i2, i3);
+}
+inline Base::Entity _0x0CA73D1CBCB7EB67(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x0ca73d1cbcb7eb67ULL, i0, i1);
+}
+inline bool _0x0CB72C05680C2188(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0cb72c05680c2188ULL, vehicle0);
+}
+inline bool _0x0CD6A57D5C8BD79E(int i0, Base::Vector3* outVec1, Base::Vector3* outVec2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0cd6a57d5c8bd79eULL, i0, outVec1, outVec2);
+}
+inline int _0x0CDE8ACB5D22736D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0cde8acb5d22736dULL, i0);
+}
+inline bool _0x0CF51CD7FE7BFD8A(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0cf51cd7fe7bfd8aULL, i0, any1);
+}
+inline bool _0x0D1C6CB33404B6AE(int i0, Base::Any any1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0d1c6cb33404b6aeULL, i0, any1, b2);
+}
+inline bool _0x0D225FE03F489D7F(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0d225fe03f489d7fULL, i0, entity1);
+}
+inline void _0x0D26F145E9363803(Base::Entity entity0, Base::Entity entity1, Base::Any any2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0d26f145e9363803ULL, entity0, entity1, any2, i3);
+}
+inline bool _0x0D3B02C0A1B2C9A8(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0d3b02c0a1b2c9a8ULL, i0, any1);
+}
+inline void _0x0D3F1ADC72DBF7CB(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0d3f1adc72dbf7cbULL, any0, i1);
+}
+inline bool _0x0D46664DF32F38CB(Base::Entity entity0, Base::Any* ref1, Base::Any* ref2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0d46664df32f38cbULL, entity0, ref1, ref2, ref3);
+}
+inline bool _0x0D47F8294BEF4CB2(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0d47f8294bef4cb2ULL, any0);
+}
+inline Base::Any _0x0DD97259FFBCB442(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x0dd97259ffbcb442ULL, i0, any1, i2);
+}
+inline void _0x0DFE70EE03F21411(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0dfe70ee03f21411ULL, i0);
+}
+inline std::uint32_t _0x0DFE90FD03F21411(int i0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Entity entity5) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0dfe90fd03f21411ULL, i0, any1, any2, any3, any4, entity5);
+}
+inline void _0x0E0890576740DC77(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0e0890576740dc77ULL, entity0, i1);
+}
+inline void _0x0E0FD900737C79F8(Base::Vehicle vehicle0, int i1, Base::Any any2, Base::Any* ref3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0e0fd900737c79f8ULL, vehicle0, i1, any2, ref3);
+}
+inline float _0x0E2EAF351DD42328(Base::Vehicle vehicle0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x0e2eaf351dd42328ULL, vehicle0, b1);
+}
+inline void _0x0E31A388B1913533(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0e31a388b1913533ULL, ped0, i1);
+}
+inline void _0x0E65466DBDACA6B2(Base::Any any0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0e65466dbdaca6b2ULL, any0, any1, i2);
+}
+inline void _0x0E67C0FE03F21411() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0e67c0fe03f21411ULL);
+}
+inline void _0x0E6ECF1C245613A7(Base::Entity entity0, Base::Entity entity1, Base::Any any2, Base::Vector3 vec3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0e6ecf1c245613a7ULL, entity0, entity1, any2, vec3);
+}
+inline void _0x0EC0B5A6047BD465(bool b0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0ec0b5a6047bd465ULL, b0, b1);
+}
+inline Base::Any _0x0ED48AFE8A2DE9E3(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x0ed48afe8a2de9e3ULL, any0);
+}
+inline bool _0x0EDAF24C4F42011D(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0edaf24c4f42011dULL, object0);
+}
+inline int _0x0EECA5B3CCE76195(std::uint32_t hash0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0eeca5b3cce76195ULL, hash0, i1, b2);
+}
+inline void _0x0F03683D848CC760(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0f03683d848cc760ULL, ped0, b1);
+}
+inline float _0x0F04157E0D2A0329(Base::Entity entity0, Base::Vector3 vec1, float f2) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x0f04157e0d2a0329ULL, entity0, vec1, f2);
+}
+inline int _0x0F6BB7512E461A16(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0f6bb7512e461a16ULL, entity0);
+}
+inline int _0x0F6ED769F4BE5742(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x0f6ed769f4be5742ULL, i0);
+}
+inline void _0x0F729B8EE9DD1766(std::uint32_t hash0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0f729b8ee9dd1766ULL, hash0, hash1);
+}
+inline std::uint32_t _0x0F7C0675598327EC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x0f7c0675598327ecULL, i0);
+}
+inline void _0x0F8F552D681885A3(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0f8f552d681885a3ULL, any0, i1);
+}
+inline void _0x0FB59CA149FB9AD1(Base::Any* ref0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0fb59ca149fb9ad1ULL, ref0, f1, f2);
+}
+inline void _0x0FD5071A3B9FCF98(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0fd5071a3b9fcf98ULL, vehicle0);
+}
+inline bool _0x0FE70805F79483CA(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x0fe70805f79483caULL, i0, i1, i2);
+}
+inline void _0x0FEAC5B8054E4D49(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0feac5b8054e4d49ULL, hash0);
+}
+inline void _0x0FEB1DD85C7F7C88(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0feb1dd85c7f7c88ULL, b0);
+}
+inline void _0x0FFFA09603F21411() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0fffa09603f21411ULL);
+}
+inline void _0x0FFFC09603F21411(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0fffc09603f21411ULL, f0);
+}
+inline void _0x0FFFD09603F21411(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x0fffd09603f21411ULL, entity0);
+}
+inline int _0x100615D94FDC6AED(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x100615d94fdc6aedULL, entity0, ref1);
+}
+inline void _0x100DBD1AE690A29E(Base::Vector3 vec0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x100dbd1ae690a29eULL, vec0, f1);
+}
+inline int _0x101DC030D715D333(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x101dc030d715d333ULL, hash0, i1);
+}
+inline int _0x102D596C28D54642(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x102d596c28d54642ULL, i0);
+}
+inline void _0x10440F8E0FE74B32(Base::Any any0, Base::Any any1, int i2, Base::Any* ref3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x10440f8e0fe74b32ULL, any0, any1, i2, ref3);
+}
+inline void _0x10487757FAA18802(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x10487757faa18802ULL, i0);
+}
+inline void _0x105C32C8D8DF39C0() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x105c32c8d8df39c0ULL);
+}
+inline void _0x10793BF8FF8B4B75(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x10793bf8ff8b4b75ULL, any0);
+}
+inline void _0x107BB423DDF436EA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x107bb423ddf436eaULL, i0);
+}
+inline void _0x10808EA2BD9E11FA(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x10808ea2bd9e11faULL, entity0, i1);
+}
+inline void _0x108DEA55A83574A6(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x108dea55a83574a6ULL, entity0);
+}
+inline void _0x109B805CBD34042B(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x109b805cbd34042bULL, i0, i1, f2);
+}
+inline std::uint32_t _0x10C356DB91BC37FE(Base::Ped ped0, int i1, int i2, bool b3, bool b4, bool b5, bool b6) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x10c356db91bc37feULL, ped0, i1, i2, b3, b4, b5, b6);
+}
+inline bool _0x10EBE15121CAB32A(std::uint32_t hash0, std::uint32_t hash1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x10ebe15121cab32aULL, hash0, hash1, i2);
+}
+inline void _0x110A18B434463D0D(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x110a18b434463d0dULL, hash0);
+}
+inline bool _0x11246020E3745561(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x11246020e3745561ULL, entity0, i1);
+}
+inline std::uint32_t _0x11368BCD95E31E73() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x11368bcd95e31e73ULL);
+}
+inline void _0x11529EB50F2ABA3E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x11529eb50f2aba3eULL);
+}
+inline void _0x11563E280405C143() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x11563e280405c143ULL);
+}
+inline bool _0x115D54F1C14FDA93(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x115d54f1c14fda93ULL, ped0);
+}
+inline Base::Entity _0x11B15EEA1371A386(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x11b15eea1371a386ULL, i0);
+}
+inline void _0x11C13DD5C42EF056(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x11c13dd5c42ef056ULL, i0, any1);
+}
+inline void _0x11ECF43F24F334C0(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x11ecf43f24f334c0ULL, vehicle0, b1);
+}
+inline void _0x11F70E936A5BD8C4(Base::Entity entity0, Base::Any* ref1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x11f70e936a5bd8c4ULL, entity0, ref1, i2, i3);
+}
+inline void _0x1201450B0E4B25BA(Base::Entity entity0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1201450b0e4b25baULL, entity0, any1, i2);
+}
+inline bool _0x12066AC5987D965F(Base::Entity entity0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x12066ac5987d965fULL, entity0, i1, b2);
+}
+inline void _0x1220024A2C5E21A7(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1220024a2c5e21a7ULL, entity0);
+}
+inline void _0x12200912444685B0(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x12200912444685b0ULL, vehicle0, b1);
+}
+inline bool _0x1232269F0A2039BD(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1232269f0a2039bdULL, ped0);
+}
+inline float _0x127FAA37E18754BC(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x127faa37e18754bcULL, vehicle0, i1);
+}
+inline void _0x128FB78EEF05D67F(Base::Vehicle vehicle0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x128fb78eef05d67fULL, vehicle0, i1, i2, i3);
+}
+inline bool _0x12AA8DACC19C47DC(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x12aa8dacc19c47dcULL, vehicle0);
+}
+inline std::uint32_t _0x12BD107A5DF6EB7D(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x12bd107a5df6eb7dULL, ped0, any1);
+}
+inline Base::Any _0x12BE9A65F39CEAC2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x12be9a65f39ceac2ULL, i0);
+}
+inline bool _0x12E3B40F13CFCC30(int i0, Base::Entity entity1, bool b2, bool b3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x12e3b40f13cfcc30ULL, i0, entity1, b2, b3, i4);
+}
+inline void _0x12F6388599A76A09(Base::Entity entity0, Base::Entity entity1, float f2, int i3, bool b4, bool b5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x12f6388599a76a09ULL, entity0, entity1, f2, i3, b4, b5, i6);
+}
+inline void _0x13066B13F0A0EA11(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x13066b13f0a0ea11ULL, ped0, i1);
+}
+inline void _0x13271B19192BEE83(Base::Entity entity0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x13271b19192bee83ULL, entity0, f1);
+}
+inline std::uint32_t _0x13280013DA93A704(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x13280013da93a704ULL, i0);
+}
+inline void _0x132937CB80C520A3(int i0, Base::Any* ref1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x132937cb80c520a3ULL, i0, ref1, ref2);
+}
+inline void _0x134DBE063DED7CF7(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x134dbe063ded7cf7ULL, ped0, hash1);
+}
+inline void _0x1371DE4D38730410(Base::Any* ref0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Vector3 vec6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1371de4d38730410ULL, ref0, any1, ref2, any3, any4, any5, vec6);
+}
+inline std::uint32_t _0x13862361F7FDA81F(Base::Ped ped0, int i1, bool b2, bool b3, bool b4, bool b5) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x13862361f7fda81fULL, ped0, i1, b2, b3, b4, b5);
+}
+inline Base::Entity _0x13B739484ECAD9A9(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x13b739484ecad9a9ULL, ped0, b1);
+}
+inline bool _0x13EDF6655820CE6F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x13edf6655820ce6fULL, i0);
+}
+inline void _0x1447D878C2BBC92C(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1447d878c2bbc92cULL, i0, b1);
+}
+inline Base::Any _0x144D456E691F7AD6(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x144d456e691f7ad6ULL, any0);
+}
+inline bool _0x146B1CD1E0D9C3C3(std::uint32_t hash0, std::uint32_t hash1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x146b1cd1e0d9c3c3ULL, hash0, hash1, i2);
+}
+inline void _0x1484A0E459DAA87E(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1484a0e459daa87eULL, ped0, i1);
+}
+inline Base::Entity _0x14854FAF0156CE5F(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x14854faf0156ce5fULL, hash0, i1);
+}
+inline void _0x14C14198DE653C4E(Base::Any* ref0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x14c14198de653c4eULL, ref0, i1);
+}
+inline bool _0x14CD904C595AE9FD(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x14cd904c595ae9fdULL, i0, any1);
+}
+inline int _0x14CF9C31606769B5(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x14cf9c31606769b5ULL, i0, ref1);
+}
+inline void _0x14D76F7A8AFEFF04(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x14d76f7a8afeff04ULL, ped0, i1);
+}
+inline bool _0x14DE7FE35905C6C5(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x14de7fe35905c6c5ULL, entity0, b1);
+}
+inline void _0x14EE85DCABFB012E(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x14ee85dcabfb012eULL, any0, i1);
+}
+inline Base::Any _0x15235934F23A5F99() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x15235934f23a5f99ULL);
+}
+inline Base::Entity _0x1526D90058E77B0B(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x1526d90058e77b0bULL, ped0, i1);
+}
+inline std::uint32_t _0x15A1B2441A62C3A7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x15a1b2441a62c3a7ULL, i0);
+}
+inline void _0x15A392F3BE10012F(Base::Vehicle vehicle0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, Base::Any any7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x15a392f3be10012fULL, vehicle0, any1, any2, any3, any4, any5, any6, any7);
+}
+inline void _0x15BCF836160842C5(Base::Entity entity0, Base::Vector3 vec1, float f2, bool b3, bool b4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x15bcf836160842c5ULL, entity0, vec1, f2, b3, b4, f5);
+}
+inline bool _0x15FA506FF1BA23FF(Base::Entity entity0, int i1, Base::Entity entity2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x15fa506ff1ba23ffULL, entity0, i1, entity2, b3);
+}
+inline void _0x160F24D0D535E0F7() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x160f24d0d535e0f7ULL);
+}
+inline void _0x161F03958F48C2E0(int i0, int i1, int i2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x161f03958f48c2e0ULL, i0, i1, i2, i3, i4);
+}
+inline bool _0x165C0B56704F11C7(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x165c0b56704f11c7ULL, ped0, b1);
+}
+inline bool _0x16622DEA083F0D14(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x16622dea083f0d14ULL, vehicle0, ref1);
+}
+inline int _0x16960EE3286DA07D(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x16960ee3286da07dULL, ped0, b1);
+}
+inline Base::Entity _0x169B4BAFDAB4FDBE(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x169b4bafdab4fdbeULL, i0, i1);
+}
+inline bool _0x16B21D1D1304863F(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x16b21d1d1304863fULL, any0);
+}
+inline void _0x16CFD25ABCDDB94E(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x16cfd25abcddb94eULL, ped0);
+}
+inline bool _0x16D2DC408C14D10D() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x16d2dc408c14d10dULL);
+}
+inline void _0x16D61BD21189FA24(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x16d61bd21189fa24ULL, i0, b1);
+}
+inline Base::Vector3 _0x16DA34BADFD445EB(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x16da34badfd445ebULL, vec0, vec1, vec2);
+}
+inline bool _0x16DF3E8BC4D96160(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x16df3e8bc4d96160ULL, i0);
+}
+inline bool _0x16EB5DC7B31C08F6() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x16eb5dc7b31c08f6ULL);
+}
+inline void _0x16F835B4613DC2DA(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x16f835b4613dc2daULL, i0, i1);
+}
+inline bool _0x1709ABE3666B28F6(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1709abe3666b28f6ULL, i0, ref1);
+}
+inline Base::Entity _0x1717D2008BA47666(Base::Entity entity0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x1717d2008ba47666ULL, entity0, i1, b2);
+}
+inline int _0x1738B5FC246D29A8(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1738b5fc246d29a8ULL, str0);
+}
+inline void _0x1739EA0648CE27FD(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1739ea0648ce27fdULL, i0, i1);
+}
+inline bool _0x1747ECB9021335F9(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1747ecb9021335f9ULL, ped0);
+}
+inline void _0x1790CCB4DF2EC0CF(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1790ccb4df2ec0cfULL, i0, i1, i2);
+}
+inline void _0x17B3E5EBDB922FB6(int i0, Base::Any any1, Base::Entity entity2, Base::Any any3, int i4, Base::Any any5, int i6, bool b7, bool b8, Base::Entity entity9, int i10) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x17b3e5ebdb922fb6ULL, i0, any1, entity2, any3, i4, any5, i6, b7, b8, entity9, i10);
+}
+inline bool _0x17BBFE4ACBF7D4FB(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x17bbfe4acbf7d4fbULL, vehicle0);
+}
+inline void _0x17C0A88F751A05B8(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x17c0a88f751a05b8ULL, b0);
+}
+inline void _0x17CA47EA4F65C03E(int i0, int i1, int i2, int i3, Base::Entity entity4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x17ca47ea4f65c03eULL, i0, i1, i2, i3, entity4);
+}
+inline bool _0x17DD3CABB194332B(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x17dd3cabb194332bULL, any0);
+}
+inline bool _0x17E941E849DD4541(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x17e941e849dd4541ULL, i0, entity1);
+}
+inline void _0x17F3890A33BB0E1C(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x17f3890a33bb0e1cULL, b0);
+}
+inline int _0x17FA81CF6B917402(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x17fa81cf6b917402ULL, i0);
+}
+inline void _0x1801667A89FC9FD1() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1801667a89fc9fd1ULL);
+}
+inline int _0x181FBBDEB92ED425() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x181fbbdeb92ed425ULL);
+}
+inline bool _0x184592ADA7D46AFB(Base::Ped ped0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x184592ada7d46afbULL, ped0, ref1);
+}
+inline void _0x185C7A594EA92E29(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x185c7a594ea92e29ULL, i0, i1, i2);
+}
+inline bool _0x1883A66F05E02502(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1883a66f05e02502ULL, i0, i1, any2, i3);
+}
+inline void _0x188CF7D85F250922(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x188cf7d85f250922ULL, i0);
+}
+inline bool _0x189AD3A2FDAB671C() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x189ad3a2fdab671cULL);
+}
+inline int _0x18BF4B8DCC2DA693(Base::Ped ped0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x18bf4b8dcc2da693ULL, ped0, i1, any2);
+}
+inline void _0x18C604751D80CE34(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x18c604751d80ce34ULL, ped0, i1, b2);
+}
+inline void _0x18CF65CAE4C1D544(int i0, float f1, float f2, float f3, Base::Ped ped4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x18cf65cae4c1d544ULL, i0, f1, f2, f3, ped4);
+}
+inline void _0x18DF83E9A16B15F6(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x18df83e9a16b15f6ULL, entity0);
+}
+inline int _0x18E48FD30685E9FA(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x18e48fd30685e9faULL, any0);
+}
+inline void _0x18E5C2204FFA7A1F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x18e5c2204ffa7a1fULL, i0);
+}
+inline void _0x18F2B7D8F3B285A6(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x18f2b7d8f3b285a6ULL, i0, i1, f2);
+}
+inline int _0x191BF9A5317725A0(std::uint32_t hash0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x191bf9a5317725a0ULL, hash0, b1);
+}
+inline void _0x192B8E7233431AB2(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x192b8e7233431ab2ULL, ped0, i1);
+}
+inline void _0x19438C0E76A3F5C0(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x19438c0e76a3f5c0ULL, entity0, i1);
+}
+inline bool _0x1970F7D08DCC69EC(std::uint32_t hash0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1970f7d08dcc69ecULL, hash0, i1, i2);
+}
+inline int _0x199A58B6202B1C44() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x199a58b6202b1c44ULL);
+}
+inline int _0x19AE747E17A5C889(Base::Vector3 vec0, float f1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x19ae747e17a5c889ULL, vec0, f1, i2);
+}
+inline Base::Any _0x19C74A0B460288D6(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x19c74a0b460288d6ULL, i0);
+}
+inline bool _0x19D25903B1E4B747(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x19d25903b1e4b747ULL, entity0, ref1);
+}
+inline void _0x19DE3EEC8CAE3A6A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x19de3eec8cae3a6aULL, i0);
+}
+inline bool _0x1A15286F2D390FFA(Base::Vehicle vehicle0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1a15286f2d390ffaULL, vehicle0, any1);
+}
+inline bool _0x1A222320871FDED3(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1a222320871fded3ULL, vehicle0);
+}
+inline float _0x1A2EA62463046E17(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x1a2ea62463046e17ULL, ref0);
+}
+inline bool _0x1A48DC6DBBEB4543(Base::Any any0, Base::Ped ped1, Base::Vector3 vec2, float f3, int i4, bool b5, bool b6, Base::Any any7) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1a48dc6dbbeb4543ULL, any0, ped1, vec2, f3, i4, b5, b6, any7);
+}
+inline void _0x1A527EDDB4568D2F(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1a527eddb4568d2fULL, vehicle0, i1);
+}
+inline void _0x1A5345CF00FBC741(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1a5345cf00fbc741ULL, i0, i1);
+}
+inline void _0x1AA4540B8F029320(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1aa4540b8f029320ULL, b0);
+}
+inline void _0x1AA6FC204BED798C() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1aa6fc204bed798cULL);
+}
+inline int _0x1AAAD5644BD46B02(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1aaad5644bd46b02ULL, i0, i1);
+}
+inline void _0x1AAE56AB524CF015(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1aae56ab524cf015ULL, vehicle0, ref1);
+}
+inline void _0x1ACBD22F4F52F0C1(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1acbd22f4f52f0c1ULL, i0, b1);
+}
+inline void _0x1AD3930C68CFA872(Base::Vehicle vehicle0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1ad3930c68cfa872ULL, vehicle0, i1, i2);
+}
+inline Base::Any _0x1AF16A33F5E8CA9A(Base::Any any0, Base::Entity entity1, Base::Entity entity2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x1af16a33f5e8ca9aULL, any0, entity1, entity2);
+}
+inline int _0x1B177E3B8759EB29(Base::Entity entity0, int i1, Base::Entity entity2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1b177e3b8759eb29ULL, entity0, i1, entity2, ref3);
+}
+inline std::uint32_t _0x1B308158B82E9C5D(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x1b308158b82e9c5dULL, ped0, b1);
+}
+inline void _0x1B6671E00CA94D27(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1b6671e00ca94d27ULL, i0, b1);
+}
+inline float _0x1B7E4CAC5E23FB0F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x1b7e4cac5e23fb0fULL, i0);
+}
+inline void _0x1B9C1D158B720C17(Base::Vehicle vehicle0, float f1, float f2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1b9c1d158b720c17ULL, vehicle0, f1, f2, f3);
+}
+inline bool _0x1BA1123A4512B84D(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1ba1123a4512b84dULL, i0, ref1);
+}
+inline float _0x1BBAD5B14554E7F0(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x1bbad5b14554e7f0ULL, entity0, i1);
+}
+inline bool _0x1BBEF7CF5A536B85(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1bbef7cf5a536b85ULL, i0);
+}
+inline bool _0x1C176B256983924E(Base::Entity entity0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1c176b256983924eULL, entity0, i1, ref2);
+}
+inline bool _0x1C1C58030AAA1665(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1c1c58030aaa1665ULL, i0, i1, i2);
+}
+inline void _0x1C20467F01ED5D89(Base::Ped ped0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1c20467f01ed5d89ULL, ped0, b1, b2);
+}
+inline void _0x1C4C804DE367770C(int i0, Base::Entity entity1, std::uint32_t hash2, Base::Any any3, Base::Any* ref4, bool b5, Base::Vector3 vec6, Base::Entity entity7, int i8, float f9, Base::Vector3 vec10) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1c4c804de367770cULL, i0, entity1, hash2, any3, ref4, b5, vec6, entity7, i8, f9, vec10);
+}
+inline void _0x1C8DAE92414C774E(Base::Vector3 vec0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1c8dae92414c774eULL, vec0);
+}
+inline int _0x1C97BB4B57671734(int i0, int i1, int i2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1c97bb4b57671734ULL, i0, i1, i2, b3);
+}
+inline void _0x1CBAF3CD83359F0E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1cbaf3cd83359f0eULL);
+}
+inline bool _0x1CBF7518D855D957(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1cbf7518d855d957ULL, i0, i1, any2);
+}
+inline bool _0x1CCE7A09C5E0E660(Base::Vector3 vec0, Base::Vector3 vec1, float f2, float f3, Base::Vector3 vec4, Base::Vector3 vec5, Base::Entity entity6, Base::Any* ref7, bool b8, int i9) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1cce7a09c5e0e660ULL, vec0, vec1, f2, f3, vec4, vec5, entity6, ref7, b8, i9);
+}
+inline bool _0x1D0555307B605F8A(Base::Vector3 vec0, Base::Vector3 vec1, float f2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1d0555307b605f8aULL, vec0, vec1, f2);
+}
+inline bool _0x1D08D64CD52A2376(Base::Vector3 vec0, float f1, int i2, int i3, int i4, int i5, Base::Any any6) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1d08d64cd52a2376ULL, vec0, f1, i2, i3, i4, i5, any6);
+}
+inline bool _0x1D4245553D40C914(Base::Object object0, Base::Vector3* outVec1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1d4245553d40c914ULL, object0, outVec1);
+}
+inline void _0x1D5E427E8092F3F2(int i0, Base::Entity entity1, int i2, Base::Vector3 vec3, Base::Entity entity4, int i5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1d5e427e8092f3f2ULL, i0, entity1, i2, vec3, entity4, i5);
+}
+inline bool _0x1D6795A831C2BBC8(Base::Ped ped0, Base::Ped ped1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1d6795a831c2bbc8ULL, ped0, ped1, i2);
+}
+inline int _0x1D700EA3D8997483(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1d700ea3d8997483ULL, i0);
+}
+inline float _0x1D77FD96640D7676(int i0, float f1, float f2, float f3) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x1d77fd96640d7676ULL, i0, f1, f2, f3);
+}
+inline bool _0x1D786AA96BCE2FAF(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1d786aa96bce2fafULL, vehicle0);
+}
+inline void _0x1D82BA756DD3D2ED(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1d82ba756dd3d2edULL, i0, i1);
+}
+inline std::uint32_t _0x1D8CEC47A52B0F48(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x1d8cec47a52b0f48ULL, i0);
+}
+inline bool _0x1D91856CFCC36D71(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1d91856cfcc36d71ULL, vehicle0);
+}
+inline void _0x1D9249664F42B3DC(Base::Vehicle vehicle0, Base::Any any1, Base::Any any2, Base::Any any3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1d9249664f42b3dcULL, vehicle0, any1, any2, any3);
+}
+inline void _0x1DAF9AF03C1C9880(Base::Object object0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1daf9af03c1c9880ULL, object0, any1);
+}
+inline Base::Any _0x1DB1E7D1420C2FDB(Base::Any* ref0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x1db1e7d1420c2fdbULL, ref0, any1);
+}
+inline void _0x1DB5772CAD83C547(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1db5772cad83c547ULL, entity0, entity1);
+}
+inline bool _0x1DBE99FD7A931702(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1dbe99fd7a931702ULL, ped0);
+}
+inline std::uint32_t _0x1DC671CA5DD91A31(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x1dc671ca5dd91a31ULL, ped0, i1);
+}
+inline void _0x1DDE51CFFBE2E856(Base::Entity entity0, int i1, int i2, int i3, int i4, int i5, float f6, bool b7, float f8, bool b9, int i10, float f11, float f12, Base::Entity entity13, Base::Any* ref14, float f15, float f16, bool b17, float f18, float f19, int i20) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1dde51cffbe2e856ULL, entity0, i1, i2, i3, i4, i5, f6, b7, f8, b9, i10, f11, f12, entity13, ref14, f15, f16, b17, f18, f19, i20);
+}
+inline void _0x1DE2344762D1AE35(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1de2344762d1ae35ULL, ped0, b1);
+}
+inline void _0x1DE879FD25AF2169(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1de879fd25af2169ULL, any0, i1);
+}
+inline void _0x1E250D26787BFAE6(Base::Any* ref0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1e250d26787bfae6ULL, ref0, f1, f2);
+}
+inline std::uint32_t _0x1E2C169EA3892D5A(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x1e2c169ea3892d5aULL, entity0, i1);
+}
+inline void _0x1E41D470FA1C2965(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1e41d470fa1c2965ULL, b0);
+}
+inline void _0x1E4CF9F600CCF782(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1e4cf9f600ccf782ULL, i0, entity1);
+}
+inline int _0x1E5C6769E414BD3C(Base::Ped ped0, std::uint32_t hash1, int i2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x1e5c6769e414bd3cULL, ped0, hash1, i2, i3);
+}
+inline void _0x1E5CB67576A79F57(std::uint32_t hash0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1e5cb67576a79f57ULL, hash0, entity1);
+}
+inline bool _0x1EACA8EBBB21066A(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1eaca8ebbb21066aULL, i0, i1);
+}
+inline void _0x1EBA27D032078FA0(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1eba27d032078fa0ULL, i0, i1);
+}
+inline void _0x1EEE791FC7DFAD5E(Base::Entity entity0, Base::Entity entity1, std::uint32_t hash2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1eee791fc7dfad5eULL, entity0, entity1, hash2);
+}
+inline void _0x1EF22F2F686C14C4(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1ef22f2f686c14c4ULL, entity0);
+}
+inline void _0x1F0EAFD4F24BE2A6(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1f0eafd4f24be2a6ULL, entity0);
+}
+inline bool _0x1F246A04BDDA99AE(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1f246a04bdda99aeULL, i0, i1);
+}
+inline void _0x1F33DC2C833FD48B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1f33dc2c833fd48bULL, i0);
+}
+inline void _0x1F402CF6851761F3(int i0, Base::Vector3 vec1, std::uint32_t hash2, Base::Any any3, Base::Any* ref4, Base::Vector3 vec5, Base::Entity entity6, int i7, float f8) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1f402cf6851761f3ULL, i0, vec1, hash2, any3, ref4, vec5, entity6, i7, f8);
+}
+inline void _0x1F53806E0A62C08E(Base::Vehicle vehicle0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1f53806e0a62c08eULL, vehicle0, hash1);
+}
+inline bool _0x1F6B8D1CC1523151() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1f6b8d1cc1523151ULL);
+}
+inline bool _0x1F7F71FFDCAB856A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1f7f71ffdcab856aULL, i0);
+}
+inline bool _0x1FC35DBBC3E4B1EF(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x1fc35dbbc3e4b1efULL, object0);
+}
+inline void _0x1FC70F329BB6F5B9(std::uint32_t hash0, int i1, int i2, Base::Ped ped3, std::uint32_t hash4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x1fc70f329bb6f5b9ULL, hash0, i1, i2, ped3, hash4);
+}
+inline void _0x20040CD6E8318D64(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x20040cd6e8318d64ULL, vehicle0, f1);
+}
+inline void _0x201C89D2F95C87FB(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x201c89d2f95c87fbULL, ref0);
+}
+inline bool _0x2021112D62335EEF(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2, Base::Vector3 vec3, Base::Vector3 vec4, Base::Entity entity5, bool b6, bool b7) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2021112d62335eefULL, vec0, vec1, vec2, vec3, vec4, entity5, b6, b7);
+}
+inline void _0x2028E822EB5D2B44(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2028e822eb5d2b44ULL, vehicle0, b1);
+}
+inline bool _0x203C27638DCA7EED(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x203c27638dca7eedULL, vehicle0);
+}
+inline bool _0x2041CB14F92D92CD(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2041cb14f92d92cdULL, i0, i1, i2, ref3);
+}
+inline Base::Entity _0x204BCBA2DC0FB235(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x204bcba2dc0fb235ULL, i0, i1);
+}
+inline Base::Entity _0x205E220513E8BBD1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x205e220513e8bbd1ULL, i0);
+}
+inline void _0x20C9AE54C0C7B553(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x20c9ae54c0c7b553ULL, i0);
+}
+inline bool _0x20FE5344A5BD5052(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x20fe5344a5bd5052ULL, ped0);
+}
+inline bool _0x210599E39B0BDC4B(Base::Ped ped0, Base::Ped ped1, Base::Any any2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x210599e39b0bdc4bULL, ped0, ped1, any2, b3);
+}
+inline int _0x21066F23131802B8(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x21066f23131802b8ULL, entity0, b1);
+}
+inline void _0x211100CAE409CC8F(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x211100cae409cc8fULL, vehicle0, b1);
+}
+inline bool _0x21198AC5880B28AC(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x21198ac5880b28acULL, vehicle0);
+}
+inline void _0x214712413F4F66B0(Base::Ped ped0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x214712413f4f66b0ULL, ped0, i1, f2);
+}
+inline int _0x2169896E21509C68(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2169896e21509c68ULL, ped0);
+}
+inline void _0x21705E64B07E152E(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x21705e64b07e152eULL, entity0);
+}
+inline int _0x217B4D9EE3A7E6BB(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x217b4d9ee3a7e6bbULL, any0);
+}
+inline void _0x21A883569B05C95E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x21a883569b05c95eULL, i0);
+}
+inline bool _0x21B255C247FD2A6A(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x21b255c247fd2a6aULL, entity0, ref1);
+}
+inline int _0x21C0E8FEBFE08354(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x21c0e8febfe08354ULL, ped0);
+}
+inline void _0x21E712425D4C26DC(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x21e712425d4c26dcULL, i0);
+}
+inline bool _0x220A0FCDC8825C4C(Base::Ped ped0, int i1, float f2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x220a0fcdc8825c4cULL, ped0, i1, f2, i3);
+}
+inline bool _0x22214561CB1D710E(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x22214561cb1d710eULL, entity0);
+}
+inline int _0x223487AAD381956F(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x223487aad381956fULL, i0, i1, i2);
+}
+inline int _0x2242CB248FB41555(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2242cb248fb41555ULL, ped0);
+}
+inline void _0x224E1DBA852E7778(float f0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x224e1dba852e7778ULL, f0, f1, b2);
+}
+inline void _0x22659BE4BEDD26A1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x22659be4bedd26a1ULL, i0);
+}
+inline void _0x22844464E328C28F(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x22844464e328c28fULL, ref0);
+}
+inline void _0x22844F89B113115E(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x22844f89b113115eULL, b0);
+}
+inline bool _0x22AC0B6AFDE085CC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x22ac0b6afde085ccULL, i0);
+}
+inline void _0x22C463A247D0F0B6(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x22c463a247d0f0b6ULL, hash0);
+}
+inline void _0x22D9B7EEC3D13712(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x22d9b7eec3d13712ULL, i0, i1);
+}
+inline Base::Entity _0x22EEEF23623D1351(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x22eeef23623d1351ULL, entity0, ref1);
+}
+inline std::uint32_t _0x22F74E670A7452D6(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x22f74e670a7452d6ULL, vehicle0);
+}
+inline void _0x22F9E65651D3EEE8(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x22f9e65651d3eee8ULL, i0);
+}
+inline void _0x230E8BDB5C8E9588(Base::Ped ped0, std::uint32_t hash1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x230e8bdb5c8e9588ULL, ped0, hash1, b2);
+}
+inline void _0x23484B47EED61BC4(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x23484b47eed61bc4ULL, ped0, f1);
+}
+inline void _0x2353393EF86BDFC2(Base::Ped ped0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2353393ef86bdfc2ULL, ped0, i1, f2);
+}
+inline Base::Any _0x2383CE86E9D52467(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x2383ce86e9d52467ULL, i0, i1, any2);
+}
+inline void _0x2387008DF9672C78(int i0, Base::Entity entity1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2387008df9672c78ULL, i0, entity1, i2);
+}
+inline void _0x2393355D4F340732(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2393355d4f340732ULL, f0);
+}
+inline void _0x239E7047ECACEBD3(Base::Entity entity0, Base::Entity entity1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x239e7047ecacebd3ULL, entity0, entity1, i2);
+}
+inline void _0x23A7A4429A41EACE(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x23a7a4429a41eaceULL, vehicle0, b1);
+}
+inline void _0x23C6CA4EAF1F38F6(Base::Any any0, Base::Any any1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x23c6ca4eaf1f38f6ULL, any0, any1, ref2);
+}
+inline void _0x23F90D5DC9C26249(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x23f90d5dc9c26249ULL, i0);
+}
+inline bool _0x24043B60EEECCDDF(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x24043b60eeeccddfULL, i0);
+}
+inline bool _0x2406FA358778EF86(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2406fa358778ef86ULL, vehicle0);
+}
+inline bool _0x24275406D0F56DF7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x24275406d0f56df7ULL, i0);
+}
+inline void _0x242E33FEE038FB77(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x242e33fee038fb77ULL, entity0, hash1);
+}
+inline void _0x244BE52884A66C63(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x244be52884a66c63ULL, i0, i1);
+}
+inline void _0x245E17293069B62F(std::uint32_t hash0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x245e17293069b62fULL, hash0, hash1);
+}
+inline bool _0x2479A6CCC3FDE36C(Base::Ped ped0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2479a6ccc3fde36cULL, ped0, ref1);
+}
+inline void _0x24871E0CADE84849(Base::Ped ped0, int i1, int i2, int i3, float f4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x24871e0cade84849ULL, ped0, i1, i2, i3, f4);
+}
+inline void _0x24B7F84B4D189D25(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x24b7f84b4d189d25ULL, i0, any1);
+}
+inline bool _0x24BA3073F323F757() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x24ba3073f323f757ULL);
+}
+inline void _0x24CC9013A3AFB4F1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x24cc9013a3afb4f1ULL, i0);
+}
+inline void _0x24E30812CEDC0559(Base::Entity entity0, Base::Entity entity1, int i2, std::uint32_t hash3, int i4, int i5, int i6, float f7, bool b8, float f9, bool b10, int i11, float f12, int i13, Base::Entity entity14, Base::Any* ref15, int i16, float f17, bool b18, float f19, float f20) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x24e30812cedc0559ULL, entity0, entity1, i2, hash3, i4, i5, i6, f7, b8, f9, b10, i11, f12, i13, entity14, ref15, i16, f17, b18, f19, f20);
+}
+inline bool _0x2500C6A2BC6DF401() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2500c6a2bc6df401ULL);
+}
+inline int _0x2538D1A96F333EA8() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2538d1a96f333ea8ULL);
+}
+inline void _0x25568505BB137518(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x25568505bb137518ULL, i0);
+}
+inline void _0x255D8C0D2A8AA6A7(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x255d8c0d2a8aa6a7ULL, ped0, b1);
+}
+inline void _0x25AB2756110D7FD8(Base::Any* ref0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x25ab2756110d7fd8ULL, ref0, entity1);
+}
+inline std::uint32_t _0x25CD72995F2B7D30(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x25cd72995f2b7d30ULL, entity0);
+}
+inline void _0x25FB18B92A6F2FE1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x25fb18b92a6f2fe1ULL, i0);
+}
+inline Base::Vector3 _0x25FF7C675A285834(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x25ff7c675a285834ULL, vec0);
+}
+inline bool _0x26235DCA888C4321(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x26235dca888c4321ULL, i0);
+}
+inline bool _0x262848AD7AC0EF83(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x262848ad7ac0ef83ULL, entity0, hash1);
+}
+inline Base::Entity _0x263380AB316081AC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x263380ab316081acULL, i0);
+}
+inline void _0x263FB676CF507EBB(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x263fb676cf507ebbULL, f0);
+}
+inline bool _0x264BF4E193553E32(Base::Entity entity0, int i1, bool b2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x264bf4e193553e32ULL, entity0, i1, b2, ref3);
+}
+inline void _0x26641DC33E7A3E2C(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x26641dc33e7a3e2cULL, entity0, i1);
+}
+inline int _0x2698153DBC2B0B9A(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2698153dbc2b0b9aULL, entity0);
+}
+inline void _0x26C0FED09E467C98(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x26c0fed09e467c98ULL, ped0);
+}
+inline void _0x26FA619ECE2C18F9(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x26fa619ece2c18f9ULL, i0, i1);
+}
+inline bool _0x2721C52BC1154ECB(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2721c52bc1154ecbULL, ref0);
+}
+inline void _0x272F4B91CAB1B055(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x272f4b91cab1b055ULL, ref0);
+}
+inline bool _0x27562CE5E8973564(int i0, int i1, Base::Any any2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x27562ce5e8973564ULL, i0, i1, any2, ref3);
+}
+inline void _0x27700F1680C9B2A3() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x27700f1680c9b2a3ULL);
+}
+inline bool _0x2775E4827D907A69(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2775e4827d907a69ULL, i0, i1, i2, ref3);
+}
+inline Base::Entity _0x277BE279758C4C86(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x277be279758c4c86ULL, ped0);
+}
+inline Base::Entity _0x2785B3FB4295D0FA(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x2785b3fb4295d0faULL, i0, i1, i2);
+}
+inline bool _0x27977681D72C2E0B(Base::Object object0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x27977681d72c2e0bULL, object0, any1);
+}
+inline void _0x27AE1A7DF77AC763(int i0, int i1, bool b2, int i3, int i4, int i5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x27ae1a7df77ac763ULL, i0, i1, b2, i3, i4, i5);
+}
+inline void _0x27AF2B2CB362AC7B(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x27af2b2cb362ac7bULL, vehicle0, f1);
+}
+inline Base::Any _0x27BFC989DE9F7B5B(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x27bfc989de9f7b5bULL, i0, i1, ref2);
+}
+inline bool _0x27CA06ED6F004954(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x27ca06ed6f004954ULL, ref0);
+}
+inline bool _0x27D6B757C9F687D8(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x27d6b757c9f687d8ULL, i0, ref1);
+}
+inline void _0x27E79D1ED3E8D4CB(int i0, int i1, std::uint32_t hash2, bool b3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x27e79d1ed3e8d4cbULL, i0, i1, hash2, b3, b4);
+}
+inline bool _0x27E7B33B0CC9215F(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x27e7b33b0cc9215fULL, vehicle0);
+}
+inline void _0x281B084452BF53D8(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x281b084452bf53d8ULL, any0);
+}
+inline void _0x282F8C103DA27291(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x282f8c103da27291ULL, i0);
+}
+inline bool _0x282FA1C2890CEA5F(Base::Vehicle vehicle0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x282fa1c2890cea5fULL, vehicle0, i1, ref2);
+}
+inline bool _0x28615A54F6695440(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x28615a54f6695440ULL, i0, any1);
+}
+inline void _0x288922A148E0F895(Base::Vector3 vec0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x288922a148e0f895ULL, vec0, f1);
+}
+inline void _0x289C5B70BC28D030(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x289c5b70bc28d030ULL, i0);
+}
+inline Base::Vector3 _0x28BFE725421EEFC9(Base::Vector3* outVec0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Entity entity4, Base::Vector3 vec5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x28bfe725421eefc9ULL, outVec0, any1, any2, any3, entity4, vec5);
+}
+inline Base::Any _0x28C06A9D385C0DAE(int i0, Base::Any any1, Base::Any any2, Base::Any any3, bool b4, Base::Any any5, int i6) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x28c06a9d385c0daeULL, i0, any1, any2, any3, b4, any5, i6);
+}
+inline void _0x28C3B21AA7D91029(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x28c3b21aa7d91029ULL, entity0);
+}
+inline void _0x28DE783E70651B27(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x28de783e70651b27ULL, i0);
+}
+inline bool _0x28E82D6395957260(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x28e82d6395957260ULL, i0, i1);
+}
+inline bool _0x28F0B909D4C23165(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x28f0b909d4c23165ULL, ped0);
+}
+inline void _0x2901BF954B911492() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2901bf954b911492ULL);
+}
+inline int _0x2942C9D941FA1070(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2942c9d941fa1070ULL, i0, i1);
+}
+inline bool _0x29517EB3D1233D86(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x29517eb3d1233d86ULL, i0);
+}
+inline void _0x295DD86469A6A4C9(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x295dd86469a6a4c9ULL, ped0, b1);
+}
+inline void _0x2976017DD7C00020(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2976017dd7c00020ULL, entity0, i1);
+}
+inline void _0x2979BE146454AA8E(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2979be146454aa8eULL, any0);
+}
+inline Base::Entity _0x29BD103B42C45009(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x29bd103b42c45009ULL, hash0);
+}
+inline bool _0x29C54BAFD6B2D9CC() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x29c54bafd6b2d9ccULL);
+}
+inline void _0x29CCF77C6C3D946A(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x29ccf77c6c3d946aULL, any0);
+}
+inline void _0x29D7CBBB791D763F(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x29d7cbbb791d763fULL, i0, b1);
+}
+inline void _0x29EE980A60D27C04(Base::Ped ped0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x29ee980a60d27c04ULL, ped0, ref1);
+}
+inline bool _0x29F5E41241BF2B67() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x29f5e41241bf2b67ULL);
+}
+inline void _0x2A136AFB59D3DF0C(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2a136afb59d3df0cULL, i0, f1);
+}
+inline void _0x2A165B97AEDD7CE4(Base::Object object0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2a165b97aedd7ce4ULL, object0);
+}
+inline void _0x2A22DD533106013E(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2a22dd533106013eULL, ped0, hash1);
+}
+inline Base::Entity _0x2A34841C4E7BC6BE(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x2a34841c4e7bc6beULL, i0);
+}
+inline bool _0x2A3EF9B7C56C783A(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2a3ef9b7c56c783aULL, vehicle0, i1);
+}
+inline void _0x2A4BE507A09EF9BE(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2a4be507a09ef9beULL, vehicle0, i1);
+}
+inline bool _0x2A61DAEA1893CA35(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2a61daea1893ca35ULL, i0, i1, ref2);
+}
+inline int _0x2A6CF278FD7300BD(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2a6cf278fd7300bdULL, any0, any1);
+}
+inline bool _0x2A7A3A72438480BB(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2a7a3a72438480bbULL, entity0);
+}
+inline void _0x2A7CF556B27DD496(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2a7cf556b27dd496ULL, i0);
+}
+inline void _0x2AD2076436266599(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2ad2076436266599ULL, f0);
+}
+inline bool _0x2AD891B27C2BC0F0(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2ad891b27c2bc0f0ULL, ped0, i1);
+}
+inline bool _0x2AF962D0FF6A627F() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2af962d0ff6a627fULL);
+}
+inline bool _0x2B2BAEAC460E8369(Base::Entity entity0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2b2baeac460e8369ULL, entity0, ref1);
+}
+inline void _0x2B3D885A120B181C() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2b3d885a120b181cULL);
+}
+inline void _0x2B63C47A5A5303F0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2b63c47a5a5303f0ULL, i0);
+}
+inline void _0x2BA2D5BE6349EA8C(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2ba2d5be6349ea8cULL, i0, b1);
+}
+inline void _0x2BAF357063FBEB02(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2baf357063fbeb02ULL, entity0);
+}
+inline void _0x2BD60A8B614B9930(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2bd60a8b614b9930ULL, i0);
+}
+inline void _0x2BDC2796D016ECAD(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2bdc2796d016ecadULL, ped0, b1);
+}
+inline Base::Entity _0x2BFC148BF0492F25(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x2bfc148bf0492f25ULL, i0, i1, i2);
+}
+inline bool _0x2BFDD4D201674F42(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2bfdd4d201674f42ULL, ped0);
+}
+inline bool _0x2C0DA863D96CBF7C(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2c0da863d96cbf7cULL, ped0);
+}
+inline void _0x2C29F2791C7BBDAD() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2c29f2791c7bbdadULL);
+}
+inline int _0x2C36CA707D7F4C8F() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2c36ca707d7f4c8fULL);
+}
+inline void _0x2C3F3E766539A5C9() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2c3f3e766539a5c9ULL);
+}
+inline void _0x2C6092785D4E7007(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2c6092785d4e7007ULL, entity0);
+}
+inline bool _0x2C61FA994B5D7377(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2c61fa994b5d7377ULL, i0);
+}
+inline Base::Entity _0x2C6B60F41C27E554(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x2c6b60f41c27e554ULL, i0);
+}
+inline bool _0x2C7BE5A3FA68CDEF(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2c7be5a3fa68cdefULL, i0, b1);
+}
+inline bool _0x2C9322C3CB89E22B() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2c9322c3cb89e22bULL);
+}
+inline bool _0x2C947385734B6018(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2c947385734b6018ULL, ped0, i1);
+}
+inline Base::Entity _0x2C9486A292777E21(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x2c9486a292777e21ULL, i0, i1, i2);
+}
+inline void _0x2CC5F65D18384C09(Base::Entity entity0, Base::Entity entity1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2cc5f65d18384c09ULL, entity0, entity1, b2);
+}
+inline void _0x2CF00221E03938D8(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2cf00221e03938d8ULL, i0);
+}
+inline bool _0x2D38D84FA78DE555(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2d38d84fa78de555ULL, vehicle0, i1, b2);
+}
+inline Base::Any _0x2D63BC57552DFC2E(int i0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x2d63bc57552dfc2eULL, i0, i1, b2);
+}
+inline bool _0x2D6C7D8A73506B74(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2d6c7d8a73506b74ULL, entity0, b1);
+}
+inline void _0x2D863BDBD9D067A5(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2d863bdbd9d067a5ULL, i0, hash1);
+}
+inline bool _0x2DA75B0B6ABD5FFE(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2da75b0b6abd5ffeULL, i0, i1);
+}
+inline Base::Entity _0x2DAFA3BA20273F5A(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x2dafa3ba20273f5aULL, entity0);
+}
+inline void _0x2DD645A598C57886(Base::Ped ped0, Base::Vector3 vec1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2dd645a598c57886ULL, ped0, vec1, b2, b3);
+}
+inline bool _0x2DDE16B244EC816F() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2dde16b244ec816fULL);
+}
+inline void _0x2E0E737BE23808C2(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2e0e737be23808c2ULL, any0);
+}
+inline float _0x2E1C42EE7BB4BCA2(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x2e1c42ee7bb4bca2ULL, entity0, i1);
+}
+inline void _0x2E5604C482904422(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2e5604c482904422ULL, vehicle0, ref1);
+}
+inline std::uint32_t _0x2E5B68EBD9A750A6(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x2e5b68ebd9a750a6ULL, i0);
+}
+inline void _0x2E5EA8FE0EB8929E(std::uint32_t hash0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2e5ea8fe0eb8929eULL, hash0, b1);
+}
+inline void _0x2E7A623E6370BD5A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2e7a623e6370bd5aULL, i0);
+}
+inline int _0x2EBDAACF261592AA(int i0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2ebdaacf261592aaULL, i0, vec1);
+}
+inline bool _0x2EC787B5B6839B3A(Base::Object object0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2ec787b5b6839b3aULL, object0, i1);
+}
+inline void _0x2EFDEBB5CEDC5AA1(Base::Entity entity0, bool b1, int i2, float f3, bool b4, Base::Any any5, bool b6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2efdebb5cedc5aa1ULL, entity0, b1, i2, f3, b4, any5, b6);
+}
+inline bool _0x2F2C2DDB1F188FC5(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2f2c2ddb1f188fc5ULL, i0, i1);
+}
+inline void _0x2F40D851A5AE175E(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2f40d851a5ae175eULL, b0);
+}
+inline void _0x2F4A88ADBC88B9E7(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2f4a88adbc88b9e7ULL, i0, ref1);
+}
+inline int _0x2F6158CF3B9BB53C(bool b0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x2f6158cf3b9bb53cULL, b0);
+}
+inline bool _0x2F6D5909FD4B7B21(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2f6d5909fd4b7b21ULL, entity0, any1);
+}
+inline bool _0x2F6EB4591092CCC0(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2f6eb4591092ccc0ULL, ped0);
+}
+inline Base::Any _0x2F989D7004B07C3F(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x2f989d7004b07c3fULL, i0, i1, i2, ref3);
+}
+inline void _0x2FAD4E388F044CC2(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2fad4e388f044cc2ULL, any0);
+}
+inline bool _0x2FB102F52A8CC950(Base::Vehicle vehicle0, Base::Any any1, Base::Vector3* outVec2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2fb102f52a8cc950ULL, vehicle0, any1, outVec2);
+}
+inline bool _0x2FB2FA06BE5442A1(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x2fb2fa06be5442a1ULL, vehicle0);
+}
+inline void _0x2FF1727E1E30FCCF(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2ff1727e1e30fccfULL, any0);
+}
+inline void _0x2FF1B85A20BAE9E1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x2ff1b85a20bae9e1ULL, i0);
+}
+inline void _0x3018DD44F15019DC(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3018dd44f15019dcULL, i0);
+}
+inline void _0x302FF9A2AA99315B(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x302ff9a2aa99315bULL, ped0, i1);
+}
+inline Base::Any _0x30362AF8D0FB8956() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x30362af8d0fb8956ULL);
+}
+inline Base::Entity _0x30732038B243CD3B(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x30732038b243cd3bULL, any0);
+}
+inline int _0x30781299D6C7DCAA(Base::Vehicle vehicle0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x30781299d6c7dcaaULL, vehicle0, b1);
+}
+inline void _0x307EF1D689D879F5() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x307ef1d689d879f5ULL);
+}
+inline void _0x308436E3C5EA8917(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x308436e3c5ea8917ULL, entity0, entity1);
+}
+inline bool _0x3090BE32D0316550(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3090be32d0316550ULL, vehicle0);
+}
+inline void _0x30A139CBBDC97C89(int i0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x30a139cbbdc97c89ULL, i0, b1, b2);
+}
+inline bool _0x30B2B1F2CA2DFA11(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x30b2b1f2ca2dfa11ULL, i0, any1);
+}
+inline Base::Entity _0x30C707A4C482EF90(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x30c707a4c482ef90ULL, i0, i1);
+}
+inline float _0x313893F4A8CE6F55(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x313893f4a8ce6f55ULL, i0);
+}
+inline void _0x315D07B534D88A3C(Base::Entity entity0, Base::Ped ped1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x315d07b534d88a3cULL, entity0, ped1);
+}
+inline void _0x316D9E331851B805(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x316d9e331851b805ULL, any0, i1);
+}
+inline void _0x31786E57AA97969D(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x31786e57aa97969dULL, i0, i1, i2);
+}
+inline bool _0x31A680B23ADA811A(std::uint32_t hash0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x31a680b23ada811aULL, hash0, any1);
+}
+inline bool _0x31B01D2DA84EFE7B(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x31b01d2da84efe7bULL, entity0, b1);
+}
+inline Base::Any _0x31CF9DDB420738AB(int i0, int i1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x31cf9ddb420738abULL, i0, i1, hash2);
+}
+inline void _0x31D7A1B3F5B2A613(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x31d7a1b3f5b2a613ULL, i0);
+}
+inline void _0x31FE5F2E6D38E5A1(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x31fe5f2e6d38e5a1ULL, entity0);
+}
+inline void _0x320756966C76D04C(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x320756966c76d04cULL, i0, any1);
+}
+inline void _0x3210EACB106ACAB4() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3210eacb106acab4ULL);
+}
+inline void _0x323021395B59566A(Base::Any* ref0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x323021395b59566aULL, ref0, i1);
+}
+inline void _0x32616B30FE2E8248(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x32616b30fe2e8248ULL, entity0, i1);
+}
+inline void _0x32745BC262D684F9(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x32745bc262d684f9ULL, b0);
+}
+inline void _0x329EE9EE5730DA8C(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x329ee9ee5730da8cULL, i0, any1);
+}
+inline void _0x32B070CDF4841B3F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x32b070cdf4841b3fULL);
+}
+inline int _0x32B7558ED047F5E5(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x32b7558ed047f5e5ULL, str0);
+}
+inline void _0x32BABBB5B1BD35A4() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x32babbb5b1bd35a4ULL);
+}
+inline Base::Entity _0x32E3EBB80583BA39(Base::Ped ped0, bool b1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x32e3ebb80583ba39ULL, ped0, b1, b2, b3);
+}
+inline void _0x32EE013EC1515AEE(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, Base::Any any7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x32ee013ec1515aeeULL, any0, any1, any2, any3, any4, any5, any6, any7);
+}
+inline bool _0x32F9620FEFF5CD24(Base::Any* ref0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x32f9620feff5cd24ULL, ref0, ref1);
+}
+inline void _0x3329A2F9532FE6AC(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3329a2f9532fe6acULL, hash0);
+}
+inline bool _0x33332A5EA41F82F3(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x33332a5ea41f82f3ULL, entity0, b1);
+}
+inline void _0x33451AC70E83BC37(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x33451ac70e83bc37ULL, b0);
+}
+inline void _0x3354F168955D6D0C(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3354f168955d6d0cULL, i0, i1);
+}
+inline bool _0x338BA50A44ED0EE7(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x338ba50a44ed0ee7ULL, ped0);
+}
+inline int _0x33A0BCDC3D828DE9(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x33a0bcdc3d828de9ULL, i0, ref1);
+}
+inline void _0x33CEBBB25F6FBF3B(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x33cebbb25f6fbf3bULL, entity0, hash1);
+}
+inline int _0x33D8038EC5429B60(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x33d8038ec5429b60ULL, vehicle0);
+}
+inline bool _0x33E80177B03DA5B6(Base::Ped ped0, Base::Any* ref1, int i2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x33e80177b03da5b6ULL, ped0, ref1, i2, b3);
+}
+inline void _0x33F3AD9A608AC56E(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x33f3ad9a608ac56eULL, i0, i1);
+}
+inline void _0x340CF0692023033A(Base::Vector3 vec0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x340cf0692023033aULL, vec0, b1);
+}
+inline void _0x3416604EA3AAF407(int i0, int i1, int i2, Base::Entity entity3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3416604ea3aaf407ULL, i0, i1, i2, entity3, i4);
+}
+inline int _0x3478D513180FEE2F(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3478d513180fee2fULL, i0, ref1);
+}
+inline bool _0x347FA2EDFFEA438B(std::uint32_t hash0, std::uint32_t hash1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x347fa2edffea438bULL, hash0, hash1, any2);
+}
+inline void _0x34A1259D3B92244B(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x34a1259d3b92244bULL, any0);
+}
+inline bool _0x34C0078901D1C621(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x34c0078901d1c621ULL, i0, i1, ref2);
+}
+inline void _0x34E64E76400AF82E(Base::Entity entity0, Base::Entity entity1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any* ref6, Base::Any any7, Base::Any any8, Base::Any any9, Base::Any* ref10, Base::Any any11, Base::Any any12, Base::Any any13) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x34e64e76400af82eULL, entity0, entity1, any2, any3, any4, any5, ref6, any7, any8, any9, ref10, any11, any12, any13);
+}
+inline bool _0x34F5EF7DD059B814(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x34f5ef7dd059b814ULL, i0);
+}
+inline bool _0x350ECDB6FA14F4AE(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x350ecdb6fa14f4aeULL, entity0);
+}
+inline int _0x352E720374F7BCBC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x352e720374f7bcbcULL, i0);
+}
+inline float _0x3531BD2E5850AD1F() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x3531bd2e5850ad1fULL);
+}
+inline void _0x353680C7EFF988BE(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x353680c7eff988beULL, f0);
+}
+inline bool _0x35495A6A573B5D01(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x35495a6a573b5d01ULL, object0);
+}
+inline int _0x355B7C1AFF13C265(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x355b7c1aff13c265ULL, str0);
+}
+inline void _0x3588A5F8928F688C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3588a5f8928f688cULL, i0);
+}
+inline void _0x35CE4BC91654C7BA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x35ce4bc91654c7baULL, i0);
+}
+inline void _0x35D23FD0882C75F8(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x35d23fd0882c75f8ULL, entity0);
+}
+inline void _0x3662484A019EC053(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3662484a019ec053ULL, vehicle0, i1);
+}
+inline Base::Entity _0x3669B73C80DCFA53(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x3669b73c80dcfa53ULL, hash0, i1);
+}
+inline std::uint32_t _0x3675FB4DB9B0380F(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x3675fb4db9b0380fULL, ped0, i1, i2);
+}
+inline void _0x36A2FD5E51462329(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x36a2fd5e51462329ULL, b0);
+}
+inline void _0x36A8BA7B778D681D(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x36a8ba7b778d681dULL, i0, i1);
+}
+inline bool _0x36BEC24606253710(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x36bec24606253710ULL, ped0, i1, i2);
+}
+inline int _0x36D5CFBB96879B6A(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x36d5cfbb96879b6aULL, entity0);
+}
+inline void _0x36D9BB332F527F59(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x36d9bb332f527f59ULL, i0);
+}
+inline bool _0x37092468DD860B52(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x37092468dd860b52ULL, vehicle0);
+}
+inline void _0x373CB2F4F4390173(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x373cb2f4f4390173ULL, hash0);
+}
+inline int _0x375442F85CEAD890(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x375442f85cead890ULL, i0);
+}
+inline void _0x3762FC4AB11922A4(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3762fc4ab11922a4ULL, b0);
+}
+inline bool _0x376812AF05A97A81(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x376812af05a97a81ULL, i0, i1);
+}
+inline int _0x3785B81DE362C478(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3785b81de362c478ULL, i0, any1);
+}
+inline void _0x37A6A63FE57FA549(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x37a6a63fe57fa549ULL, b0);
+}
+inline void _0x37B74C570D5DE885(int i0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x37b74c570d5de885ULL, i0, b1, b2);
+}
+inline Base::Entity _0x37BAD22ED3EDE178(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x37bad22ed3ede178ULL, i0);
+}
+inline void _0x37C2A57BF1776B43() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x37c2a57bf1776b43ULL);
+}
+inline void _0x37C62CA51CFFFBFF(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x37c62ca51cfffbffULL, i0, b1);
+}
+inline void _0x37CE04C68AA1A8A0(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x37ce04c68aa1a8a0ULL, any0);
+}
+inline bool _0x37E7EAF72A7ECC79(float f0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x37e7eaf72a7ecc79ULL, f0, any1);
+}
+inline bool _0x3804B0766C7C3C45(int i0, int i1, int i2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3804b0766c7c3c45ULL, i0, i1, i2, any3);
+}
+inline bool _0x3810B937A8A573E0(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3810b937a8a573e0ULL, i0, i1);
+}
+inline bool _0x3811EA41E678F3BF(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3811ea41e678f3bfULL, i0, i1);
+}
+inline bool _0x3812C7965DE32F7B(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3812c7965de32f7bULL, i0, i1, ref2);
+}
+inline bool _0x382121B2748F00E4(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x382121b2748f00e4ULL, i0, any1);
+}
+inline bool _0x3822B391DCEA772F(Base::Entity entity0, Base::Entity entity1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3822b391dcea772fULL, entity0, entity1, b2);
+}
+inline void _0x382F441F14BAC41F(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x382f441f14bac41fULL, hash0);
+}
+inline int _0x383462BD52AD0E50(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x383462bd52ad0e50ULL, entity0);
+}
+inline Base::Any _0x38BD81969E74099C() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x38bd81969e74099cULL);
+}
+inline void _0x38C4A028FEB899A0(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x38c4a028feb899a0ULL, entity0, i1);
+}
+inline bool _0x38CDAD58BEC805F2(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x38cdad58bec805f2ULL, i0, b1);
+}
+inline Base::Any _0x38DF8677F06E106C(int i0, Base::Vector3 vec1, Base::Vector3 vec2, bool b3, Base::Any any4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x38df8677f06e106cULL, i0, vec1, vec2, b3, any4, i5);
+}
+inline Base::Entity _0x38FC5EA0A8D3624D(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x38fc5ea0a8d3624dULL, hash0);
+}
+inline bool _0x393274A71CE3067D(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x393274a71ce3067dULL, i0, i1, any2, i3);
+}
+inline void _0x393BEE86D6E94CF2(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x393bee86d6e94cf2ULL, any0);
+}
+inline void _0x39409F8B32EAC52D() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x39409f8b32eac52dULL);
+}
+inline bool _0x39740738427EBD93(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x39740738427ebd93ULL, entity0);
+}
+inline void _0x399E0CA5841E1407(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x399e0ca5841e1407ULL, vehicle0, b1);
+}
+inline void _0x39BF898F1305D8F6(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x39bf898f1305d8f6ULL, vehicle0, i1);
+}
+inline void _0x39D4C7A1A4BE6172(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x39d4c7a1a4be6172ULL, i0);
+}
+inline void _0x39E90BE336D26161(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x39e90be336d26161ULL, i0, any1);
+}
+inline void _0x3A047146DD236909(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a047146dd236909ULL, i0, b1);
+}
+inline int _0x3A0AF4C29C855645(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3a0af4c29c855645ULL, i0);
+}
+inline void _0x3A20BEF482A4EB87(Base::Any any0, float f1, bool b2, Base::Vector3 vec3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a20bef482a4eb87ULL, any0, f1, b2, vec3, i4);
+}
+inline Base::Any _0x3A3276E85EA2736E(Base::Vehicle vehicle0, int i1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x3a3276e85ea2736eULL, vehicle0, i1, hash2);
+}
+inline void _0x3A3FE635D3778266() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a3fe635d3778266ULL);
+}
+inline int _0x3A44BF3B9E8247F2(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3a44bf3b9e8247f2ULL, i0, b1);
+}
+inline void _0x3A4F8A203A40DC55(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a4f8a203a40dc55ULL, i0, any1);
+}
+inline void _0x3A56D3FE817FF82F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a56d3fe817ff82fULL);
+}
+inline void _0x3A60943E38F056FC(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a60943e38f056fcULL, vehicle0);
+}
+inline void _0x3A650F2D87854D7D(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3a650f2d87854d7dULL, entity0);
+}
+inline bool _0x3A69476C51AFF0C9(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3a69476c51aff0c9ULL, i0);
+}
+inline bool _0x3A8E5347150E48E1(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3a8e5347150e48e1ULL, vehicle0);
+}
+inline void _0x3AC3AA15CAAC2F42(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3ac3aa15caac2f42ULL, ped0);
+}
+inline void _0x3AC50C3C66808414(int i0, int i1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3ac50c3c66808414ULL, i0, i1, any2);
+}
+inline bool _0x3ACEE1955E2D7A53(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3acee1955e2d7a53ULL, i0, any1, i2);
+}
+inline std::uint32_t _0x3AD0964A4EA29E71(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x3ad0964a4ea29e71ULL, i0);
+}
+inline bool _0x3ADEA79DDF95AD81(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3adea79ddf95ad81ULL, any0);
+}
+inline float _0x3AF90116C7183177(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x3af90116c7183177ULL, vehicle0, i1);
+}
+inline int _0x3B2296A3689A826F(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3b2296a3689a826fULL, any0);
+}
+inline Base::Any _0x3B398BDA3DAECA3B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x3b398bda3daeca3bULL, i0);
+}
+inline bool _0x3B4847F6025E2FB2(int i0, Base::Entity entity1, Base::Any* ref2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3b4847f6025e2fb2ULL, i0, entity1, ref2, i3);
+}
+inline std::uint32_t _0x3B648C6FCA9BB8DD(int i0, Base::Any any1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x3b648c6fca9bb8ddULL, i0, any1, any2);
+}
+inline int _0x3B68CCEB6494CEB8(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3b68cceb6494ceb8ULL, i0);
+}
+inline Base::Any _0x3B786C0D6288906E(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x3b786c0d6288906eULL, str0);
+}
+inline void _0x3B9D8736CB06CE45(bool b0, Base::Ped ped1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3b9d8736cb06ce45ULL, b0, ped1);
+}
+inline Base::Entity _0x3B9F6C4A576A5640(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x3b9f6c4a576a5640ULL, i0);
+}
+inline bool _0x3BA6786D32DAC86E(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3ba6786d32dac86eULL, vehicle0);
+}
+inline int _0x3BDA92CAF145DB56(std::uint32_t hash0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3bda92caf145db56ULL, hash0, hash1);
+}
+inline void _0x3C5C1656AED113D2(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3c5c1656aed113d2ULL, ped0, b1);
+}
+inline void _0x3C7EE4BEEE8AD7EC(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3c7ee4beee8ad7ecULL, any0);
+}
+inline void _0x3CA1D725E547A8A6(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3ca1d725e547a8a6ULL, ped0, hash1);
+}
+inline void _0x3CC4845128E435CF(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3cc4845128e435cfULL, i0);
+}
+inline int _0x3CF3A8C6822394F8(int i0, Base::Vector3 vec1, int i2, int i3, int i4, int i5, float f6, Base::Any any7, int i8, int i9, int i10, int i11, int i12, int i13, int i14, int i15, Base::Any* ref16, int i17, Base::Any any18, bool b19) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3cf3a8c6822394f8ULL, i0, vec1, i2, i3, i4, i5, f6, any7, i8, i9, i10, i11, i12, i13, i14, i15, ref16, i17, any18, b19);
+}
+inline bool _0x3CFB9100DA269303() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3cfb9100da269303ULL);
+}
+inline void _0x3CFD57A79D6877CE(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3cfd57a79d6877ceULL, i0);
+}
+inline void _0x3D071693B6654C41(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3d071693b6654c41ULL, b0);
+}
+inline void _0x3D12B03B73A11760(Base::Any any0, bool b1, bool b2, bool b3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3d12b03b73a11760ULL, any0, b1, b2, b3, i4);
+}
+inline void _0x3D3EFDBC5EF45AE0(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3d3efdbc5ef45ae0ULL, vehicle0, f1);
+}
+inline bool _0x3D4A679EFA8D90BC(int i0, int i1, Base::Any* ref2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3d4a679efa8d90bcULL, i0, i1, ref2, i3);
+}
+inline void _0x3D56226E656A4724(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3d56226e656a4724ULL, vehicle0, b1);
+}
+inline void _0x3D5E3D9C92683648(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3d5e3d9c92683648ULL, ped0);
+}
+inline void _0x3D6794180DCB4191(Base::Entity entity0, std::uint32_t hash1, std::uint32_t hash2, bool b3, Base::Entity entity4, int i5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3d6794180dcb4191ULL, entity0, hash1, hash2, b3, entity4, i5);
+}
+inline bool _0x3D6802361C5BBB26(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3d6802361c5bbb26ULL, i0, ref1);
+}
+inline void _0x3D9517BF6567B0CD(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3d9517bf6567b0cdULL, b0);
+}
+inline void _0x3DB3E6ECD04CD1B6(int i0, int i1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3db3e6ecd04cd1b6ULL, i0, i1, any2, any3, any4, any5);
+}
+inline void _0x3DB4761858FD0535(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3db4761858fd0535ULL, ped0, b1);
+}
+inline void _0x3DC6DBB87789B026(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3dc6dbb87789b026ULL, vehicle0, f1);
+}
+inline int _0x3DF2532E5ACD9A72(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3df2532e5acd9a72ULL, any0, any1);
+}
+inline void _0x3DFFFD21CFF3EA1E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3dfffd21cff3ea1eULL);
+}
+inline bool _0x3E044C412BDF60C5() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3e044c412bdf60c5ULL);
+}
+inline std::uint32_t _0x3E6850828449100F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x3e6850828449100fULL, i0);
+}
+inline Base::Entity _0x3E87DBFD88373C07(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x3e87dbfd88373c07ULL, hash0);
+}
+inline void _0x3E8F3BB39AFBBFDF(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3e8f3bb39afbbfdfULL, i0, i1);
+}
+inline void _0x3E9C0A165D5D2381(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3e9c0a165d5d2381ULL, any0);
+}
+inline int _0x3EE3A8EDB00C611A(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3ee3a8edb00c611aULL, any0);
+}
+inline int _0x3F096D50335764C0(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3f096d50335764c0ULL, i0);
+}
+inline void _0x3F23BABC5DC9BDD9(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3f23babc5dc9bdd9ULL, i0);
+}
+inline int _0x3F3ACBCC0677FAF4() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3f3acbcc0677faf4ULL);
+}
+inline bool _0x3F58ACB10483A19D(Base::Entity entity0, Base::Vector3 vec1, Base::Vector3 vec2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3f58acb10483a19dULL, entity0, vec1, vec2);
+}
+inline bool _0x3F61A01D97F4E87F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3f61a01d97f4e87fULL, i0);
+}
+inline bool _0x3F6D1CC3BE72B720() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3f6d1cc3be72b720ULL);
+}
+inline void _0x3F7352F891FCAF8B(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3f7352f891fcaf8bULL, b0);
+}
+inline void _0x3F742D3AE00F6D4C(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3f742d3ae00f6d4cULL, i0, i1, b2);
+}
+inline bool _0x3F78690E9BF05522(Base::Any* ref0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3f78690e9bf05522ULL, ref0, i1);
+}
+inline Base::Any _0x3F87DCBC45A6BB22() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x3f87dcbc45a6bb22ULL);
+}
+inline bool _0x3FAFC54A40461B2E(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3fafc54a40461b2eULL, vehicle0, ref1);
+}
+inline void _0x3FB8B0D662E10230(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x3fb8b0d662e10230ULL, any0);
+}
+inline bool _0x3FC6097E26843D85(Base::Ped ped0, Base::Ped ped1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x3fc6097e26843d85ULL, ped0, ped1, b2, b3);
+}
+inline float _0x3FCAEFF921DFB6A6(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x3fcaeff921dfb6a6ULL, vehicle0);
+}
+inline int _0x3FFEBA819F9FD60A(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x3ffeba819f9fd60aULL, vehicle0);
+}
+inline void _0x4049F64BD9922282(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4049f64bd9922282ULL, i0, i1, f2);
+}
+inline void _0x4099BB3CF947ADCE(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4099bb3cf947adceULL, ref0);
+}
+inline void _0x40AAB1CCD2216464(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x40aab1ccd2216464ULL, b0);
+}
+inline void _0x40E8B892FB88FC97(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x40e8b892fb88fc97ULL, ped0, i1, b2);
+}
+inline void _0x40EFC0472B82B810(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x40efc0472b82b810ULL, ped0, i1);
+}
+inline void _0x412701E11D67D939(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x412701e11d67d939ULL, i0, i1, b2);
+}
+inline void _0x41281B362479E5A8(Base::Vehicle vehicle0, Base::Any* ref1, int i2, Base::Any any3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x41281b362479e5a8ULL, vehicle0, ref1, i2, any3);
+}
+inline void _0x412FBFBBAD843E28(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x412fbfbbad843e28ULL, i0, f1);
+}
+inline void _0x415CCE4D7FD22084() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x415cce4d7fd22084ULL);
+}
+inline bool _0x415DC3BF59158479(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x415dc3bf59158479ULL, i0, i1);
+}
+inline bool _0x417DA746507A12C5(int i0, Base::Any any1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x417da746507a12c5ULL, i0, any1, ref2);
+}
+inline void _0x418F643703392472(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x418f643703392472ULL, entity0);
+}
+inline std::uint32_t _0x4194D89441A3EFEF(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x4194d89441a3efefULL, any0);
+}
+inline Base::Vector3 _0x41BD4E31917C5AEF(float f0, Base::Vector3 vec1, Base::Vector3 vec2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x41bd4e31917c5aefULL, f0, vec1, vec2);
+}
+inline void _0x41E264A6206A2CCB(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x41e264a6206a2ccbULL, b0);
+}
+inline void _0x4206462198644846(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4206462198644846ULL, vehicle0, b1);
+}
+inline bool _0x4209689154932E5E(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4209689154932e5eULL, entity0);
+}
+inline bool _0x42123B112A826BCC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x42123b112a826bccULL, i0);
+}
+inline bool _0x421665A2B8669A5F(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x421665a2b8669a5fULL, hash0, i1);
+}
+inline void _0x42233A4468AF2D55(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x42233a4468af2d55ULL, any0, i1);
+}
+inline bool _0x424322D68CD4480D(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x424322d68cd4480dULL, vehicle0, i1);
+}
+inline bool _0x425D8DB2F85D0FDD(int i0, int i1, Base::Any any2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x425d8db2f85d0fddULL, i0, i1, any2, any3);
+}
+inline Base::Any _0x42687BA33EC86A16(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x42687ba33ec86a16ULL, i0, any1, i2);
+}
+inline bool _0x42BCC36F0815FE67(Base::Vehicle vehicle0, Base::Any any1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x42bcc36f0815fe67ULL, vehicle0, any1, ref2);
+}
+inline void _0x42C4796C12979D28(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x42c4796c12979d28ULL, hash0);
+}
+inline void _0x42E150EA5A2EFDD7(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x42e150ea5a2efdd7ULL, any0);
+}
+inline void _0x42E6BD7968107E3E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x42e6bd7968107e3eULL);
+}
+inline bool _0x433592D1FAC6828F(std::uint32_t hash0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, bool b5, Base::Any* ref6) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x433592d1fac6828fULL, hash0, any1, any2, any3, any4, b5, ref6);
+}
+inline std::uint32_t _0x4382DFD9B5266CA6(Base::Entity entity0, int i1, float f2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x4382dfd9b5266ca6ULL, entity0, i1, f2);
+}
+inline void _0x438462BABCECC757() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x438462babcecc757ULL);
+}
+inline void _0x4390F967CB756C77(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4390f967cb756c77ULL, i0, i1);
+}
+inline int _0x439346CDFF90167A(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x439346cdff90167aULL, ped0, i1);
+}
+inline void _0x43B461B03BE025BF(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x43b461b03be025bfULL, i0, i1);
+}
+inline Base::Any _0x43B7B995FD682F72(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x43b7b995fd682f72ULL, any0, any1);
+}
+inline bool _0x43C713462465671F(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x43c713462465671fULL, vehicle0, i1);
+}
+inline void _0x43E850F1523BAFEF(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x43e850f1523bafefULL, entity0, b1);
+}
+inline void _0x43F6C662AC4B7271(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x43f6c662ac4b7271ULL, i0);
+}
+inline Base::Any _0x44231ADF1D912AB4() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x44231adf1d912ab4ULL);
+}
+inline void _0x44237F5568BF8AB6(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x44237f5568bf8ab6ULL, i0, i1, b2);
+}
+inline float _0x4449261FC4102397(Base::Vector3 vec0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x4449261fc4102397ULL, vec0, vec1);
+}
+inline int _0x446DD3A2601305CF(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x446dd3a2601305cfULL, i0);
+}
+inline void _0x448FEFF7E78952C7(Base::Entity entity0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x448feff7e78952c7ULL, entity0, f1);
+}
+inline void _0x449EEE1BC16C2223(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x449eee1bc16c2223ULL, i0, f1);
+}
+inline std::uint32_t _0x44A2FA4AF7437839(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x44a2fa4af7437839ULL, ped0);
+}
+inline void _0x44A83F2D92D708CB(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x44a83f2d92d708cbULL, entity0, i1);
+}
+inline void _0x44A9F41AFDE31DED(Base::Entity entity0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x44a9f41afde31dedULL, entity0, ref1);
+}
+inline void _0x44AA727631184CF8(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x44aa727631184cf8ULL, ped0);
+}
+inline bool _0x44BEF7812CAA1D0E(Base::Ped ped0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x44bef7812caa1d0eULL, ped0, f1);
+}
+inline void _0x4507AB24F1A1BD0E(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4507ab24f1a1bd0eULL, ped0, any1);
+}
+inline void _0x450A1E803F60E50E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x450a1e803f60e50eULL, i0);
+}
+inline bool _0x4526E32722845699(Base::Ped ped0, Base::Ped ped1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4526e32722845699ULL, ped0, ped1, b2);
+}
+inline bool _0x453AE3B23F2C6BF2() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x453ae3b23f2c6bf2ULL);
+}
+inline float _0x454346F206AFD13A(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x454346f206afd13aULL, entity0);
+}
+inline void _0x4544C83986B3008B(int i0, float f1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4544c83986b3008bULL, i0, f1, i2);
+}
+inline Base::Vector3 _0x454974AD8F840A43(int i0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x454974ad8f840a43ULL, i0, vec1);
+}
+inline bool _0x455AEFACDC8EA909(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x455aefacdc8ea909ULL, i0, b1);
+}
+inline int _0x4561E0BA4D1CE9CA(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4561e0ba4d1ce9caULL, entity0);
+}
+inline int _0x4566140E698983A5(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4566140e698983a5ULL, entity0);
+}
+inline int _0x4566E7F729CA9638(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4566e7f729ca9638ULL, i0);
+}
+inline void _0x458EBEB961382E0A(std::uint32_t hash0, Base::Ped ped1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x458ebeb961382e0aULL, hash0, ped1);
+}
+inline Base::Entity _0x45C31B9F8782A497(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x45c31b9f8782a497ULL, ped0);
+}
+inline void _0x45CA593B91381B6F(Base::Entity entity0, Base::Entity entity1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x45ca593b91381b6fULL, entity0, entity1, b2);
+}
+inline bool _0x45D0C48719C61BB6(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x45d0c48719c61bb6ULL, i0);
+}
+inline void _0x45E4187C92A06196(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x45e4187c92a06196ULL, i0);
+}
+inline void _0x45E5B9B501DFA9A8(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x45e5b9b501dfa9a8ULL, ped0, any1);
+}
+inline void _0x45EDAF98C943DDED(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x45edaf98c943ddedULL, vehicle0, b1);
+}
+inline void _0x45F06CF45EEF51DA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x45f06cf45eef51daULL, i0);
+}
+inline void _0x46272AFABF3599A5(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x46272afabf3599a5ULL, i0, i1);
+}
+inline int _0x462AB879AFF3BBB1(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x462ab879aff3bbb1ULL, i0, any1);
+}
+inline float _0x464CBA94B8F82BF2(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x464cba94b8f82bf2ULL, any0);
+}
+inline void _0x4660FB5C51610A71() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4660fb5c51610a71ULL);
+}
+inline Base::Vector3 _0x46672075B8E14E2E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x46672075b8e14e2eULL, i0);
+}
+inline void _0x4670BDA1B8A2937B() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4670bda1b8a2937bULL);
+}
+inline void _0x468C4356AD8674E6(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x468c4356ad8674e6ULL, i0, i1);
+}
+inline bool _0x4697374685BC247D(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4697374685bc247dULL, vec0);
+}
+inline void _0x46BF42C6424CC83D() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x46bf42c6424cc83dULL);
+}
+inline Base::Entity _0x46BF6C6691559A1D(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x46bf6c6691559a1dULL, vehicle0, i1);
+}
+inline bool _0x46C772BF4E1AA13F(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x46c772bf4e1aa13fULL, i0, i1);
+}
+inline void _0x46CAAF7F04EBA75E(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x46caaf7f04eba75eULL, i0, i1);
+}
+inline void _0x46D70CF796A253D2(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x46d70cf796a253d2ULL, i0, entity1);
+}
+inline void _0x46E0930180CA6E6F(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x46e0930180ca6e6fULL, vehicle0, b1);
+}
+inline float _0x46E82A5954F3ADAE(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x46e82a5954f3adaeULL, vehicle0);
+}
+inline bool _0x46FD9602CCD0A14E() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x46fd9602ccd0a14eULL);
+}
+inline void _0x4709248C3D8E6098(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4709248c3d8e6098ULL, hash0);
+}
+inline int _0x4717A06054BEA8CB(int i0, Base::Vector3 vec1, float f2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4717a06054bea8cbULL, i0, vec1, f2, b3);
+}
+inline void _0x471E04DBEAF88D46(int i0, Base::Any* ref1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x471e04dbeaf88d46ULL, i0, ref1, any2);
+}
+inline void _0x47843B2F01E68D8C(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x47843b2f01e68d8cULL, hash0, i1);
+}
+inline Base::Entity _0x478CCB452B238A2B(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x478ccb452b238a2bULL, hash0);
+}
+inline bool _0x47923DFE602C8727(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x47923dfe602c8727ULL, entity0, any1);
+}
+inline Base::Entity _0x47AD80BB81FD40B6(Base::Entity entity0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x47ad80bb81fd40b6ULL, entity0, i1, any2);
+}
+inline bool _0x47B44F3D493AC37E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x47b44f3d493ac37eULL, i0);
+}
+inline Base::Entity _0x47BC079321F54746(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x47bc079321f54746ULL, i0, i1);
+}
+inline void _0x47BE20CE2B844077(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x47be20ce2b844077ULL, i0);
+}
+inline void _0x47BEEDF1889C9B01(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x47beedf1889c9b01ULL, i0);
+}
+inline void _0x47C77FC1BD0B5A74(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x47c77fc1bd0b5a74ULL, vehicle0, b1);
+}
+inline void _0x480014E54CD33903(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x480014e54cd33903ULL, i0, b1);
+}
+inline Base::Any _0x4801FE7000EA8EFD() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x4801fe7000ea8efdULL);
+}
+inline std::uint32_t _0x480901571F47CE59(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x480901571f47ce59ULL, ped0);
+}
+inline void _0x480A9699F266E31D(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x480a9699f266e31dULL, vehicle0, b1);
+}
+inline bool _0x480B3D4C08C4EA8E(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x480b3d4c08c4ea8eULL, i0, i1);
+}
+inline bool _0x48218A70BA2B8590(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x48218a70ba2b8590ULL, i0);
+}
+inline void _0x48226A6B6C29437C(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x48226a6b6c29437cULL, i0, hash1);
+}
+inline Base::Any _0x483A2F32B3F2EC02(Base::Vector3 vec0, Base::Vector3 vec1, float f2, float f3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x483a2f32b3f2ec02ULL, vec0, vec1, f2, f3, b4);
+}
+inline void _0x484E801B01B4B2DF(Base::Any* ref0, int i1, int i2, int i3, int i4, int i5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x484e801b01b4b2dfULL, ref0, i1, i2, i3, i4, i5, i6);
+}
+inline void _0x485DD97F8E207DDE(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x485dd97f8e207ddeULL, ped0, i1);
+}
+inline void _0x485EF7B40D5F9D9C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x485ef7b40d5f9d9cULL, i0);
+}
+inline void _0x488C21F73A69C576(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x488c21f73a69c576ULL, i0);
+}
+inline void _0x489EE2373C24DB9B(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x489ee2373c24db9bULL, entity0, hash1);
+}
+inline void _0x48AD9944E854D3CD(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x48ad9944e854d3cdULL, b0);
+}
+inline std::uint32_t _0x48E254F24539F00A(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x48e254f24539f00aULL, vec0);
+}
+inline void _0x48F7582B86E94FA9(int i0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x48f7582b86e94fa9ULL, i0, any1, i2);
+}
+inline float _0x4957A61D1C70F2DF(int i0, float f1, float f2, float f3, float f4, float f5) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x4957a61d1c70f2dfULL, i0, f1, f2, f3, f4, f5);
+}
+inline void _0x496DE455D1CA1F5A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x496de455d1ca1f5aULL, i0);
+}
+inline void _0x4A08B8D89855593D(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4a08b8d89855593dULL, i0, entity1);
+}
+inline void _0x4A35BECC7F043BEC(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4a35becc7f043becULL, b0);
+}
+inline void _0x4A38EC146ADCB8B0(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4a38ec146adcb8b0ULL, outVec0, any1, ref2, any3, any4, any5, any6);
+}
+inline float _0x4A471F8B5A8B1353(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x4a471f8b5a8b1353ULL, any0, any1);
+}
+inline void _0x4A65139BDC9381C0(Base::Ped ped0, Base::Vector3 vec1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4a65139bdc9381c0ULL, ped0, vec1, i2);
+}
+inline bool _0x4A67294CC5D220DF(int i0, Base::Entity entity1, Base::Vector3 vec2, bool b3, bool b4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4a67294cc5d220dfULL, i0, entity1, vec2, b3, b4, i5);
+}
+inline void _0x4A6B5CCCEFA7811A(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4a6b5cccefa7811aULL, b0);
+}
+inline std::uint32_t _0x4A9663B789EF56CA(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x4a9663b789ef56caULL, vehicle0, i1, b2);
+}
+inline Base::Entity _0x4AA9A66CA9376574(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x4aa9a66ca9376574ULL, i0);
+}
+inline void _0x4ADD532BD741B248(Base::Entity entity0, Base::Any any1, float f2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4add532bd741b248ULL, entity0, any1, f2, i3);
+}
+inline int _0x4B0F7F64F0F68A14(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4b0f7f64f0f68a14ULL, ped0);
+}
+inline std::uint32_t _0x4B199C58F61C802A(std::uint32_t hash0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x4b199c58f61c802aULL, hash0, b1);
+}
+inline void _0x4B5929AFD4A6BC22(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4b5929afd4a6bc22ULL, i0, b1);
+}
+inline void _0x4B82B05DFBDE3A99(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4b82b05dfbde3a99ULL, entity0, i1);
+}
+inline void _0x4B847FD75D0C01AA(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4b847fd75d0c01aaULL, ped0, b1);
+}
+inline Base::Entity _0x4B9A8E71926063E3(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x4b9a8e71926063e3ULL, ped0);
+}
+inline int _0x4BB3B03E90B90753(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4bb3b03e90b90753ULL, i0);
+}
+inline void _0x4BC5A54C77EE34E7(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4bc5a54c77ee34e7ULL, vehicle0, b1);
+}
+inline Base::Any _0x4BDD7280D3CBCA51(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x4bdd7280d3cbca51ULL, i0);
+}
+inline void _0x4BE4B4294A8DD724(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4be4b4294a8dd724ULL, hash0, i1);
+}
+inline void _0x4C1B2FDA9FA72AB4(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4c1b2fda9fa72ab4ULL, ped0, b1);
+}
+inline bool _0x4C1CEDAD1A068D83(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4c1cedad1a068d83ULL, i0);
+}
+inline void _0x4C47CBFF01301B5A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4c47cbff01301b5aULL, i0);
+}
+inline bool _0x4C4D76F1366EEE3A(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4c4d76f1366eee3aULL, any0, i1);
+}
+inline void _0x4C62EA295794F116(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4c62ea295794f116ULL, ref0);
+}
+inline Base::Any _0x4CE7928F8528FBC5(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x4ce7928f8528fbc5ULL, entity0);
+}
+inline void _0x4CEC6D72819958AA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4cec6d72819958aaULL, i0);
+}
+inline std::uint32_t _0x4D217EB6E757EA26(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x4d217eb6e757ea26ULL, any0);
+}
+inline bool _0x4D28C916FF0C513B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4d28c916ff0c513bULL, i0);
+}
+inline void _0x4D57816AC4DF0CF7() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4d57816ac4df0cf7ULL);
+}
+inline bool _0x4D649D5A69C1BD17(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4d649d5a69c1bd17ULL, vehicle0, i1);
+}
+inline void _0x4D96E0CBD540401B(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4d96e0cbd540401bULL, ref0);
+}
+inline void _0x4DE55F6043573D55(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4de55f6043573d55ULL, vehicle0, b1);
+}
+inline void _0x4DF095208267EDC3(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4df095208267edc3ULL, i0);
+}
+inline Base::Any _0x4E5018D56E5FBB01() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x4e5018d56e5fbb01ULL);
+}
+inline int _0x4E6568CC610F8304(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4e6568cc610f8304ULL, ped0, i1, i2);
+}
+inline bool _0x4E8B8FB65B80AA74(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4e8b8fb65b80aa74ULL, entity0);
+}
+inline void _0x4EA87858C27B335A(Base::Any any0, Base::Any any1, int i2, Base::Any* ref3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4ea87858c27b335aULL, any0, any1, i2, ref3);
+}
+inline bool _0x4EB19B40E527C81E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4eb19b40e527c81eULL, i0);
+}
+inline bool _0x4ED9D3B85094E07B(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4ed9d3b85094e07bULL, entity0);
+}
+inline bool _0x4EDCD7C29AFBD6F0(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4edcd7c29afbd6f0ULL, ped0, b1);
+}
+inline void _0x4EE5B0CDE747CC22(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4ee5b0cde747cc22ULL, ped0, b1);
+}
+inline void _0x4EEB383E9AF1CFD9(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4eeb383e9af1cfd9ULL, any0);
+}
+inline bool _0x4EF42D5028285F5F(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4ef42d5028285f5fULL, entity0);
+}
+inline bool _0x4EFAAA8B00E43911(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4efaaa8b00e43911ULL, i0, any1);
+}
+inline void _0x4F4A39ADD16BF546(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4f4a39add16bf546ULL, i0);
+}
+inline bool _0x4F7A7C3A9D5F296E(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x4f7a7c3a9d5f296eULL, any0, any1);
+}
+inline int _0x4F8D9BFB6F7973B3(int i0, Base::Entity entity1, int i2, Base::Vector3 vec3, Base::Vector3 vec4, float f5, bool b6, bool b7, bool b8, bool b9, int i10) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x4f8d9bfb6f7973b3ULL, i0, entity1, i2, vec3, vec4, f5, b6, b7, b8, b9, i10);
+}
+inline void _0x4FB74118B6329EAD(Base::Any any0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4fb74118b6329eadULL, any0, ref1);
+}
+inline void _0x4FC294013F87E677(Base::Ped ped0, Base::Ped ped1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4fc294013f87e677ULL, ped0, ped1, i2);
+}
+inline void _0x4FE6BB85FEA33ED6(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x4fe6bb85fea33ed6ULL, i0, b1);
+}
+inline void _0x5014CBD0304182E2(Base::Ped ped0, int i1, bool b2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5014cbd0304182e2ULL, ped0, i1, b2, f3);
+}
+inline int _0x5026F2526045E63E(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5026f2526045e63eULL, ped0);
+}
+inline bool _0x50309267421BFAA2(std::uint32_t hash0, std::uint32_t hash1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x50309267421bfaa2ULL, hash0, hash1, i2);
+}
+inline void _0x503859E25F493741(Base::Ped ped0, float f1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x503859e25f493741ULL, ped0, f1, i2);
+}
+inline void _0x503AFB4257B7612A() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x503afb4257b7612aULL);
+}
+inline std::uint32_t _0x505C1435D0F8B556(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x505c1435d0f8b556ULL, i0, i1);
+}
+inline bool _0x505F442D9B201ACE(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x505f442d9b201aceULL, i0, ref1);
+}
+inline void _0x507C851CDE6B95C6(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x507c851cde6b95c6ULL, any0);
+}
+inline bool _0x50A8836310CB8585(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x50a8836310cb8585ULL, i0);
+}
+inline bool _0x50B18F26E9C848CF(Base::Entity entity0, int i1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x50b18f26e9c848cfULL, entity0, i1, b2, b3);
+}
+inline bool _0x50C39669FE3B360B(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x50c39669fe3b360bULL, i0, i1, any2);
+}
+inline bool _0x50D6F38557EDF141(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x50d6f38557edf141ULL, entity0);
+}
+inline void _0x50F5DDF10038C824(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x50f5ddf10038c824ULL, ref0);
+}
+inline Base::Entity _0x5113626BDE76A7FC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x5113626bde76a7fcULL, i0);
+}
+inline bool _0x51410BD04F41FE3C(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x51410bd04f41fe3cULL, entity0, i1, i2);
+}
+inline bool _0x516AB3462C14431D(int i0, int i1, int i2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x516ab3462c14431dULL, i0, i1, i2, any3);
+}
+inline Base::Entity _0x516CCA3A3FB37DC3(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x516cca3a3fb37dc3ULL, entity0);
+}
+inline Base::Entity _0x51ABEE187023A594(Base::Entity entity0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x51abee187023a594ULL, entity0, i1, any2);
+}
+inline int _0x51CEE2CDCBA34CD2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x51cee2cdcba34cd2ULL, i0);
+}
+inline void _0x51DC189B5D8AEC27(Base::Entity entity0, int i1, std::uint32_t hash2, bool b3, Base::Entity entity4, int i5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x51dc189b5d8aec27ULL, entity0, i1, hash2, b3, entity4, i5);
+}
+inline void _0x51F5238905C9A639(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x51f5238905c9a639ULL, i0, f1);
+}
+inline int _0x521CC3260FDCB250(Base::Vector3 vec0, float f1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x521cc3260fdcb250ULL, vec0, f1, b2);
+}
+inline void _0x52217E13FD005437(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x52217e13fd005437ULL, entity0, entity1);
+}
+inline void _0x522F748218065DE1(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x522f748218065de1ULL, entity0);
+}
+inline bool _0x5244C93E0454924A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5244c93e0454924aULL, i0);
+}
+inline bool _0x525936EE924FE9ED(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x525936ee924fe9edULL, i0, any1);
+}
+inline int _0x526663DE0590F705(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x526663de0590f705ULL, i0, i1);
+}
+inline void _0x526951D18539A63F(std::uint32_t hash0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x526951d18539a63fULL, hash0, ref1);
+}
+inline float _0x527163D2EBCE5901(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x527163d2ebce5901ULL, vec0);
+}
+inline void _0x527947B6825C609A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x527947b6825c609aULL, i0);
+}
+inline void _0x52A5345C81531C7F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x52a5345c81531c7fULL, i0);
+}
+inline int _0x52A875784069DC29(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x52a875784069dc29ULL, i0, i1);
+}
+inline void _0x52BD1C5D435AEB45() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x52bd1c5d435aeb45ULL);
+}
+inline bool _0x52E4BD2C3639D638(int i0, std::uint32_t hash1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x52e4bd2c3639d638ULL, i0, hash1, any2);
+}
+inline void _0x5301BE5AE8740118(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5301be5ae8740118ULL, vehicle0, b1);
+}
+inline bool _0x530F84B8F3334ACC(int i0, int i1, Base::Any any2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x530f84b8f3334accULL, i0, i1, any2, any3);
+}
+inline void _0x532057B50B55360F(Base::Any* ref0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x532057b50b55360fULL, ref0, f1, f2);
+}
+inline float _0x53367505DC197C72(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x53367505dc197c72ULL, i0);
+}
+inline void _0x5360C148C87FE2BC(Base::Ped ped0, Base::Ped ped1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5360c148c87fe2bcULL, ped0, ped1, entity2);
+}
+inline bool _0x538F38AD956F1774() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x538f38ad956f1774ULL);
+}
+inline void _0x53B7109E57A7520A(int i0, Base::Entity entity1, std::uint32_t hash2, Base::Any* ref3, Base::Any* ref4, bool b5, Base::Vector3 vec6, Base::Entity entity7, int i8, float f9, Base::Vector3 vec10) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x53b7109e57a7520aULL, i0, entity1, hash2, ref3, ref4, b5, vec6, entity7, i8, f9, vec10);
+}
+inline int _0x53D9A003883D029E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x53d9a003883d029eULL, i0);
+}
+inline Base::Vector3 _0x53DA6DDBC0DADAA4(Base::Vector3 vec0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x53da6ddbc0dadaa4ULL, vec0, vec1);
+}
+inline bool _0x53DA7F430ADB8710(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x53da7f430adb8710ULL, hash0, i1);
+}
+inline bool _0x53E6C6D4AD58F0D5(Base::Any any0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x53e6c6d4ad58f0d5ULL, any0, f1);
+}
+inline bool _0x53FA6326711A0183(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x53fa6326711a0183ULL, ped0, b1);
+}
+inline void _0x540105F37D54FE21(Base::Entity entity0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x540105f37d54fe21ULL, entity0, ref1);
+}
+inline bool _0x5410392A22E7E34D(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5410392a22e7e34dULL, vehicle0);
+}
+inline void _0x54476B887203F3CE(int i0, int i1, Base::Vehicle vehicle2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54476b887203f3ceULL, i0, i1, vehicle2);
+}
+inline Base::Any _0x5448A7292CE1DA13() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x5448a7292ce1da13ULL);
+}
+inline int _0x5480F51BCA4DD119(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5480f51bca4dd119ULL, vehicle0);
+}
+inline void _0x54A63D96614B0E50(std::uint32_t hash0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54a63d96614b0e50ULL, hash0, any1);
+}
+inline int _0x54A9D57ABE784094(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x54a9d57abe784094ULL, entity0);
+}
+inline bool _0x54AFC416209EDBEC(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x54afc416209edbecULL, entity0);
+}
+inline void _0x54BBBDF3456E23C5(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54bbbdf3456e23c5ULL, i0);
+}
+inline void _0x54BD042C5F2699A4(float f0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54bd042c5f2699a4ULL, f0, i1);
+}
+inline void _0x54C380911DBA2857(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54c380911dba2857ULL, vehicle0, i1);
+}
+inline int _0x54F7DAE69D416CF8(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x54f7dae69d416cf8ULL, ped0);
+}
+inline void _0x54F8BB06CCFEB1E8(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x54f8bb06ccfeb1e8ULL, i0, i1);
+}
+inline Base::Any _0x54FBFE5B2B6420E1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x54fbfe5b2b6420e1ULL, i0);
+}
+inline void _0x55043C6DE50EE2DD(float f0, Base::Any* ref1, Base::Any* ref2, Base::Any* ref3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x55043c6de50ee2ddULL, f0, ref1, ref2, ref3);
+}
+inline void _0x55339FB1850FFF68(int i0, int i1, int i2, int i3, Base::Entity entity4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x55339fb1850fff68ULL, i0, i1, i2, i3, entity4);
+}
+inline void _0x553C103F196025BF(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x553c103f196025bfULL, entity0, b1);
+}
+inline Base::Any _0x55413AD8FBD994C2(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x55413ad8fbd994c2ULL, i0, i1, i2, ref3);
+}
+inline bool _0x55884961C95B8932(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x55884961c95b8932ULL, vehicle0);
+}
+inline void _0x558F3B7015323155(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x558f3b7015323155ULL, i0, i1);
+}
+inline bool _0x5592CCAF054A92DA(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5592ccaf054a92daULL, i0, entity1);
+}
+inline void _0x5599F0AA2537F0C7(int i0, std::uint32_t hash1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5599f0aa2537f0c7ULL, i0, hash1, f2);
+}
+inline void _0x559F02CA6A239557(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x559f02ca6a239557ULL, vehicle0);
+}
+inline void _0x55B7A478431ADA8F(Base::Entity entity0, Base::Any* ref1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x55b7a478431ada8fULL, entity0, ref1, any2);
+}
+inline Base::Any _0x55BA386B4D608246() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x55ba386b4d608246ULL);
+}
+inline Base::Vector3 _0x55F1D23C9ED49CB5(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x55f1d23c9ed49cb5ULL, entity0, i1);
+}
+inline void _0x560614D4B5362510(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x560614d4b5362510ULL, ped0, b1);
+}
+inline void _0x5620AB87BC663474(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5620ab87bc663474ULL, i0);
+}
+inline bool _0x562C7EF61621054C(std::uint32_t hash0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x562c7ef61621054cULL, hash0, i1, b2);
+}
+inline int _0x5637C66490F80792(Base::Entity entity0, int i1, Base::Entity entity2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5637c66490f80792ULL, entity0, i1, entity2, ref3);
+}
+inline float _0x568293CB26F4DBBC(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x568293cb26f4dbbcULL, any0);
+}
+inline void _0x568CC7DB2DA2B00B(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x568cc7db2da2b00bULL, ped0, b1);
+}
+inline bool _0x5697258FFD8CB9AF(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5697258ffd8cb9afULL, entity0, entity1);
+}
+inline void _0x56A85F0636EC3719(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x56a85f0636ec3719ULL, i0);
+}
+inline void _0x56AAA4BB12ED791B(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x56aaa4bb12ed791bULL, i0, i1);
+}
+inline void _0x56E97964CDFBF2A6(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x56e97964cdfbf2a6ULL, vehicle0, b1);
+}
+inline bool _0x56FE0B2B53CD3EE7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x56fe0b2b53cd3ee7ULL, i0);
+}
+inline bool _0x5701BA0F71F4A5FB(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5701ba0f71f4a5fbULL, i0, i1, ref2);
+}
+inline bool _0x5716968D2FBDBE38(std::uint32_t hash0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5716968d2fbdbe38ULL, hash0, hash1);
+}
+inline std::uint32_t _0x57231A401EEB48B5(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x57231a401eeb48b5ULL, i0, ref1);
+}
+inline bool _0x573D03D9781CE434(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x573d03d9781ce434ULL, ref0);
+}
+inline void _0x573F8825B35ADF1C(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x573f8825b35adf1cULL, vehicle0, b1);
+}
+inline void _0x5741C9BD35C97D02(Base::Vector3 vec0, std::uint32_t hash1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5741c9bd35c97d02ULL, vec0, hash1, ref2);
+}
+inline void _0x5759F88045FD963B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5759f88045fd963bULL, i0);
+}
+inline int _0x57630A15EAAA0AC4(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x57630a15eaaa0ac4ULL, i0, ref1);
+}
+inline void _0x576D3C5F2CD8CAE0(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x576d3c5f2cd8cae0ULL, b0);
+}
+inline void _0x5778DF968A72F823() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5778df968a72f823ULL);
+}
+inline int _0x57C08508BA6108A5(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x57c08508ba6108a5ULL, hash0, i1);
+}
+inline bool _0x57C323B6CFB9608F(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x57c323b6cfb9608fULL, entity0, i1, i2);
+}
+inline Base::Any _0x57CD9BE02CC675FC(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x57cd9be02cc675fcULL, i0, i1, any2);
+}
+inline int _0x57CE79C1E5D77DA6(int i0, Base::Entity entity1, int i2, Base::Vector3 vec3, Base::Vector3 vec4, float f5, bool b6, bool b7, bool b8, bool b9, int i10) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x57ce79c1e5d77da6ULL, i0, entity1, i2, vec3, vec4, f5, b6, b7, b8, b9, i10);
+}
+inline Base::Any _0x57DDE4CA53308CAD(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x57dde4ca53308cadULL, str0);
+}
+inline bool _0x582304C39FD40485(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x582304c39fd40485ULL, any0, any1);
+}
+inline int _0x583F7E82D7AEF40D(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x583f7e82d7aef40dULL, i0, i1);
+}
+inline int _0x5841BD5608DDAE5F(int i0, Base::Entity entity1, Base::Vector3 vec2, Base::Vector3 vec3, float f4, bool b5, bool b6, bool b7, bool b8, int i9) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5841bd5608ddae5fULL, i0, entity1, vec2, vec3, f4, b5, b6, b7, b8, i9);
+}
+inline Base::Any _0x584E70EE794A16F5(Base::Any any0, bool b1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x584e70ee794a16f5ULL, any0, b1, i2);
+}
+inline void _0x586E9365017189CF(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x586e9365017189cfULL, i0, any1);
+}
+inline bool _0x5884F8A080EB112A(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5884f8a080eb112aULL, any0, i1);
+}
+inline void _0x5885467E66E0494D(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5885467e66e0494dULL, ped0, i1);
+}
+inline bool _0x588B18CEA936D6EB(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x588b18cea936d6ebULL, entity0);
+}
+inline void _0x58A5FA329C21404B(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x58a5fa329c21404bULL, ped0, f1);
+}
+inline void _0x58BECE7D02A750A7(int i0, Base::Any any1, bool b2, Base::Any any3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x58bece7d02a750a7ULL, i0, any1, b2, any3);
+}
+inline void _0x5908565E92A7BEBF(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5908565e92a7bebfULL, i0, ref1);
+}
+inline void _0x59133F0C1378BF4F(Base::Entity entity0, Base::Entity entity1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x59133f0c1378bf4fULL, entity0, entity1, b2);
+}
+inline void _0x591D551A3AEFC4CC(std::uint32_t hash0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x591d551a3aefc4ccULL, hash0, any1);
+}
+inline float _0x59394921903842F9(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x59394921903842f9ULL, i0, b1);
+}
+inline std::uint32_t _0x59419E5A4F5129FB(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x59419e5a4f5129fbULL, vec0);
+}
+inline bool _0x59AA21A0E6CDE74E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x59aa21a0e6cde74eULL, i0);
+}
+inline bool _0x59B3347D71B7FBF2(Base::Vector3 vec0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x59b3347d71b7fbf2ULL, vec0, ref1);
+}
+inline void _0x59C0A44CFA888289(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x59c0a44cfa888289ULL, b0);
+}
+inline bool _0x59C5FD2519E6ADD4(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x59c5fd2519e6add4ULL, i0, i1);
+}
+inline bool _0x59D18972BBE09530(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x59d18972bbe09530ULL, i0, ref1);
+}
+inline bool _0x59E344EF18B41429(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x59e344ef18b41429ULL, entity0);
+}
+inline bool _0x59FFCC19B9968A8C(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x59ffcc19b9968a8cULL, any0, any1);
+}
+inline std::uint32_t _0x5A1D052797B8F304(int i0, Base::Vector3 vec1, float f2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x5a1d052797b8f304ULL, i0, vec1, f2);
+}
+inline void _0x5A3D1D7221172CF5(Base::Ped ped0, std::uint32_t hash1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a3d1d7221172cf5ULL, ped0, hash1, b2);
+}
+inline void _0x5A5DB0DB968C7379(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a5db0db968c7379ULL, ref0);
+}
+inline void _0x5A61BC091BDB0458(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a61bc091bdb0458ULL, i0, ref1);
+}
+inline void _0x5A75DDC1186C4668(Base::Entity entity0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a75ddc1186c4668ULL, entity0, f1);
+}
+inline void _0x5A8659E2BE07757A(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a8659e2be07757aULL, f0);
+}
+inline void _0x5A927AB28C7653A7() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5a927ab28c7653a7ULL);
+}
+inline Base::Entity _0x5A9ADD7EA74AAD19(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x5a9add7ea74aad19ULL, hash0);
+}
+inline int _0x5A9D873E78161EBA(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5a9d873e78161ebaULL, i0);
+}
+inline void _0x5AA9D48EB12EA410(int i0, int i1, bool b2, float f3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5aa9d48eb12ea410ULL, i0, i1, b2, f3, i4);
+}
+inline bool _0x5ABD65B978E27958(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5abd65b978e27958ULL, any0);
+}
+inline bool _0x5AF1636DA00F3260(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5af1636da00f3260ULL, any0);
+}
+inline bool _0x5AF525F1D06C8F78(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5af525f1d06c8f78ULL, entity0, i1);
+}
+inline void _0x5B04A4E43A3A5641(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b04a4e43a3a5641ULL, i0, i1);
+}
+inline bool _0x5B3F2FC4B516FABC() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5b3f2fc4b516fabcULL);
+}
+inline bool _0x5B532239C068DB3A(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5b532239c068db3aULL, vehicle0);
+}
+inline void _0x5B5F6F49EEC1A08B(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b5f6f49eec1a08bULL, hash0);
+}
+inline void _0x5B6ECB8753541626(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b6ecb8753541626ULL, hash0);
+}
+inline bool _0x5BC35F59B5296BF2(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5bc35f59b5296bf2ULL, vehicle0);
+}
+inline int _0x5BEA2E0B99571F5A(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5bea2e0b99571f5aULL, hash0, i1);
+}
+inline std::uint32_t _0x5C24185C34EB3087() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x5c24185c34eb3087ULL);
+}
+inline bool _0x5C5835CC943D0D9B(int i0, Base::Any any1, Base::Entity entity2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5c5835cc943d0d9bULL, i0, any1, entity2);
+}
+inline void _0x5C92280F8C31EFBB(int i0, int i1, bool b2, float f3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5c92280f8c31efbbULL, i0, i1, b2, f3, i4);
+}
+inline bool _0x5C9CF2457D368D8B(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5c9cf2457d368d8bULL, i0, i1, any2);
+}
+inline bool _0x5CA5CEF4405ADB37(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5ca5cef4405adb37ULL, entity0, i1);
+}
+inline void _0x5CA901F4BD03036E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5ca901f4bd03036eULL, i0);
+}
+inline int _0x5CC58B425D05D95C(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5cc58b425d05d95cULL, i0, i1);
+}
+inline int _0x5CC9FBE1A2B8EE20(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5cc9fbe1a2b8ee20ULL, hash0);
+}
+inline void _0x5CCA85C227C32007(std::uint32_t hash0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5cca85c227c32007ULL, hash0, i1, b2);
+}
+inline void _0x5CD6498ACC3ED36E(int i0, int i1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5cd6498acc3ed36eULL, i0, i1, any2);
+}
+inline void _0x5CDF5DE5F3CFF660(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5cdf5de5f3cff660ULL, b0);
+}
+inline int _0x5CF9E36084F43F80(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5cf9e36084f43f80ULL, i0);
+}
+inline float _0x5D3957FD8E8CFC2D(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x5d3957fd8e8cfc2dULL, vehicle0, i1);
+}
+inline int _0x5D521227FB0FD2B6(Base::Ped ped0, int i1, int i2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5d521227fb0fd2b6ULL, ped0, i1, i2, i3);
+}
+inline bool _0x5D62B2105F6B4819() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5d62b2105f6b4819ULL);
+}
+inline void _0x5D6B73FD4A1FFE7F(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5d6b73fd4a1ffe7fULL, ped0);
+}
+inline void _0x5D7C108BC74F3DF9(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5d7c108bc74f3df9ULL, i0);
+}
+inline void _0x5D7F2C20F8505C79(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5d7f2c20f8505c79ULL, ref0);
+}
+inline void _0x5DC1B8E8C7FA6938(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5dc1b8e8c7fa6938ULL, i0);
+}
+inline void _0x5DC95A285DF53D4D(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5dc95a285df53d4dULL, hash0, i1);
+}
+inline void _0x5DCA159AAD62EEAB(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5dca159aad62eeabULL, i0, i1, b2);
+}
+inline void _0x5DE8427DFFAFF878() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5de8427dffaff878ULL);
+}
+inline Base::Vector3 _0x5E0BCBEB228DF00B(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x5e0bcbeb228df00bULL, vec0);
+}
+inline void _0x5E0E983A5EDC26DE(std::uint32_t hash0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5e0e983a5edc26deULL, hash0, hash1);
+}
+inline Base::Any _0x5E25DF8A99A4AFA9(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any* ref4, Base::Any any5, Base::Any any6, Base::Any any7, Base::Any* ref8, Base::Any any9, Base::Any* ref10, Base::Any any11, Base::Any any12, Base::Any any13, Base::Any any14, int i15) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x5e25df8a99a4afa9ULL, any0, any1, any2, any3, ref4, any5, any6, any7, ref8, any9, ref10, any11, any12, any13, any14, i15);
+}
+inline int _0x5E40D52A15D002D1(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5e40d52a15d002d1ULL, i0, i1);
+}
+inline bool _0x5E4F8A54789BD137(Base::Any any0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5e4f8a54789bd137ULL, any0, b1);
+}
+inline std::uint32_t _0x5E66DD02E54CC35C(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x5e66dd02e54cc35cULL, any0);
+}
+inline void _0x5E7295BC62A9C0D7(int i0, Base::Any any1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5e7295bc62a9c0d7ULL, i0, any1, ref2);
+}
+inline bool _0x5E846A0948D8F87E(int i0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5e846a0948d8f87eULL, i0, vec1);
+}
+inline void _0x5EACBDEB0F91A9D4(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5eacbdeb0f91a9d4ULL, vehicle0, i1, b2);
+}
+inline float _0x5EB85DCA9490F214() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x5eb85dca9490f214ULL);
+}
+inline void _0x5EB9148687FC9B77(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5eb9148687fc9b77ULL, i0, i1);
+}
+inline Base::Any _0x5EC56300AD7D1084() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x5ec56300ad7d1084ULL);
+}
+inline bool _0x5EDFE108B19BE3E9(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5edfe108b19be3e9ULL, entity0);
+}
+inline void _0x5EE48C3A7C3DDCE6(int i0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5ee48c3a7c3ddce6ULL, i0, i1, i2, i3);
+}
+inline bool _0x5EFC49F088F38578(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5efc49f088f38578ULL, i0, ref1);
+}
+inline float _0x5F025CB9FDEB6D7D(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x5f025cb9fdeb6d7dULL, vehicle0);
+}
+inline void _0x5F1BAD05D88F4B02(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5f1bad05d88f4b02ULL, entity0, i1);
+}
+inline void _0x5F3B5E8B3A87F93A(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5f3b5e8b3a87f93aULL, vehicle0, b1);
+}
+inline std::uint32_t _0x5F456E2725862BDD(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x5f456e2725862bddULL, i0, hash1);
+}
+inline void _0x5F6457FA0A39DB7F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5f6457fa0a39db7fULL);
+}
+inline bool _0x5F757FE3CEA9DC72(bool b0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x5f757fe3cea9dc72ULL, b0);
+}
+inline int _0x5F92584040AFFA8B(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x5f92584040affa8bULL, vehicle0, i1);
+}
+inline void _0x5FADB2F0AE3EEE7D(Base::Any any0, float f1, bool b2, Base::Vector3 vec3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5fadb2f0ae3eee7dULL, any0, f1, b2, vec3, i4);
+}
+inline bool _0x6033F30EB6812EBD(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6033f30eb6812ebdULL, entity0);
+}
+inline bool _0x6048892F1BEB51B4(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6048892f1beb51b4ULL, ped0);
+}
+inline void _0x604D19A4CFF22B27(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x604d19a4cff22b27ULL, ped0);
+}
+inline bool _0x606094A750936A9A() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x606094a750936a9aULL);
+}
+inline bool _0x607BEC74A4846816(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x607bec74a4846816ULL, ped0);
+}
+inline Base::Any _0x60C8B2411C930723(Base::Entity entity0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x60c8b2411c930723ULL, entity0, i1, any2, i3);
+}
+inline bool _0x610E49FFC0081A6C(Base::Vehicle vehicle0, std::uint32_t hash1, std::uint32_t hash2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x610e49ffc0081a6cULL, vehicle0, hash1, hash2, ref3);
+}
+inline bool _0x616CFD8D8EC964A1(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x616cfd8d8ec964a1ULL, any0);
+}
+inline int _0x61728345F34C2E6E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x61728345f34c2e6eULL, i0);
+}
+inline Base::Any _0x61AFCD525911DC6C(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x61afcd525911dc6cULL, i0, i1, any2, i3);
+}
+inline int _0x61DE3301D84733A6(std::uint32_t hash0, std::uint32_t hash1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x61de3301d84733a6ULL, hash0, hash1, any2, any3, any4, any5);
+}
+inline void _0x61DEA2C9752A9062(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x61dea2c9752a9062ULL, entity0, b1);
+}
+inline Base::Entity _0x61E0D6465AD78AFB(Base::Entity entity0, Base::Entity entity1, int i2, int i3, Base::Entity entity4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x61e0d6465ad78afbULL, entity0, entity1, i2, i3, entity4);
+}
+inline void _0x61E8027667A9FFC6(std::uint32_t hash0, std::uint32_t hash1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x61e8027667a9ffc6ULL, hash0, hash1, i2);
+}
+inline int _0x620D66EB6419777A(int i0, Base::Vector3 vec1, float f2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x620d66eb6419777aULL, i0, vec1, f2, b3);
+}
+inline bool _0x622C67FF3C2BDB16(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x622c67ff3c2bdb16ULL, hash0);
+}
+inline void _0x624ADDE2767A798D(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x624adde2767a798dULL, entity0);
+}
+inline bool _0x6261B91049114534(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6261b91049114534ULL, ped0, i1);
+}
+inline void _0x627AE424B521075B(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x627ae424b521075bULL, i0, i1);
+}
+inline void _0x627BE048D91DF1C7(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x627be048d91df1c7ULL, vehicle0);
+}
+inline int _0x62918CED7CBC0752(int i0, Base::Entity entity1, int i2, int i3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x62918ced7cbc0752ULL, i0, entity1, i2, i3, b4);
+}
+inline void _0x629D2BBBEED19861(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x629d2bbbeed19861ULL, i0, b1);
+}
+inline std::uint32_t _0x62AEE2205EAFFC15(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x62aee2205eaffc15ULL, i0);
+}
+inline Base::Any _0x62B782D3EC007F84(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x62b782d3ec007f84ULL, any0, i1);
+}
+inline void _0x62CFE87AB90C8339(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x62cfe87ab90c8339ULL, i0, i1);
+}
+inline Base::Any _0x62D7F2A8EC299D67(Base::Any any0, Base::Vector3 vec1, bool b2, bool b3, Base::Any any4, bool b5, int i6, Base::Any any7, int i8) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x62d7f2a8ec299d67ULL, any0, vec1, b2, b3, any4, b5, i6, any7, i8);
+}
+inline void _0x62DA3479F92C2A34(int i0, int i1, int i2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x62da3479f92c2a34ULL, i0, i1, i2, i3, i4);
+}
+inline bool _0x62F1DE37E51C3AF3(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x62f1de37e51c3af3ULL, ped0, b1);
+}
+inline Base::Any _0x6321D48241F15CF0(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x6321d48241f15cf0ULL, i0, i1, any2, i3);
+}
+inline void _0x6333D8C15BF7E81A() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6333d8c15bf7e81aULL);
+}
+inline void _0x634D7D8354291CC0(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x634d7d8354291cc0ULL, i0, i1);
+}
+inline std::uint32_t _0x635344FA7BEFA8BF(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x635344fa7befa8bfULL, object0);
+}
+inline void _0x635B9DBEC306DF1D(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x635b9dbec306df1dULL, any0);
+}
+inline void _0x63A4C87D28A78ABD(Base::Any any0, float f1, bool b2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x63a4c87d28a78abdULL, any0, f1, b2, i3);
+}
+inline int _0x63A9D53D4780C66D(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x63a9d53d4780c66dULL, ped0);
+}
+inline bool _0x63D7BB8E3FF9C42E(int i0, Base::Any any1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x63d7bb8e3ff9c42eULL, i0, any1, ref2);
+}
+inline int _0x63DA4F4BDF9233AA(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x63da4f4bdf9233aaULL, i0, i1, i2);
+}
+inline void _0x63DCA37ACEEB4F2E(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x63dca37aceeb4f2eULL, b0);
+}
+inline void _0x63EE61069DF5807A() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x63ee61069df5807aULL);
+}
+inline void _0x6432F9AB2B49EBE8(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6432f9ab2b49ebe8ULL, entity0);
+}
+inline void _0x643DD00429F52E8E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x643dd00429f52e8eULL, i0);
+}
+inline void _0x6442E99B24BDFAB4(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6442e99b24bdfab4ULL, ped0, b1);
+}
+inline void _0x6445CE99F491AAEC(Base::Entity entity0, Base::Entity entity1, float f2, float f3, float f4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6445ce99f491aaecULL, entity0, entity1, f2, f3, f4);
+}
+inline void _0x64582A4F8B3D4155(int i0, Base::Entity entity1, Base::Any any2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x64582a4f8b3d4155ULL, i0, entity1, any2, i3);
+}
+inline void _0x6476C36EF626339C(Base::Entity entity0, int i1, bool b2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6476c36ef626339cULL, entity0, i1, b2, i3);
+}
+inline bool _0x648EE3CB2A7716DB(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x648ee3cb2a7716dbULL, ped0, any1);
+}
+inline void _0x6491AA8BD4A69DB8(Base::Vehicle vehicle0, float f1, float f2, bool b3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6491aa8bd4a69db8ULL, vehicle0, f1, f2, b3, i4);
+}
+inline void _0x64F3F1110638A77E(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x64f3f1110638a77eULL, vehicle0);
+}
+inline void _0x6508903FCB3FEE66(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6508903fcb3fee66ULL, vehicle0, i1);
+}
+inline bool _0x65093F2D88251388(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x65093f2d88251388ULL, i0);
+}
+inline void _0x652BC3636B839F7A(bool b0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x652bc3636b839f7aULL, b0, i1, i2);
+}
+inline void _0x653CCE72EB25BF95(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x653cce72eb25bf95ULL, vehicle0, b1);
+}
+inline void _0x654F5B4D56EE660C(int i0, Base::Any* ref1, std::uint32_t hash2, bool b3, bool b4, bool b5, bool b6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x654f5b4d56ee660cULL, i0, ref1, hash2, b3, b4, b5, b6);
+}
+inline std::uint32_t _0x655434928AD8173A() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x655434928ad8173aULL);
+}
+inline void _0x655B8E304F96F85F(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x655b8e304f96f85fULL, i0, any1);
+}
+inline void _0x65813967860DE210(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x65813967860de210ULL, entity0, i1);
+}
+inline void _0x658EC017F69F28BD(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x658ec017f69f28bdULL, vehicle0);
+}
+inline bool _0x6598E15722018E76(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6598e15722018e76ULL, ped0, any1);
+}
+inline bool _0x65A35CABEDA0A9B5(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x65a35cabeda0a9b5ULL, i0);
+}
+inline bool _0x65E43BCA5614451F(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x65e43bca5614451fULL, ped0);
+}
+inline bool _0x65EB595747E04F8D(Base::Vehicle vehicle0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x65eb595747e04f8dULL, vehicle0, b1);
+}
+inline void _0x65F45909812A5248(Base::Any any0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x65f45909812a5248ULL, any0, entity1);
+}
+inline Base::Any _0x6616897E9C93C20C(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x6616897e9c93c20cULL, i0, any1, i2);
+}
+inline void _0x6619251BCEC81237(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6619251bcec81237ULL, vehicle0, i1);
+}
+inline void _0x6641A3E95C5A9BCF(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6641a3e95c5a9bcfULL, vehicle0, i1);
+}
+inline int _0x667EB624B4425D48(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x667eb624b4425d48ULL, any0, i1);
+}
+inline bool _0x668E1BDBC2DA5019(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x668e1bdbc2da5019ULL, vehicle0, i1);
+}
+inline void _0x669E392E14195EE9() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x669e392e14195ee9ULL);
+}
+inline void _0x6701043B76F92249(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6701043b76f92249ULL, vehicle0, ref1);
+}
+inline Base::Any _0x677D547AB69E8E97() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x677d547ab69e8e97ULL);
+}
+inline void _0x6794003CE830F2E7(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6794003ce830f2e7ULL, entity0, i1, b2);
+}
+inline void _0x6798EC4CB000A1CB(std::uint32_t hash0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6798ec4cb000a1cbULL, hash0, any1);
+}
+inline bool _0x67AB7A0838693A63(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x67ab7a0838693a63ULL, vehicle0, i1);
+}
+inline float _0x67EC1C807B7699DB(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x67ec1c807b7699dbULL, i0);
+}
+inline void _0x67ECBD982B3D09A5(Base::Vehicle vehicle0, Base::Any any1, float f2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x67ecbd982b3d09a5ULL, vehicle0, any1, f2, i3);
+}
+inline void _0x67F1BF9C5E9C0AA1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x67f1bf9c5e9c0aa1ULL, i0);
+}
+inline bool _0x67F550CEA2069617(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x67f550cea2069617ULL, ped0);
+}
+inline bool _0x6831EE4F62630BBA(Base::Any* ref0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6831ee4f62630bbaULL, ref0, ref1);
+}
+inline void _0x684AEED2590D8249(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x684aeed2590d8249ULL, hash0, i1);
+}
+inline bool _0x684CDB00D4E6FA8F(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x684cdb00d4e6fa8fULL, vehicle0);
+}
+inline void _0x68679A54F36E038F(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x68679a54f36e038fULL, i0, i1, i2);
+}
+inline std::uint32_t _0x6879640220779097(int i0, int i1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x6879640220779097ULL, i0, i1, b2, b3);
+}
+inline void _0x68DE53D66EC185BE(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x68de53d66ec185beULL, vehicle0, i1);
+}
+inline void _0x68F80E1C8592CDC2(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any* ref6, int i7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x68f80e1c8592cdc2ULL, outVec0, any1, ref2, any3, any4, any5, ref6, i7);
+}
+inline bool _0x6926DC255AACE5BE(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6926dc255aace5beULL, i0);
+}
+inline bool _0x692C9A9B3B0DACE6(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x692c9a9b3b0dace6ULL, i0, entity1);
+}
+inline Base::Any _0x6938061DC7C7076C(Base::Entity entity0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x6938061dc7c7076cULL, entity0, any1, i2);
+}
+inline void _0x6943D1B100141A55(Base::Ped ped0, std::uint32_t hash1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6943d1b100141a55ULL, ped0, hash1, b2);
+}
+inline void _0x69669A8B7D0EE1ED(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x69669a8b7d0ee1edULL, ped0, b1);
+}
+inline void _0x696CF6284BD35199(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x696cf6284bd35199ULL, ref0);
+}
+inline Base::Entity _0x697685707DB9A009(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x697685707db9a009ULL, ped0);
+}
+inline bool _0x69BA2F8A74D8585D(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x69ba2f8a74d8585dULL, any0, any1);
+}
+inline float _0x69C5F4C25BE3A6C6(int i0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x69c5f4c25be3a6c6ULL, i0, f1);
+}
+inline std::uint32_t _0x69E55D6C3357A17E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x69e55d6c3357a17eULL, i0);
+}
+inline bool _0x6A0BD979BF17687F(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6a0bd979bf17687fULL, i0, i1, ref2);
+}
+inline bool _0x6A3A984C13B3B0E7(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6a3a984c13b3b0e7ULL, vehicle0);
+}
+inline void _0x6A3EE91456A88ADE(Base::Object object0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any* ref5, Base::Any any6, Base::Any any7, Base::Any any8, Base::Any* ref9, Base::Any any10, Base::Any* ref11, Base::Any any12, Base::Any any13, Base::Any any14) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6a3ee91456a88adeULL, object0, any1, any2, any3, any4, ref5, any6, any7, any8, ref9, any10, ref11, any12, any13, any14);
+}
+inline void _0x6A74796B707524B6(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6a74796b707524b6ULL, hash0);
+}
+inline Base::Any _0x6A8A4B809BEC56D9(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x6a8a4b809bec56d9ULL, i0, i1, any2);
+}
+inline void _0x6A9F030D8D984D25(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6a9f030d8d984d25ULL, f0);
+}
+inline bool _0x6ACBD6952CABDC9E(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6acbd6952cabdc9eULL, ped0);
+}
+inline void _0x6AF9F7BD3763C8DE(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6af9f7bd3763c8deULL, i0);
+}
+inline bool _0x6B0928717A6B6325(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6b0928717a6b6325ULL, ped0);
+}
+inline int _0x6B17F62D4AAF7658(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6b17f62d4aaf7658ULL, i0, ref1);
+}
+inline bool _0x6B3565F08B6C6D72(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6b3565f08b6c6d72ULL, ped0);
+}
+inline void _0x6B50ABCAE5A23505(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6b50abcae5a23505ULL, entity0, b1);
+}
+inline int _0x6B577B79D6CBA4DA(Base::Entity entity0, Base::Entity entity1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6b577b79d6cba4daULL, entity0, entity1, i2);
+}
+inline bool _0x6B68A1623F0CEE1E(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6b68a1623f0cee1eULL, i0, i1, ref2);
+}
+inline void _0x6BB683296837DCDB() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6bb683296837dcdbULL);
+}
+inline float _0x6BC62C6CCDC75E99(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x6bc62c6ccdc75e99ULL, entity0);
+}
+inline void _0x6BD9D020BE9E9B7C(Base::Vector3 vec0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6bd9d020be9e9b7cULL, vec0, f1);
+}
+inline void _0x6BE8C71E50E68923(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6be8c71e50e68923ULL, ped0, any1);
+}
+inline bool _0x6C016EBB332ED942(int i0, Base::Any* ref1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6c016ebb332ed942ULL, i0, ref1, ref2);
+}
+inline void _0x6C3A3CC588007F74(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6c3a3cc588007f74ULL, vehicle0);
+}
+inline void _0x6C70E4773327B89A(Base::Any any0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6c70e4773327b89aULL, any0, b1);
+}
+inline void _0x6C780BC5BBF8C1C0(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6c780bc5bbf8c1c0ULL, ped0, b1);
+}
+inline void _0x6C8431D01F4F5EDA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6c8431d01f4f5edaULL, i0);
+}
+inline bool _0x6C87037D8038A882(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6c87037d8038a882ULL, ped0, i1);
+}
+inline int _0x6CAB093019D8AB2F(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6cab093019d8ab2fULL, vehicle0);
+}
+inline Base::Entity _0x6CE28DBD0B767812(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x6ce28dbd0b767812ULL, i0);
+}
+inline void _0x6CEAB8DEDA79634D(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6ceab8deda79634dULL, entity0);
+}
+inline void _0x6D1F986F8011C5A2(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6d1f986f8011c5a2ULL, ped0, b1);
+}
+inline std::uint32_t _0x6D33F1CC8C1FB6A6(Base::Ped ped0, int i1, int i2, bool b3, Base::Any any4, bool b5, bool b6) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x6d33f1cc8c1fb6a6ULL, ped0, i1, i2, b3, any4, b5, b6);
+}
+inline bool _0x6D35B9EE98B2FDA3(std::uint32_t hash0, std::uint32_t hash1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6d35b9ee98b2fda3ULL, hash0, hash1, any2);
+}
+inline bool _0x6D433D5A67282592(std::uint32_t hash0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6d433d5a67282592ULL, hash0, b1);
+}
+inline void _0x6D506409F43F5177(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6d506409f43f5177ULL, i0, any1);
+}
+inline void _0x6D7347397E589D74(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6d7347397e589d74ULL, ped0);
+}
+inline Base::Any _0x6D7D3C8D8C395577(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x6d7d3c8d8c395577ULL, i0);
+}
+inline void _0x6DA2FD9E44C7B556(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6da2fd9e44c7b556ULL, i0, b1);
+}
+inline int _0x6DB0EED6AECC307E() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6db0eed6aecc307eULL);
+}
+inline void _0x6DDF1206165E7BFC(Base::Entity entity0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6ddf1206165e7bfcULL, entity0, ref1);
+}
+inline void _0x6DE2136BE44ECB8C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6de2136be44ecb8cULL, i0);
+}
+inline Base::Any _0x6E04B883D77C49A1() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x6e04b883d77c49a1ULL);
+}
+inline bool _0x6E0B2C1768B0DA7B(Base::Vehicle vehicle0, std::uint32_t hash1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6e0b2c1768b0da7bULL, vehicle0, hash1, ref2);
+}
+inline bool _0x6E175F50E7EE34E6(Base::Any* ref0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6e175f50e7ee34e6ULL, ref0, ref1);
+}
+inline void _0x6E17E8E6D54EB2D2(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6e17e8e6d54eb2d2ULL, any0);
+}
+inline void _0x6E1B592683AFCE7D() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6e1b592683afce7dULL);
+}
+inline void _0x6E20D1C36CF323AE(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6e20d1c36cf323aeULL, vehicle0, i1);
+}
+inline void _0x6E28700287481862(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6e28700287481862ULL, i0, i1);
+}
+inline bool _0x6E372E2F4153D4BB(std::uint32_t hash0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6e372e2f4153d4bbULL, hash0, i1, b2);
+}
+inline void _0x6E60F4ABE40C58FF() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6e60f4abe40c58ffULL);
+}
+inline std::uint32_t _0x6EEF8131DFB05192(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x6eef8131dfb05192ULL, entity0);
+}
+inline void _0x6F04859F3376A6E7(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6f04859f3376a6e7ULL, i0, i1);
+}
+inline Base::Any _0x6F0BCBDE39C5E783(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x6f0bcbde39c5e783ULL, i0, i1, i2);
+}
+inline bool _0x6F1311684178A291(Base::Ped ped0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6f1311684178a291ULL, ped0, i1, b2);
+}
+inline void _0x6F5B59BCB9B49AD4(Base::Any any0, Base::Any any1, Base::Any any2, float f3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6f5b59bcb9b49ad4ULL, any0, any1, any2, f3);
+}
+inline void _0x6F6F1BF6D2B4DF2C(Base::Entity entity0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6f6f1bf6d2b4df2cULL, entity0, b1, b2);
+}
+inline bool _0x6F76FDF36D014BBC(Base::Ped ped0, Base::Vector3 vec1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6f76fdf36d014bbcULL, ped0, vec1, b2, b3);
+}
+inline Base::Entity _0x6F91CCCA2BDFBA5F(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x6f91ccca2bdfba5fULL, hash0);
+}
+inline void _0x6F9534D741E19A55(Base::Ped ped0, bool b1, Base::Vector3 vec2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6f9534d741e19a55ULL, ped0, b1, vec2);
+}
+inline bool _0x6F96CA1470CDD36D(Base::Object object0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6f96ca1470cdd36dULL, object0, any1);
+}
+inline int _0x6FA1A1E83DD2C8BE(Base::Entity entity0, int i1, Base::Entity entity2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x6fa1a1e83dd2c8beULL, entity0, i1, entity2, ref3);
+}
+inline void _0x6FB8352B1760566E(Base::Vehicle vehicle0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x6fb8352b1760566eULL, vehicle0, any1);
+}
+inline Base::Entity _0x6FBAC3921B05138F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x6fbac3921b05138fULL, i0);
+}
+inline bool _0x6FD10A05F266475D(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x6fd10a05f266475dULL, i0, b1);
+}
+inline bool _0x700BCB9543335057(Base::Ped ped0, Base::Ped ped1, Base::Any any2, Base::Any* ref3, bool b4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x700bcb9543335057ULL, ped0, ped1, any2, ref3, b4);
+}
+inline bool _0x700BF7CCD29D042B(int i0, int i1, int i2, int i3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x700bf7ccd29d042bULL, i0, i1, i2, i3, any4);
+}
+inline void _0x701688175A848643(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x701688175a848643ULL, i0);
+}
+inline void _0x7020758A01022391(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7020758a01022391ULL, i0, f1);
+}
+inline void _0x7021A23EF6E8E590(Base::Ped ped0, Base::Vector3 vec1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7021a23ef6e8e590ULL, ped0, vec1, i2);
+}
+inline bool _0x7030AF245D52AA90(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7030af245d52aa90ULL, ped0);
+}
+inline int _0x70389ECAE656117C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x70389ecae656117cULL, i0);
+}
+inline Base::Entity _0x7054A6E64AD67658(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x7054a6e64ad67658ULL, i0);
+}
+inline bool _0x705DA09365327E60(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x705da09365327e60ULL, ped0);
+}
+inline void _0x708516B9C4A33070(int i0, int i1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x708516b9c4a33070ULL, i0, i1, entity2);
+}
+inline bool _0x709FD3E754324D2A(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x709fd3e754324d2aULL, i0, any1);
+}
+inline int _0x70B3CB8CB7AB82B1(Base::Ped ped0, int i1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x70b3cb8cb7ab82b1ULL, ped0, i1, hash2);
+}
+inline void _0x70B8F3167CBC667E(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x70b8f3167cbc667eULL, i0, i1, f2);
+}
+inline void _0x70D3D70B236C0F6B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x70d3d70b236c0f6bULL, i0);
+}
+inline std::uint32_t _0x70F28D9770A7C5A7(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x70f28d9770a7c5a7ULL, entity0);
+}
+inline void _0x70FC2BB90F213B00(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x70fc2bb90f213b00ULL, i0);
+}
+inline bool _0x71047516D733B7C2(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x71047516d733b7c2ULL, ped0, i1, i2);
+}
+inline void _0x71172154609F503F(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x71172154609f503fULL, b0);
+}
+inline void _0x712B37120B6C799B(float f0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x712b37120b6c799bULL, f0, f1);
+}
+inline Base::Any _0x71442C4A7E303719(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x71442c4a7e303719ULL, ped0);
+}
+inline bool _0x7145869C1D7EF209(int i0, int i1, Base::Any any2, Base::Any any3, Base::Any any4, int i5, Base::Any* ref6) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7145869c1d7ef209ULL, i0, i1, any2, any3, any4, i5, ref6);
+}
+inline void _0x7147E84E70E04AF7(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7147e84e70e04af7ULL, entity0, b1);
+}
+inline std::uint32_t _0x7147EE9826BD19E9(Base::Any any0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x7147ee9826bd19e9ULL, any0, i1, b2);
+}
+inline void _0x71510E0E24F643D8(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x71510e0e24f643d8ULL, entity0, i1);
+}
+inline int _0x71824647B793C743(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x71824647b793c743ULL, str0);
+}
+inline bool _0x7191C011FD1040FD(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7191c011fd1040fdULL, i0, i1, i2);
+}
+inline void _0x719237E0C685CB26(bool b0, bool b1, Base::Vector3 vec2, Base::Vector3 vec3, Base::Vector3 vec4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x719237e0c685cb26ULL, b0, b1, vec2, vec3, vec4, f5);
+}
+inline bool _0x71A21D7AE3FF7F6C(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x71a21d7ae3ff7f6cULL, i0, ref1);
+}
+inline void _0x71AFD7922C6D05A4(Base::Entity entity0, Base::Ped ped1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x71afd7922c6d05a4ULL, entity0, ped1, i2, i3);
+}
+inline bool _0x71F7D7BC499601A7(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x71f7d7bc499601a7ULL, i0, i1, i2);
+}
+inline bool _0x71F899B60AD82152(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x71f899b60ad82152ULL, i0, i1, any2);
+}
+inline void _0x7242767019B55A14(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7242767019b55a14ULL, i0);
+}
+inline std::uint32_t _0x726FFB7950D1EB82() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x726ffb7950d1eb82ULL);
+}
+inline void _0x727BF12A5A3630B2(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x727bf12a5a3630b2ULL, ped0);
+}
+inline int _0x729BF23DF0F35D0D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x729bf23df0f35d0dULL, i0);
+}
+inline void _0x72E02A6409A77DFF(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x72e02a6409a77dffULL, ped0, any1);
+}
+inline void _0x73018455AC002583(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x73018455ac002583ULL, vehicle0, i1);
+}
+inline void _0x732F3E594FEF9A13(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x732f3e594fef9a13ULL, hash0);
+}
+inline bool _0x735F65F2E91F7748(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x735f65f2e91f7748ULL, entity0, entity1);
+}
+inline Base::Any _0x739CE144D3B98AE5(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x739ce144d3b98ae5ULL, ref0);
+}
+inline void _0x73AF5F856B551240(int i0, Base::Entity entity1, float f2, int i3, float f4, float f5, float f6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x73af5f856b551240ULL, i0, entity1, f2, i3, f4, f5, f6);
+}
+inline void _0x73B63EE760593425(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x73b63ee760593425ULL, i0);
+}
+inline void _0x73BC36E97F8814A2(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x73bc36e97f8814a2ULL, vehicle0);
+}
+inline void _0x73D9CF64D8561193(Base::Any* ref0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x73d9cf64d8561193ULL, ref0, i1);
+}
+inline bool _0x73E518F7444ED924(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x73e518f7444ed924ULL, ref0);
+}
+inline void _0x73E57080F44AEB90(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x73e57080f44aeb90ULL, i0, any1);
+}
+inline bool _0x73ECAFC5B85FCEBB(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x73ecafc5b85fcebbULL, vehicle0);
+}
+inline Base::Entity _0x73F8039A431D57CB(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x73f8039a431d57cbULL, i0);
+}
+inline bool _0x744F16C49CD74411(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x744f16c49cd74411ULL, entity0);
+}
+inline void _0x74747C1F19CCFE39(Base::Any any0, float f1, bool b2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x74747c1f19ccfe39ULL, any0, f1, b2, i3);
+}
+inline Base::Vector3 _0x74B68D0A64C21EB3(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x74b68d0a64c21eb3ULL, vec0, vec1, vec2);
+}
+inline bool _0x74D8C81302912328(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x74d8c81302912328ULL, i0, i1, ref2);
+}
+inline void _0x74EC2C525D399F5C(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x74ec2c525d399f5cULL, ref0);
+}
+inline int _0x750584A25925483D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x750584a25925483dULL, i0);
+}
+inline void _0x75136DAA2702537E(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x75136daa2702537eULL, ped0);
+}
+inline void _0x75302E20B47E958F(int i0, int i1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x75302e20b47e958fULL, i0, i1, entity2);
+}
+inline void _0x753BCCE42C0D4080() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x753bcce42c0d4080ULL);
+}
+inline void _0x754907DB6142CB6A(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x754907db6142cb6aULL, entity0);
+}
+inline void _0x75549F1970AC6ACD(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x75549f1970ac6acdULL, i0, i1);
+}
+inline void _0x75799611F6C92911(Base::Object object0, std::uint32_t hash1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x75799611f6c92911ULL, object0, hash1, b2);
+}
+inline void _0x7582F73F5741F1F4(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7582f73f5741f1f4ULL, vehicle0, b1);
+}
+inline Base::Vector3 _0x75D7EF05B2C9D30B(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x75d7ef05b2c9d30bULL, vec0);
+}
+inline bool _0x75E00FA63758A428(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x75e00fa63758a428ULL, hash0, i1);
+}
+inline void _0x75EDE2B7C4BC2672(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x75ede2b7c4bc2672ULL, entity0);
+}
+inline void _0x7615D0A185F4B2AC(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7615d0a185f4b2acULL, ped0, any1);
+}
+inline void _0x763A381E2860FF6B(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x763a381e2860ff6bULL, vehicle0, b1);
+}
+inline Base::Vector3 _0x7640533B8ABF1655(Base::Entity entity0, Base::Vector3 vec1, Base::Entity entity2, int i3, int i4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x7640533b8abf1655ULL, entity0, vec1, entity2, i3, i4, i5);
+}
+inline bool _0x76517B4F83CD27C4(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2, float f3, Base::Entity entity4, Base::Any* ref5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x76517b4f83cd27c4ULL, vec0, vec1, vec2, f3, entity4, ref5);
+}
+inline void _0x76570C38C86DF1F3(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x76570c38c86df1f3ULL, ped0, i1);
+}
+inline void _0x765B9BD2CFF1E0E3(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x765b9bd2cff1e0e3ULL, entity0);
+}
+inline void _0x765EEACC6CBCDD50(Base::Entity entity0, int i1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x765eeacc6cbcdd50ULL, entity0, i1, entity2);
+}
+inline void _0x769471CF0B53E802(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x769471cf0b53e802ULL, entity0);
+}
+inline void _0x76964E85722C83E5(std::uint32_t hash0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x76964e85722c83e5ULL, hash0, any1);
+}
+inline void _0x76FB2BE168F4C794(int i0, int i1, bool b2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x76fb2be168f4c794ULL, i0, i1, b2, i3, i4);
+}
+inline void _0x76FBA45596FE5776() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x76fba45596fe5776ULL);
+}
+inline void _0x77105413AE30A73F(int i0, int i1, int i2, Base::Vector3 vec3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x77105413ae30a73fULL, i0, i1, i2, vec3);
+}
+inline void _0x7719EC1FF42C12B8(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7719ec1ff42c12b8ULL, any0);
+}
+inline bool _0x772D41C89A888352(Base::Entity entity0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x772d41c89a888352ULL, entity0, i1, any2);
+}
+inline void _0x7732FA1794976637(Base::Entity entity0, Base::Entity entity1, std::uint32_t hash2, int i3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7732fa1794976637ULL, entity0, entity1, hash2, i3, b4);
+}
+inline int _0x77594609CC7DA58C(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x77594609cc7da58cULL, hash0, i1);
+}
+inline void _0x77C9FD563BA89632(Base::Object object0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x77c9fd563ba89632ULL, object0);
+}
+inline void _0x77ED75D81388E968(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x77ed75d81388e968ULL, hash0);
+}
+inline void _0x7880016D630AF556(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7880016d630af556ULL, entity0, i1);
+}
+inline bool _0x7889750644D82A6E(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7889750644d82a6eULL, i0, b1);
+}
+inline float _0x78981250A8645F75(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x78981250a8645f75ULL, i0);
+}
+inline Base::Any _0x78C1E91A6EC215A7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x78c1e91a6ec215a7ULL, i0);
+}
+inline void _0x78E49D9AE5D899D9(Base::Vehicle vehicle0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x78e49d9ae5d899d9ULL, vehicle0, hash1);
+}
+inline bool _0x78E8893BD9BFBF72(Base::Ped ped0, Base::Any any1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x78e8893bd9bfbf72ULL, ped0, any1, ref2);
+}
+inline Base::Any _0x78F783259F24AAFF() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x78f783259f24aaffULL);
+}
+inline bool _0x790A5E6474E3089F(Base::Ped ped0, Base::Vector3* outVec1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x790a5e6474e3089fULL, ped0, outVec1);
+}
+inline void _0x790B3ACEB11C5D0E(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x790b3aceb11c5d0eULL, i0, any1);
+}
+inline int _0x7924F9AB59D03AFB(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x7924f9ab59d03afbULL, i0, i1);
+}
+inline void _0x79532B92071E7FE2(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x79532b92071e7fe2ULL, ped0, i1);
+}
+inline void _0x796B354617DD1CEB(Base::Vehicle vehicle0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x796b354617dd1cebULL, vehicle0, f1, f2);
+}
+inline void _0x7974A009B6EC32E0(Base::Any* ref0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7974a009b6ec32e0ULL, ref0, ref1);
+}
+inline bool _0x7989721DEFD1FBB7() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7989721defd1fbb7ULL);
+}
+inline bool _0x79A0E2D3F1CB9FAA(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x79a0e2d3f1cb9faaULL, i0, i1);
+}
+inline int _0x79CCE2275741E1B9(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x79cce2275741e1b9ULL, str0);
+}
+inline bool _0x79CE36F6A8616FA2(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x79ce36f6a8616fa2ULL, vehicle0, i1);
+}
+inline bool _0x79E95F6C9DC103FC(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x79e95f6c9dc103fcULL, hash0, i1);
+}
+inline bool _0x7A04DDFF3F92707F(int i0, bool b1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7a04ddff3f92707fULL, i0, b1, b2);
+}
+inline bool _0x7A09D1B9D71BABC0(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7a09d1b9d71babc0ULL, i0, i1);
+}
+inline void _0x7A3440DE25F038B4(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7a3440de25f038b4ULL, i0, i1);
+}
+inline bool _0x7A514E53A338357C(int i0, Base::Any* ref1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7a514e53a338357cULL, i0, ref1, ref2);
+}
+inline bool _0x7A6B9C85D0AEC247(int i0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7a6b9c85d0aec247ULL, i0, i1, b2);
+}
+inline Base::Entity _0x7A7272897F7E8A4B(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x7a7272897f7e8a4bULL, hash0, i1);
+}
+inline bool _0x7A98585A5E66D0D9() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7a98585a5e66d0d9ULL);
+}
+inline void _0x7AB3709D6F72B48D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7ab3709d6f72b48dULL, i0);
+}
+inline std::uint32_t _0x7ADC4412C0653115() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x7adc4412c0653115ULL);
+}
+inline bool _0x7AE4A5CBB10B55CC(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7ae4a5cbb10b55ccULL, ped0);
+}
+inline void _0x7AF79158288C46A1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7af79158288c46a1ULL, i0);
+}
+inline int _0x7B0EB0FC814EBD45() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x7b0eb0fc814ebd45ULL);
+}
+inline void _0x7B2271320C996713(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7b2271320c996713ULL, i0, i1, b2);
+}
+inline int _0x7B4F18B61EF608EC(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x7b4f18b61ef608ecULL, vehicle0);
+}
+inline void _0x7B6347106A32EFAD(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7b6347106a32efadULL, any0);
+}
+inline void _0x7B825B109C4BF96D(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7b825b109c4bf96dULL, any0);
+}
+inline void _0x7B8DBF7F6AEE79ED(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7b8dbf7f6aee79edULL, ped0, b1);
+}
+inline void _0x7B979FB614C5499E(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7b979fb614c5499eULL, vehicle0, b1);
+}
+inline void _0x7BAA80094083D246(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7baa80094083d246ULL, i0, i1);
+}
+inline void _0x7BC0BE6506CAE7AA(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7bc0be6506cae7aaULL, i0, entity1);
+}
+inline bool _0x7BC29BDDF6231CC4(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7bc29bddf6231cc4ULL, ped0, i1, i2);
+}
+inline void _0x7BD652D27F35005D(Base::Vehicle vehicle0, float f1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7bd652d27f35005dULL, vehicle0, f1, b2);
+}
+inline int _0x7BE95D5FB0856A94(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x7be95d5fb0856a94ULL, str0);
+}
+inline Base::Any _0x7BF16C28C4E2235D(int i0, Base::Any any1, Base::Any any2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x7bf16c28c4e2235dULL, i0, any1, any2, b3);
+}
+inline Base::Any _0x7BF294AA422DDE1A(int i0, int i1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x7bf294aa422dde1aULL, i0, i1, hash2);
+}
+inline int _0x7C18D4585F0BA630(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x7c18d4585f0ba630ULL, any0);
+}
+inline void _0x7C2BA845220BDA2D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7c2ba845220bda2dULL, i0);
+}
+inline void _0x7C3F6121E0BB481D(Base::Ped ped0, float f1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7c3f6121e0bb481dULL, ped0, f1, i2);
+}
+inline std::uint32_t _0x7C4A420DE0927E91(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x7c4a420de0927e91ULL, vehicle0);
+}
+inline bool _0x7C576EEA9CAD3220(std::uint32_t hash0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7c576eea9cad3220ULL, hash0, i1, b2);
+}
+inline void _0x7C6034E238A3B554(Base::Any* ref0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7c6034e238a3b554ULL, ref0, i1);
+}
+inline Base::Any _0x7C6958A17E7DE0FA(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x7c6958a17e7de0faULL, i0, any1, i2);
+}
+inline float _0x7C8AC0F560017D7F(Base::Vector3 vec0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x7c8ac0f560017d7fULL, vec0, vec1);
+}
+inline bool _0x7C9005E835A5EA6D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7c9005e835a5ea6dULL, i0);
+}
+inline bool _0x7CB0E71ADB135764(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7cb0e71adb135764ULL, ped0);
+}
+inline Base::Any _0x7CB2C44217AD78A0(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x7cb2c44217ad78a0ULL, i0, any1, i2);
+}
+inline void _0x7CCAEC052B6D8675(std::uint32_t hash0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7ccaec052b6d8675ULL, hash0, b1);
+}
+inline void _0x7CD027BC15860A21(Base::Entity entity0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7cd027bc15860a21ULL, entity0, b1, b2);
+}
+inline bool _0x7CF9727F0F8AE43A(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7cf9727f0f8ae43aULL, entity0, b1);
+}
+inline void _0x7D23A5EF4A67E1DF(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7d23a5ef4a67e1dfULL, any0);
+}
+inline void _0x7D3B78487CB9A23B(std::uint32_t hash0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7d3b78487cb9a23bULL, hash0, any1);
+}
+inline void _0x7D6D6C67FD875D32(Base::Entity entity0, int i1, float f2, bool b3, bool b4, Base::Entity entity5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7d6d6c67fd875d32ULL, entity0, i1, f2, b3, b4, entity5, i6);
+}
+inline void _0x7D8E439A8AB6C83D(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7d8e439a8ab6c83dULL, entity0);
+}
+inline void _0x7D90D2B4E5F7B682(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7d90d2b4e5f7b682ULL, ped0, b1);
+}
+inline bool _0x7DA0B9A687078D28(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7da0b9a687078d28ULL, i0);
+}
+inline void _0x7DA10FE89C13A666(Base::Vehicle vehicle0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7da10fe89c13a666ULL, vehicle0, i1, i2, i3);
+}
+inline void _0x7DD4B79896E5E480(std::uint32_t hash0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7dd4b79896e5e480ULL, hash0, any1);
+}
+inline Base::Vector3 _0x7E150FA21ADC5E1F(Base::Vector3 vec0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x7e150fa21adc5e1fULL, vec0, entity1);
+}
+inline bool _0x7E4128590A47CC92(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7e4128590a47cc92ULL, vehicle0);
+}
+inline void _0x7E522A2A9192BA71(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7e522a2a9192ba71ULL, i0, i1);
+}
+inline void _0x7E61DEB7D20A1709(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7e61deb7d20a1709ULL, ped0, hash1);
+}
+inline bool _0x7E8A1661E70C1641() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7e8a1661e70c1641ULL);
+}
+inline void _0x7E91805A03AEDDFF(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7e91805a03aeddffULL, i0);
+}
+inline void _0x7E9A4699512D1E93(Base::Ped ped0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7e9a4699512d1e93ULL, ped0, entity1);
+}
+inline bool _0x7EB4D8252084C7E1(Base::Object object0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7eb4d8252084c7e1ULL, object0, any1);
+}
+inline Base::Any _0x7ED12AA35AEFA0C9(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x7ed12aa35aefa0c9ULL, i0);
+}
+inline void _0x7EE09EF84C7AF587() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x7ee09ef84c7af587ULL);
+}
+inline Base::Entity _0x7EE9354ECFC00A3E(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x7ee9354ecfc00a3eULL, i0, i1);
+}
+inline bool _0x7F0389929C8724FE(Base::Entity entity0, Base::Entity entity1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7f0389929c8724feULL, entity0, entity1, ref2);
+}
+inline int _0x7F5ACEFFA35F1771() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x7f5aceffa35f1771ULL);
+}
+inline std::uint32_t _0x7F60561B4C0BEB25(int i0, Base::Any* ref1, int i2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x7f60561b4c0beb25ULL, i0, ref1, i2, i3);
+}
+inline bool _0x7F9AA9034D23A7FB(Base::Vector3 vec0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x7f9aa9034d23a7fbULL, vec0, hash1);
+}
+inline Base::Any _0x8028290CFD9E5C58(Base::Ped ped0, bool b1, bool b2, Base::Any any3, bool b4, Base::Any any5, int i6) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8028290cfd9e5c58ULL, ped0, b1, b2, any3, b4, any5, i6);
+}
+inline std::uint32_t _0x8028CA454FC6BBFA(int i0, int i1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x8028ca454fc6bbfaULL, i0, i1, b2, b3);
+}
+inline void _0x803612909A30AB6B(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x803612909a30ab6bULL, b0);
+}
+inline bool _0x80376182069907CD(int i0, Base::Any* ref1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x80376182069907cdULL, i0, ref1, ref2);
+}
+inline int _0x805257DB900F3DE4(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x805257db900f3de4ULL, i0, ref1);
+}
+inline void _0x807374B2B1D90EDE(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x807374b2b1d90edeULL, entity0);
+}
+inline void _0x8077C1877E7F2923(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8077c1877e7f2923ULL, i0, i1);
+}
+inline std::uint32_t _0x8087DCA1216118D5(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x8087dca1216118d5ULL, any0);
+}
+inline std::uint32_t _0x808D0C83BECE7ACE(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x808d0c83bece7aceULL, any0);
+}
+inline bool _0x80B98DC511564F4E(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x80b98dc511564f4eULL, ped0, hash1);
+}
+inline Base::Any _0x80C6E1F184E0E32E(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x80c6e1f184e0e32eULL, str0);
+}
+inline void _0x80EDDF9E68B3948F(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x80eddf9e68b3948fULL, ped0, b1);
+}
+inline bool _0x80FBAA671CCD5F19(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x80fbaa671ccd5f19ULL, i0, i1, any2);
+}
+inline int _0x8110F5FB7875F2D7(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8110f5fb7875f2d7ULL, i0, any1);
+}
+inline Base::Entity _0x81117D3AD6C08F2B(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x81117d3ad6c08f2bULL, i0, i1);
+}
+inline void _0x813BB26FB97959B2(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x813bb26fb97959b2ULL, i0);
+}
+inline Base::Any _0x816B3FF0E9A2B799(int i0, Base::Any any1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x816b3ff0e9a2b799ULL, i0, any1, b2);
+}
+inline void _0x81713D36EB4F689D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x81713d36eb4f689dULL, i0);
+}
+inline Base::Vector3 _0x81850B13F1D13E85(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x81850b13f1d13e85ULL, vec0);
+}
+inline bool _0x81AEDAEBE1CCA948(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x81aedaebe1cca948ULL, i0);
+}
+inline void _0x81B7D300CAD6E34D(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x81b7d300cad6e34dULL, i0, b1);
+}
+inline bool _0x81BB2A5FADF18311(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x81bb2a5fadf18311ULL, entity0);
+}
+inline void _0x81C0D8996594720F(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x81c0d8996594720fULL, any0);
+}
+inline bool _0x81CFD7C096D67A69(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x81cfd7c096d67a69ULL, i0);
+}
+inline void _0x81DAE8386FD92B07(Base::Entity entity0, int i1, int i2, Base::Vector3 vec3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x81dae8386fd92b07ULL, entity0, i1, i2, vec3);
+}
+inline bool _0x81EB895A8F9063D0(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x81eb895a8f9063d0ULL, i0, i1, ref2);
+}
+inline Base::Entity _0x81F5674876E7FB8D(std::uint32_t hash0, Base::Vector3 vec1, Base::Vector3 vec2, std::uint32_t hash3, int i4, int i5, bool b6, Base::Any any7, int i8, float f9, Base::Entity entity10, int i11) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x81f5674876e7fb8dULL, hash0, vec1, vec2, hash3, i4, i5, b6, any7, i8, f9, entity10, i11);
+}
+inline bool _0x81FC72D73621E286(Base::Vector3 vec0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x81fc72d73621e286ULL, vec0, i1);
+}
+inline void _0x8220BB95272A44A8() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8220bb95272a44a8ULL);
+}
+inline void _0x823DB679CC044A99(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x823db679cc044a99ULL, i0);
+}
+inline void _0x82858323ADB3CCB8(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x82858323adb3ccb8ULL, hash0);
+}
+inline void _0x828B505A3C543043(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x828b505a3c543043ULL, entity0, i1, b2);
+}
+inline int _0x8292BC7DDD7DFB5C(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8292bc7ddd7dfb5cULL, i0, i1);
+}
+inline void _0x82A28379F1D6C35F(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x82a28379f1d6c35fULL, i0, b1);
+}
+inline int _0x82C12348BE8EF532(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x82c12348be8ef532ULL, i0);
+}
+inline bool _0x82C436D9CF2D9600(std::uint32_t hash0, std::uint32_t hash1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x82c436d9cf2d9600ULL, hash0, hash1, i2);
+}
+inline void _0x82DF070BC4BF6B97(Base::Entity entity0, int i1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x82df070bc4bf6b97ULL, entity0, i1, entity2);
+}
+inline int _0x8322B5196D98C143(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8322b5196d98c143ULL, entity0, i1, i2);
+}
+inline bool _0x83425A3D6CC38D18(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x83425a3d6cc38d18ULL, i0, i1);
+}
+inline bool _0x8355B9036B837360(Base::Any any0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8355b9036b837360ULL, any0, i1, i2);
+}
+inline int _0x8358A8449AB90357(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8358a8449ab90357ULL, any0);
+}
+inline void _0x8362737567DEB4D1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8362737567deb4d1ULL, i0);
+}
+inline Base::Any _0x83680C18D6BD6BBF(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x83680c18d6bd6bbfULL, i0, ref1);
+}
+inline void _0x8391FDAE5B27208F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8391fdae5b27208fULL);
+}
+inline void _0x839E2CE34F6E837D(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x839e2ce34f6e837dULL, any0);
+}
+inline void _0x83B0DF0FFCBE9C28(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x83b0df0ffcbe9c28ULL, i0, i1);
+}
+inline Base::Vector3 _0x83BA93D87006F38E(Base::Vector3 vec0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x83ba93d87006f38eULL, vec0, f1);
+}
+inline void _0x83EC5DAEB55542D8(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x83ec5daeb55542d8ULL, vehicle0, b1);
+}
+inline int _0x842F0FB46148CDC9(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x842f0fb46148cdc9ULL, i0);
+}
+inline void _0x8453F121B238CB53(Base::Ped ped0, Base::Ped ped1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8453f121b238cb53ULL, ped0, ped1);
+}
+inline bool _0x8459F1A210ACB326(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8459f1a210acb326ULL, i0, any1);
+}
+inline bool _0x84760FFBBA83E5AF() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x84760ffbba83e5afULL);
+}
+inline void _0x848A876352892F16(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x848a876352892f16ULL, b0);
+}
+inline Base::Any _0x8494376A48A2BF5C(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8494376a48a2bf5cULL, i0, i1);
+}
+inline void _0x84A34B66F4F04D1E(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x84a34b66f4f04d1eULL, ped0, i1);
+}
+inline bool _0x84CF02E7B3799D9D() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x84cf02e7b3799d9dULL);
+}
+inline int _0x84DF289BC5755C43(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x84df289bc5755c43ULL, i0);
+}
+inline void _0x8508E2CB3193B91F(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8508e2cb3193b91fULL, any0);
+}
+inline bool _0x850F4949D168964B(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x850f4949d168964bULL, vehicle0);
+}
+inline int _0x85225889AB617288(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x85225889ab617288ULL, i0, ref1);
+}
+inline void _0x8540D7475BA32A23(std::uint32_t hash0, Base::Ped ped1, Base::Ped ped2, std::uint32_t hash3, float f4, bool b5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8540d7475ba32a23ULL, hash0, ped1, ped2, hash3, f4, b5);
+}
+inline void _0x85681B14BD101642(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x85681b14bd101642ULL, i0);
+}
+inline void _0x85733301156C236F(Base::Ped ped0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x85733301156c236fULL, ped0, b1, b2);
+}
+inline void _0x857775369522F3A0(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x857775369522f3a0ULL, b0);
+}
+inline void _0x85A10BF3EBDBDE7A() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x85a10bf3ebdbde7aULL);
+}
+inline Base::Entity _0x85AE99BD03132B2C(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x85ae99bd03132b2cULL, i0, i1, i2);
+}
+inline bool _0x85D9F0FEF9001AA5(int i0, int i1, int i2, int i3, Base::Any* ref4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x85d9f0fef9001aa5ULL, i0, i1, i2, i3, ref4);
+}
+inline void _0x85DD325BCE8D9E28(bool b0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x85dd325bce8d9e28ULL, b0, f1, f2);
+}
+inline Base::Any _0x85F32F00ECA27047(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x85f32f00eca27047ULL, i0);
+}
+inline void _0x85F3D981AA4FEC6E(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x85f3d981aa4fec6eULL, any0);
+}
+inline void _0x8618285D86AEC909(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8618285d86aec909ULL, ped0, i1);
+}
+inline void _0x8637ED34701B9A10(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8637ed34701b9a10ULL, i0, i1);
+}
+inline void _0x86627FEF930149FE(int i0, Base::Ped ped1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x86627fef930149feULL, i0, ped1);
+}
+inline void _0x8667064CC3AD657D(Base::Ped ped0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8667064cc3ad657dULL, ped0, i1, i2);
+}
+inline void _0x868B9264EC2C9BAA() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x868b9264ec2c9baaULL);
+}
+inline std::uint32_t _0x869C1F4818C690F1(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x869c1f4818c690f1ULL, vehicle0);
+}
+inline void _0x86C2F731EA528E4D(Base::Entity entity0, int i1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x86c2f731ea528e4dULL, entity0, i1, entity2);
+}
+inline void _0x86D46EAE7127A875(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x86d46eae7127a875ULL, ped0, i1);
+}
+inline Base::Vector3 _0x86E980AF00D63A34(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x86e980af00d63a34ULL, i0, i1, i2);
+}
+inline void _0x86F40BC640AB7F07(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x86f40bc640ab7f07ULL, i0, b1);
+}
+inline void _0x86F7B27E53A30C34(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x86f7b27e53a30c34ULL, entity0, b1);
+}
+inline Base::Any _0x873F10C9063A3585(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x873f10c9063a3585ULL, i0);
+}
+inline void _0x87417DE2610632F0(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x87417de2610632f0ULL, i0, b1);
+}
+inline float _0x874FA571DF2E3C4B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x874fa571df2e3c4bULL, i0);
+}
+inline void _0x878D83ABCF43CA9F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x878d83abcf43ca9fULL, i0);
+}
+inline void _0x8790E747CED66069(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8790e747ced66069ULL, i0, i1);
+}
+inline void _0x879D40B162C2AFA6(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x879d40b162c2afa6ULL, ped0);
+}
+inline Base::Any _0x87B39BF60F47B847(Base::Any* ref0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x87b39bf60f47b847ULL, ref0, any1);
+}
+inline void _0x8800EF23D36DDD49(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8800ef23d36ddd49ULL, any0);
+}
+inline int _0x8822848B713C385E(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8822848b713c385eULL, ped0, i1);
+}
+inline float _0x8831E3130CC3E2F3(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x8831e3130cc3e2f3ULL, i0);
+}
+inline int _0x883D8E165F579543() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x883d8e165f579543ULL);
+}
+inline int _0x883D8E175F579543() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x883d8e175f579543ULL);
+}
+inline int _0x883D8E185F579543() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x883d8e185f579543ULL);
+}
+inline Base::Entity _0x884A4CF4F8B77332(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x884a4cf4f8b77332ULL, any0);
+}
+inline void _0x8852786E0E699005(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8852786e0e699005ULL, ped0, any1);
+}
+inline int _0x8869149D210074DD(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8869149d210074ddULL, i0);
+}
+inline void _0x88C196C67D49FB05(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x88c196c67d49fb05ULL, ped0, b1);
+}
+inline void _0x88DEDACFB3A4908C(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, Base::Any any7, Base::Any any8, Base::Any any9, Base::Any* ref10, Base::Any any11, Base::Any any12, Base::Any any13) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x88dedacfb3a4908cULL, outVec0, any1, ref2, any3, any4, any5, any6, any7, any8, any9, ref10, any11, any12, any13);
+}
+inline void _0x88FE6F8BBBDA6E46(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x88fe6f8bbbda6e46ULL, i0);
+}
+inline Base::Any _0x890F22D957C86D4B() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x890f22d957c86d4bULL);
+}
+inline void _0x8935AEE02C9B7EE4(Base::Vector3 vec0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8935aee02c9b7ee4ULL, vec0, i1);
+}
+inline bool _0x895D8AE7D61C50ED() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x895d8ae7d61c50edULL);
+}
+inline bool _0x895DCFB4698674C9(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x895dcfb4698674c9ULL, ped0, i1);
+}
+inline bool _0x898283EB3310D61C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x898283eb3310d61cULL, i0);
+}
+inline int _0x89A26B655BE4EE2C(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x89a26b655be4ee2cULL, i0, ref1);
+}
+inline void _0x89BDC75BE9528797(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x89bdc75be9528797ULL, ped0, i1);
+}
+inline void _0x89D1EBF498A64119(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x89d1ebf498a64119ULL, entity0);
+}
+inline bool _0x89DB83537C66BE27(Base::Vector3 vec0, Base::Vector3 vec1, bool b2, bool b3, bool b4, bool b5, bool b6, Base::Entity entity7, bool b8) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x89db83537c66be27ULL, vec0, vec1, b2, b3, b4, b5, b6, entity7, b8);
+}
+inline Base::Any _0x89DBDF4C7826D5EE(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x89dbdf4c7826d5eeULL, i0, b1);
+}
+inline int _0x89E617DC04FBE9CF(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x89e617dc04fbe9cfULL, i0, i1);
+}
+inline Base::Any _0x89ED4E3CEB6ADDBD(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x89ed4e3ceb6addbdULL, i0);
+}
+inline void _0x8A0947B3918CD635(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8a0947b3918cd635ULL, ped0);
+}
+inline void _0x8A1A5522F534D835() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8a1a5522f534d835ULL);
+}
+inline void _0x8A3BB2FCB3507760(Base::Entity entity0, Base::Vector3 vec1, bool b2, bool b3, bool b4, float f5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8a3bb2fcb3507760ULL, entity0, vec1, b2, b3, b4, f5);
+}
+inline void _0x8A6F13E7CB1538E6(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8a6f13e7cb1538e6ULL, entity0, i1, b2);
+}
+inline void _0x8A9EF83DB9739893(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8a9ef83db9739893ULL, ped0, b1);
+}
+inline void _0x8AA8F2901B2AADEC(std::uint32_t hash0, int i1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8aa8f2901b2aadecULL, hash0, i1, any2, any3, any4, any5);
+}
+inline void _0x8AC5E6383DD0BCAC(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8ac5e6383dd0bcacULL, ped0, i1);
+}
+inline void _0x8AD855D3DD3A1589(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8ad855d3dd3a1589ULL, i0);
+}
+inline bool _0x8AE0D845F1506E70(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8ae0d845f1506e70ULL, ped0);
+}
+inline int _0x8AF34C79C135154E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8af34c79c135154eULL, i0);
+}
+inline void _0x8AFBFE47C719B4D7(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8afbfe47c719b4d7ULL, entity0);
+}
+inline bool _0x8B0CFD21E25B51C4(Base::Any any0, Base::Any any1, Base::Any any2, int i3, int i4, Base::Entity entity5, bool b6) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8b0cfd21e25b51c4ULL, any0, any1, any2, i3, i4, entity5, b6);
+}
+inline void _0x8B6E7A69382F1CE0(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8b6e7a69382f1ce0ULL, any0, i1);
+}
+inline void _0x8B892584415E06FD(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8b892584415e06fdULL, i0);
+}
+inline int _0x8B8AE2175CD2651A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8b8ae2175cd2651aULL, i0);
+}
+inline void _0x8B9AAE89F3C6D24C(Base::Vector3 vec0, float f1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8b9aae89f3c6d24cULL, vec0, f1, i2);
+}
+inline bool _0x8BA6C1B45C849525(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8ba6c1b45c849525ULL, i0);
+}
+inline Base::Any _0x8BA8C1C246006184(std::uint32_t hash0, std::uint32_t hash1, int i2, Base::Any any3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8ba8c1c246006184ULL, hash0, hash1, i2, any3, i4);
+}
+inline bool _0x8BAF5C1B28EA8D8D(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8baf5c1b28ea8d8dULL, i0, i1);
+}
+inline void _0x8BB3AB79D08FB71F(int i0, int i1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8bb3ab79d08fb71fULL, i0, i1, i2, i3);
+}
+inline void _0x8BC6A2173E689D38(int i0, bool b1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8bc6a2173e689d38ULL, i0, b1, i2);
+}
+inline void _0x8BEF648E427E71EE(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8bef648e427e71eeULL, i0, i1, i2);
+}
+inline bool _0x8C17104C8C667C32(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8c17104c8c667c32ULL, i0, i1, ref2);
+}
+inline void _0x8C2CE1A84EECE381(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8c2ce1a84eece381ULL, i0);
+}
+inline int _0x8C2E59018695AB61(Base::Entity entity0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8c2e59018695ab61ULL, entity0, i1, b2);
+}
+inline bool _0x8C34ACCDBCC0A7F5(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8c34accdbcc0a7f5ULL, i0, ref1);
+}
+inline void _0x8C39ACC2F779164D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8c39acc2f779164dULL, i0);
+}
+inline bool _0x8C3B1C2AAB1A95DF(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8c3b1c2aab1a95dfULL, i0, i1, ref2);
+}
+inline void _0x8C75F7D783AEE16E(Base::Ped ped0, Base::Ped ped1, Base::Ped ped2, int i3, std::uint32_t hash4, int i5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8c75f7d783aee16eULL, ped0, ped1, ped2, i3, hash4, i5);
+}
+inline int _0x8C811EE775562FF5(int i0, Base::Vector3 vec1, float f2, int i3, int i4, int i5, bool b6) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8c811ee775562ff5ULL, i0, vec1, f2, i3, i4, i5, b6);
+}
+inline void _0x8CABC09D884F1D98(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8cabc09d884f1d98ULL, i0, i1);
+}
+inline bool _0x8CB2BC12796D1755(Base::Ped ped0, Base::Any* ref1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8cb2bc12796d1755ULL, ped0, ref1, i2);
+}
+inline void _0x8CC2E8FC66770666() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8cc2e8fc66770666ULL);
+}
+inline void _0x8CE5AE8F25EDCFF7(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8ce5ae8f25edcff7ULL, vehicle0);
+}
+inline bool _0x8D0258883745CB4F(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8d0258883745cb4fULL, i0, ref1);
+}
+inline int _0x8D0C84EEE94B8C82(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8d0c84eee94b8c82ULL, i0);
+}
+inline bool _0x8D195A833E7B9681(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8d195a833e7b9681ULL, vehicle0);
+}
+inline Base::Any _0x8D383C0A47FA2ECC(Base::Vector3 vec0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8d383c0a47fa2eccULL, vec0, i1, any2, i3);
+}
+inline Base::Any _0x8D3BF9249A7145EE(Base::Any any0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8d3bf9249a7145eeULL, any0, any1, i2);
+}
+inline void _0x8D4C9CA7B13B15D0(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d4c9ca7b13b15d0ULL, ped0, i1);
+}
+inline Base::Any _0x8D57FCA15522B1C4(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x8d57fca15522b1c4ULL, i0, i1, any2, i3);
+}
+inline void _0x8D7996B61B2A921B(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d7996b61b2a921bULL, ped0, hash1);
+}
+inline int _0x8D79ED3867FA90AD(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8d79ed3867fa90adULL, ref0);
+}
+inline void _0x8D7FC24751107432(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d7fc24751107432ULL, i0);
+}
+inline bool _0x8D855A807AA0B5BB(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8d855a807aa0b5bbULL, i0, i1, any2, i3);
+}
+inline int _0x8D85DF810E9C5634(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8d85df810e9c5634ULL, i0);
+}
+inline void _0x8D8F3FA93F9BF140(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8d8f3fa93f9bf140ULL, f0);
+}
+inline bool _0x8DB981B67C2A6B29(Base::Ped ped0, bool b1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8db981b67c2a6b29ULL, ped0, b1, b2);
+}
+inline int _0x8DF6C5F2C685DE34(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8df6c5f2c685de34ULL, i0);
+}
+inline void _0x8E362010C40045F2(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8e362010c40045f2ULL, entity0, i1, b2);
+}
+inline bool _0x8E6BEA54E2E4BB72(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8e6bea54e2e4bb72ULL, ped0);
+}
+inline void _0x8E7C399BC0AADA18(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8e7c399bc0aada18ULL, i0);
+}
+inline void _0x8E837F46F857E020(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, int i6, bool b7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8e837f46f857e020ULL, outVec0, any1, ref2, any3, any4, any5, i6, b7);
+}
+inline bool _0x8E92571EF628502C(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8e92571ef628502cULL, ped0, i1);
+}
+inline bool _0x8EB367D7044B2F79(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8eb367d7044b2f79ULL, i0);
+}
+inline int _0x8EF2A9CC2B86553B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8ef2a9cc2b86553bULL, i0);
+}
+inline float _0x8F093A0F13461EC2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x8f093a0f13461ec2ULL, i0);
+}
+inline int _0x8F48D5374B35B565(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x8f48d5374b35b565ULL, entity0);
+}
+inline void _0x8F569CB89CA9B778(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8f569cb89ca9b778ULL, i0, f1);
+}
+inline void _0x8F6C949BE6E14A40(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8f6c949be6e14a40ULL, any0);
+}
+inline bool _0x8FA3EB75D0CF4B5B(Base::Any any0, Base::Any any1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8fa3eb75d0cf4b5bULL, any0, any1, ref2);
+}
+inline bool _0x8FB1D17D678986D9(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8fb1d17d678986d9ULL, i0, i1, any2, i3);
+}
+inline bool _0x8FC37BBA67E67836(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8fc37bba67e67836ULL, i0, i1, any2, i3);
+}
+inline bool _0x8FDF54E53E8E7186(std::uint32_t hash0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x8fdf54e53e8e7186ULL, hash0, hash1);
+}
+inline void _0x8FED2AE3D1F94C3E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x8fed2ae3d1f94c3eULL, i0);
+}
+inline std::uint32_t _0x8FEF5D9811B475D3(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x8fef5d9811b475d3ULL, i0);
+}
+inline void _0x9016459C981FF906(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9016459c981ff906ULL, ped0);
+}
+inline void _0x901C13EBF2873B42() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x901c13ebf2873b42ULL);
+}
+inline int _0x9021C1961FBF4B10() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9021c1961fbf4b10ULL);
+}
+inline void _0x903D65451CCA559A(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x903d65451cca559aULL, f0);
+}
+inline void _0x9057E2A16DD88D98(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9057e2a16dd88d98ULL, vehicle0, b1);
+}
+inline void _0x9069370E191C5863(Base::Any any0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9069370e191c5863ULL, any0, ref1);
+}
+inline bool _0x908357481A817D45(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x908357481a817d45ULL, i0);
+}
+inline bool _0x9083BA7FACB63D4C() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9083ba7facb63d4cULL);
+}
+inline void _0x908FD97ABB8ECB62(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x908fd97abb8ecb62ULL, entity0);
+}
+inline void _0x90AC4FB7C2836E4D(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x90ac4fb7c2836e4dULL, entity0);
+}
+inline void _0x90AF79FF69428A0E(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x90af79ff69428a0eULL, ref0);
+}
+inline std::uint32_t _0x90B4E77CC07D8C75(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x90b4e77cc07d8c75ULL, i0);
+}
+inline bool _0x90D0F9EF97816486(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x90d0f9ef97816486ULL, i0, i1);
+}
+inline float _0x90F8BA5B0E2D4FCE(float f0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x90f8ba5b0e2d4fceULL, f0);
+}
+inline void _0x912443527F91A3A9(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x912443527f91a3a9ULL, i0, i1);
+}
+inline bool _0x9149E478C9BDF1F4(int i0, Base::Any any1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9149e478c9bdf1f4ULL, i0, any1, any2);
+}
+inline void _0x9153EDBE7629FB58(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9153edbe7629fb58ULL, i0);
+}
+inline void _0x916477ADD9DAFE41(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x916477add9dafe41ULL, i0, hash1);
+}
+inline std::uint32_t _0x916768C5DC5526AD(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x916768c5dc5526adULL, ped0, b1);
+}
+inline Base::Entity _0x9170E0AFEAD12E4A(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x9170e0afead12e4aULL, i0, i1);
+}
+inline void _0x91753F641F5D1848(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x91753f641f5d1848ULL, entity0, entity1);
+}
+inline bool _0x91C24DBF39E12254(int i0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x91c24dbf39e12254ULL, i0, i1, b2);
+}
+inline bool _0x91C3DD274DB23C2B(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x91c3dd274db23c2bULL, vehicle0);
+}
+inline bool _0x91C7DC428878E14F() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x91c7dc428878e14fULL);
+}
+inline void _0x91C88489A4B3C205(Base::Entity entity0, bool b1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x91c88489a4b3c205ULL, entity0, b1, i2);
+}
+inline Base::Any _0x92024E199580110E() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x92024e199580110eULL);
+}
+inline float _0x920A74A242761CEA(int i0, bool b1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x920a74a242761ceaULL, i0, b1, b2, b3);
+}
+inline void _0x920EFDFEADD08B9C(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x920efdfeadd08b9cULL, ped0, i1);
+}
+inline bool _0x921B8B8F86AFFA74(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x921b8b8f86affa74ULL, i0, i1);
+}
+inline void _0x92401802BD470FED(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x92401802bd470fedULL, i0);
+}
+inline Base::Entity _0x924D50736A78FDA3(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x924d50736a78fda3ULL, i0, i1);
+}
+inline void _0x925DAE1ED40BB5A1(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x925dae1ed40bb5a1ULL, ref0);
+}
+inline void _0x926CFE74D7BCB3C4(int i0, int i1, int i2, int i3, Base::Entity entity4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x926cfe74d7bcb3c4ULL, i0, i1, i2, i3, entity4);
+}
+inline Base::Any _0x9278B505EEAE400F(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x9278b505eeae400fULL, any0, any1);
+}
+inline bool _0x9280FD4026166EFA(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9280fd4026166efaULL, entity0, i1);
+}
+inline int _0x92C37C7C312577E2(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x92c37c7c312577e2ULL, any0);
+}
+inline int _0x92C93F43E72CA7D7() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x92c93f43e72ca7d7ULL);
+}
+inline bool _0x92CC222DF2B386FC(std::uint32_t hash0, std::uint32_t hash1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x92cc222df2b386fcULL, hash0, hash1, any2);
+}
+inline void _0x92F2DD116F2B61B8(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x92f2dd116f2b61b8ULL, i0);
+}
+inline void _0x931FB9A64F52A3C5(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x931fb9a64f52a3c5ULL, any0);
+}
+inline void _0x93245F0797E99747(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x93245f0797e99747ULL, ped0, i1);
+}
+inline void _0x9329D1192BF3BB2D(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9329d1192bf3bb2dULL, vehicle0, i1);
+}
+inline void _0x9347F6ECD4C10884(int i0, int i1, float f2, int i3, float f4, float f5, float f6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9347f6ecd4c10884ULL, i0, i1, f2, i3, f4, f5, f6);
+}
+inline int _0x9385820775FF5704(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9385820775ff5704ULL, i0, i1);
+}
+inline bool _0x93A628ADC1909628(std::uint32_t hash0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x93a628adc1909628ULL, hash0, hash1);
+}
+inline bool _0x93AB182059BE0264(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x93ab182059be0264ULL, entity0, i1);
+}
+inline void _0x93ABE68735F453C8(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x93abe68735f453c8ULL, i0);
+}
+inline float _0x93C629215C54A852(Base::Vehicle vehicle0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x93c629215c54a852ULL, vehicle0, hash1);
+}
+inline void _0x93CA7214A2F6FBF2(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x93ca7214a2f6fbf2ULL, ped0, f1);
+}
+inline float _0x93D7D93C96518E53(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x93d7d93c96518e53ULL, entity0);
+}
+inline std::uint32_t _0x93E605BB2CA1AE3F() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x93e605bb2ca1ae3fULL);
+}
+inline void _0x93E73E756813D1D1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x93e73e756813d1d1ULL, i0);
+}
+inline void _0x9477CE7F7543E254(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9477ce7f7543e254ULL, i0);
+}
+inline bool _0x948B09AA2AC2853C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x948b09aa2ac2853cULL, i0);
+}
+inline int _0x9490C558468C28BD(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9490c558468c28bdULL, i0);
+}
+inline void _0x94A25E5BB1EDF88E(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x94a25e5bb1edf88eULL, i0, any1);
+}
+inline void _0x94A74E5AE05FE832(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x94a74e5ae05fe832ULL, i0);
+}
+inline Base::Vector3 _0x94B7B94C14707DBF(float f0, Base::Vector3 vec1, Base::Vector3 vec2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0x94b7b94c14707dbfULL, f0, vec1, vec2);
+}
+inline void _0x94C7B901D0D198CD() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x94c7b901d0d198cdULL);
+}
+inline float _0x94EEF9AB986182A1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x94eef9ab986182a1ULL, i0);
+}
+inline int _0x9504A68AF6E55DAB(int i0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9504a68af6e55dabULL, i0, vec1);
+}
+inline Base::Any _0x9537FF710F2109A1(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x9537ff710f2109a1ULL, entity0);
+}
+inline bool _0x954E99E9B5AD21EC(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x954e99e9b5ad21ecULL, ped0);
+}
+inline bool _0x9552894B7CC68A7F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9552894b7cc68a7fULL, i0);
+}
+inline float _0x955C8F255C4B8419(float f0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x955c8f255c4b8419ULL, f0);
+}
+inline void _0x95FBCAB45144FE29(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x95fbcab45144fe29ULL, ped0);
+}
+inline std::uint32_t _0x9608BA7361EBD265(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x9608ba7361ebd265ULL, i0);
+}
+inline void _0x9610BF2F2B098A0D(Base::Entity entity0, int i1, Base::Ped ped2, int i3, std::uint32_t hash4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9610bf2f2b098a0dULL, entity0, i1, ped2, i3, hash4);
+}
+inline void _0x96291E167A78F88C() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x96291e167a78f88cULL);
+}
+inline bool _0x964673CA0A45364F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x964673ca0a45364fULL, i0);
+}
+inline void _0x9649072BAF011119(int i0, Base::Entity entity1, Base::Vector3 vec2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9649072baf011119ULL, i0, entity1, vec2);
+}
+inline void _0x965193DF5816D9E3(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x965193df5816d9e3ULL, i0);
+}
+inline void _0x9666E63C9AF239FB(Base::Entity entity0, int i1, int i2, int i3, Base::Entity entity4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9666e63c9af239fbULL, entity0, i1, i2, i3, entity4);
+}
+inline void _0x967A55034874451C(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x967a55034874451cULL, hash0, i1);
+}
+inline void _0x96963E57B68D659A(int i0, int i1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, Base::Any any7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x96963e57b68d659aULL, i0, i1, any2, any3, any4, any5, any6, any7);
+}
+inline void _0x969EC4B3DBF5952A(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x969ec4b3dbf5952aULL, ped0, hash1);
+}
+inline Base::Entity _0x96B4308CDB2AFE46() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x96b4308cdb2afe46ULL);
+}
+inline void _0x96C64CAEA84EF45C() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x96c64caea84ef45cULL);
+}
+inline bool _0x96D7EF6B315A0371(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x96d7ef6b315a0371ULL, i0);
+}
+inline bool _0x96E960A6566F49B5(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x96e960a6566f49b5ULL, ped0, i1);
+}
+inline void _0x96EBBC979964A1E8(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x96ebbc979964a1e8ULL, hash0);
+}
+inline void _0x96ECCB0515355B5A() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x96eccb0515355b5aULL);
+}
+inline bool _0x96F1441FCF093B9A(Base::Ped ped0, Base::Vector3 vec1, float f2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x96f1441fcf093b9aULL, ped0, vec1, f2);
+}
+inline void _0x970900E5BAE85721(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x970900e5bae85721ULL, i0);
+}
+inline void _0x971B9E922E84EFBD(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x971b9e922e84efbdULL, i0);
+}
+inline Base::Any _0x972F65B47FA3C102(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x972f65b47fa3c102ULL, any0, any1);
+}
+inline Base::Any _0x973D9118C2C1C3D6() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x973d9118c2c1c3d6ULL);
+}
+inline void _0x9742203B2FF3D67C(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9742203b2ff3d67cULL, i0, i1);
+}
+inline void _0x975A19DEEE7F7124(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x975a19deee7f7124ULL, vehicle0, f1);
+}
+inline void _0x977B4F1DC245AD87(Base::Entity entity0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x977b4f1dc245ad87ULL, entity0, hash1);
+}
+inline void _0x97A08EC5E58CA267(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x97a08ec5e58ca267ULL, ped0, i1, b2);
+}
+inline int _0x97A19F4DC914609B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x97a19f4dc914609bULL, i0);
+}
+inline int _0x97A994169AF43049() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x97a994169af43049ULL);
+}
+inline bool _0x97C581BE878EAE8C(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x97c581be878eae8cULL, vehicle0, i1);
+}
+inline void _0x97EAFF1094810C75(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x97eaff1094810c75ULL, i0, i1);
+}
+inline bool _0x97EEEEFD6783B02A() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x97eeeefd6783b02aULL);
+}
+inline bool _0x97EF00AE2929FDB1(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x97ef00ae2929fdb1ULL, i0, i1);
+}
+inline std::uint32_t _0x980649006A81A193(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x980649006a81a193ULL, any0);
+}
+inline std::uint32_t _0x9816D9FFE7914407() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x9816d9ffe7914407ULL);
+}
+inline int _0x9818AC1135F0161E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9818ac1135f0161eULL, i0);
+}
+inline bool _0x985F76BAEAD4B959(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x985f76baead4b959ULL, i0);
+}
+inline void _0x98681D8AAD9781C2(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x98681d8aad9781c2ULL, i0, i1);
+}
+inline void _0x9873BFAF9451F639(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9873bfaf9451f639ULL, i0, i1, i2);
+}
+inline bool _0x9887ABBBBA8F8913(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9887abbbba8f8913ULL, i0, any1);
+}
+inline bool _0x989C88F1B5DBE932(int i0, int i1, Base::Any* ref2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x989c88f1b5dbe932ULL, i0, i1, ref2, i3);
+}
+inline bool _0x98D2B14C164B654D(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x98d2b14c164b654dULL, ped0, b1);
+}
+inline void _0x98D4E85898651331(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x98d4e85898651331ULL, i0, i1, i2);
+}
+inline int _0x98DF1D7AC33CD18C(int i0, Base::Vector3 vec1, Base::Vector3 vec2, float f3, bool b4, bool b5, bool b6, bool b7, int i8) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x98df1d7ac33cd18cULL, i0, vec1, vec2, f3, b4, b5, b6, b7, i8);
+}
+inline void _0x9904591EFCC89B2E(Base::Entity entity0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9904591efcc89b2eULL, entity0, any1);
+}
+inline int _0x9914C97A3B571487() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9914c97a3b571487ULL);
+}
+inline void _0x992FCF3F04AF2EBD(int i0, int i1, Base::Vector3 vec2, Base::Vector3 vec3, Base::Vector3 vec4, float f5, float f6, float f7, bool b8) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x992fcf3f04af2ebdULL, i0, i1, vec2, vec3, vec4, f5, f6, f7, b8);
+}
+inline void _0x994D249873256FCA(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x994d249873256fcaULL, hash0, i1);
+}
+inline bool _0x996762451A138FFA(int i0, float f1, Base::Any* ref2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x996762451a138ffaULL, i0, f1, ref2, any3);
+}
+inline void _0x9969DAA0EF7B46F3(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9969daa0ef7b46f3ULL, ped0);
+}
+inline void _0x998A94AA11CD5714(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x998a94aa11cd5714ULL, i0, i1);
+}
+inline Base::Any _0x99933F39324E25B7(int i0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0x99933f39324e25b7ULL, i0, any1, any2, any3, any4);
+}
+inline bool _0x99AD1AF85893C271(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x99ad1af85893c271ULL, i0, i1);
+}
+inline void _0x99B14885FE70BBDB(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x99b14885fe70bbdbULL, f0);
+}
+inline void _0x99C31C733F25BFC5(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x99c31c733f25bfc5ULL, ped0);
+}
+inline void _0x9A32FF9998EAE7BC(std::uint32_t hash0, int i1, int i2, int i3, int i4, bool b5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9a32ff9998eae7bcULL, hash0, i1, i2, i3, i4, b5);
+}
+inline bool _0x9A57564FCCB72942(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9a57564fccb72942ULL, i0);
+}
+inline std::uint32_t _0x9A7476CB0B95515E(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x9a7476cb0b95515eULL, i0, any1);
+}
+inline void _0x9A7EE6A1D6661AD0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9a7ee6a1d6661ad0ULL, i0);
+}
+inline float _0x9A87E367ADB62BA4(int i0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x9a87e367adb62ba4ULL, i0, f1);
+}
+inline int _0x9AB9EA8A6F0865EC(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9ab9ea8a6f0865ecULL, ped0);
+}
+inline bool _0x9AC287AEF48E7994(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9ac287aef48e7994ULL, i0);
+}
+inline void _0x9AC9E12458B86049(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9ac9e12458b86049ULL, entity0, b1);
+}
+inline bool _0x9AD9ECF1F2C77EED(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9ad9ecf1f2c77eedULL, entity0, i1, i2);
+}
+inline void _0x9B10D2F10DC7C11E(int i0, Base::Entity entity1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9b10d2f10dc7c11eULL, i0, entity1, any2);
+}
+inline void _0x9B1C7A04C6E4296C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9b1c7a04c6e4296cULL, i0);
+}
+inline void _0x9B59BE8D75811EA2(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9b59be8d75811ea2ULL, b0);
+}
+inline void _0x9B600506AF390D26(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9b600506af390d26ULL, i0);
+}
+inline void _0x9B68CBAF97FBC591(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9b68cbaf97fbc591ULL, ped0, hash1);
+}
+inline void _0x9B712EB409038D31(Base::Any any0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9b712eb409038d31ULL, any0, any1, i2);
+}
+inline void _0x9BAAB367846C7BE1(Base::Ped ped0, Base::Any any1, std::uint32_t hash2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9baab367846c7be1ULL, ped0, any1, hash2, b3);
+}
+inline bool _0x9BBE0965B5E99A20() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9bbe0965b5e99a20ULL);
+}
+inline bool _0x9BD692EF6B654CDC(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9bd692ef6b654cdcULL, i0, i1, any2);
+}
+inline bool _0x9BD7612F1564857B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9bd7612f1564857bULL, i0);
+}
+inline Base::Entity _0x9BF5426069120B2A(Base::Vector3 vec0, float f1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0x9bf5426069120b2aULL, vec0, f1, any2, i3);
+}
+inline void _0x9BFDBBCCD9146AD2(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9bfdbbccd9146ad2ULL, i0);
+}
+inline void _0x9C03F8DA7678F4D7(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9c03f8da7678f4d7ULL, b0);
+}
+inline void _0x9C0B22273BD19545(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9c0b22273bd19545ULL, hash0, i1);
+}
+inline void _0x9C14A58ACAFF1F22(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9c14a58acaff1f22ULL, b0);
+}
+inline bool _0x9C19A5E2E977D6C3(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9c19a5e2e977d6c3ULL, i0);
+}
+inline void _0x9C29E2041DC3644D(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9c29e2041dc3644dULL, i0, i1);
+}
+inline bool _0x9C2D28FB1F9C1F71(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9c2d28fb1f9c1f71ULL, i0, any1);
+}
+inline bool _0x9C41AE345C272F36(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9c41ae345c272f36ULL, any0, i1);
+}
+inline bool _0x9C96C0E5219EB926(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9c96c0e5219eb926ULL, i0, i1);
+}
+inline void _0x9C98EADF5915924A() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9c98eadf5915924aULL);
+}
+inline std::uint32_t _0x9CC1940246AC4957(Base::Vector3 vec0, float f1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x9cc1940246ac4957ULL, vec0, f1, b2, b3);
+}
+inline void _0x9CC36EC490BF8052(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9cc36ec490bf8052ULL, outVec0, any1, ref2, any3, any4, any5);
+}
+inline bool _0x9CF6E8769F46145F() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9cf6e8769f46145fULL);
+}
+inline bool _0x9D116AD25640C507(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9d116ad25640c507ULL, ped0);
+}
+inline bool _0x9D19D207FE70CF28(Base::Ped ped0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9d19d207fe70cf28ULL, ped0, ref1);
+}
+inline void _0x9D63480FCE794239(bool b0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9d63480fce794239ULL, b0, i1);
+}
+inline void _0x9D88EF5E0845B08C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9d88ef5e0845b08cULL, i0);
+}
+inline void _0x9D9CD2CF2AE9AF0E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9d9cd2cf2ae9af0eULL);
+}
+inline int _0x9DBD999782D7B7F1(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9dbd999782d7b7f1ULL, i0, entity1);
+}
+inline void _0x9DBF793AA7A8D112(std::uint32_t hash0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9dbf793aa7a8d112ULL, hash0, entity1);
+}
+inline bool _0x9DD1D317E14F1501(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9dd1d317e14f1501ULL, ref0);
+}
+inline void _0x9DE5429C2D9AB686(float f0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9de5429c2d9ab686ULL, f0, f1, f2);
+}
+inline bool _0x9DF3B998E4196A44(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9df3b998e4196a44ULL, i0, i1, i2, ref3);
+}
+inline void _0x9E6374B199417259(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9e6374b199417259ULL, b0);
+}
+inline std::uint32_t _0x9E6D7DBA958A3325(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0x9e6d7dba958a3325ULL, any0);
+}
+inline bool _0x9E7143820E68C2C3(int i0, int i1, Base::Vector3* outVec2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9e7143820e68c2c3ULL, i0, i1, outVec2);
+}
+inline float _0x9E8C7CE1C021404F(float f0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x9e8c7ce1c021404fULL, f0);
+}
+inline bool _0x9E8EDC53B061C128(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9e8edc53b061c128ULL, i0);
+}
+inline bool _0x9E97248D209BAC99() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9e97248d209bac99ULL);
+}
+inline int _0x9EB040991466AE6B(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0x9eb040991466ae6bULL, i0, i1, i2);
+}
+inline bool _0x9ED008F5E359FFF8(std::uint32_t hash0, std::uint32_t hash1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9ed008f5e359fff8ULL, hash0, hash1, i2);
+}
+inline void _0x9ED8C3C3883D9C74(Base::Any any0, Base::Any any1, int i2, Base::Entity entity3, Base::Any any4, Base::Any* ref5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9ed8c3c3883d9c74ULL, any0, any1, i2, entity3, any4, ref5);
+}
+inline void _0x9EFCFC119E5203FE() noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9efcfc119e5203feULL);
+}
+inline float _0x9F04FC8DDB7DC4CA(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0x9f04fc8ddb7dc4caULL, i0);
+}
+inline bool _0x9F09554B2B2A8CCD() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9f09554b2b2a8ccdULL);
+}
+inline void _0x9F0DA767C013CCBF(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9f0da767c013ccbfULL, i0, vec1);
+}
+inline bool _0x9F0E5AAAC37EC2B4(Base::Ped ped0, bool b1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9f0e5aaac37ec2b4ULL, ped0, b1, b2);
+}
+inline void _0x9F1FFE9FE0A16300(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9f1ffe9fe0a16300ULL, ped0, b1);
+}
+inline bool _0x9F46BFABE7E1C7B9(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9f46bfabe7e1c7b9ULL, entity0, entity1);
+}
+inline void _0x9F697509DF5DBD25(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9f697509df5dbd25ULL, entity0, entity1);
+}
+inline void _0x9F82522B74A82A30(Base::Object object0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9f82522b74a82a30ULL, object0, any1);
+}
+inline void _0x9F92467B100B1FDC(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9f92467b100b1fdcULL, i0);
+}
+inline bool _0x9FB305D8317CB29F(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0x9fb305d8317cb29fULL, ref0);
+}
+inline void _0xA029F63007796864(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa029f63007796864ULL, i0, b1);
+}
+inline void _0xA0384CDFEE91C91E(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa0384cdfee91c91eULL, hash0);
+}
+inline int _0xA0567FFC02A30D36(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa0567ffc02a30d36ULL, ped0);
+}
+inline void _0xA07CFB5742F38176(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa07cfb5742f38176ULL, i0, i1, b2);
+}
+inline bool _0xA090BB4E508ADB54(Base::Object object0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa090bb4e508adb54ULL, object0, ref1);
+}
+inline Base::Any _0xA0A1CFBB9A79C349(std::uint32_t hash0, bool b1, bool b2, bool b3, Base::Any any4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xa0a1cfbb9a79c349ULL, hash0, b1, b2, b3, any4, i5);
+}
+inline void _0xA0AE833CB17398C0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa0ae833cb17398c0ULL, i0);
+}
+inline void _0xA0B7BC9237C2D41B(Base::Vehicle vehicle0, bool b1, int i2, float f3, int i4, bool b5, bool b6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa0b7bc9237c2d41bULL, vehicle0, b1, i2, f3, i4, b5, b6);
+}
+inline bool _0xA0CB60782A68AC03() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa0cb60782a68ac03ULL);
+}
+inline bool _0xA0F855F83DB2884B(Base::Vector3 vec0, float f1, bool b2, bool b3, bool b4, Base::Any any5, Base::Any* ref6) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa0f855f83db2884bULL, vec0, f1, b2, b3, b4, any5, ref6);
+}
+inline void _0xA13EF22DF0391F39(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa13ef22df0391f39ULL, i0);
+}
+inline bool _0xA1619DB3AB5B9C6B(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa1619db3ab5b9c6bULL, ped0, i1);
+}
+inline void _0xA1F27C0D57E673AA(Base::Any any0, bool b1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa1f27c0d57e673aaULL, any0, b1, i2);
+}
+inline void _0xA222228308F4B874(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa222228308f4b874ULL, ped0, b1);
+}
+inline void _0xA23F519231AA0FDD(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa23f519231aa0fddULL, i0);
+}
+inline void _0xA27BA470752F9564(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa27ba470752f9564ULL, vehicle0, b1);
+}
+inline float _0xA2BA141A894AAF2E() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xa2ba141a894aaf2eULL);
+}
+inline int _0xA2BD4F18E965537B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa2bd4f18e965537bULL, i0);
+}
+inline bool _0xA2DB9D3C520E55C6(Base::Ped ped0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa2db9d3c520e55c6ULL, ped0, i1, b2);
+}
+inline int _0xA329CEFA3BB3FA7B(Base::Vector3 vec0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa329cefa3bb3fa7bULL, vec0, i1, i2);
+}
+inline void _0xA35DCD7409FEFE79(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa35dcd7409fefe79ULL, ref0);
+}
+inline float _0xA35FFAE3A19190C1(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xa35ffae3a19190c1ULL, any0);
+}
+inline bool _0xA39D75E25DCB8010(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa39d75e25dcb8010ULL, entity0);
+}
+inline void _0xA3A3D0595FE75ED1(int i0, Base::Ped ped1, int i2, int i3, int i4, bool b5, bool b6, bool b7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa3a3d0595fe75ed1ULL, i0, ped1, i2, i3, i4, b5, b6, b7);
+}
+inline int _0xA3C873D702F76FFD(Base::Vector3 vec0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa3c873d702f76ffdULL, vec0, i1);
+}
+inline void _0xA3DD97FFE6B3D281(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa3dd97ffe6b3d281ULL, ped0, i1);
+}
+inline void _0xA3F41E9C9B19696D(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa3f41e9c9b19696dULL, b0);
+}
+inline void _0xA3F8F2105652CAD0(std::uint32_t hash0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa3f8f2105652cad0ULL, hash0, entity1);
+}
+inline Base::Entity _0xA411D12C1B516328() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xa411d12c1b516328ULL);
+}
+inline std::uint32_t _0xA41BBA6BCF0EC57E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xa41bba6bcf0ec57eULL, i0);
+}
+inline bool _0xA427E8865CE9C046(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa427e8865ce9c046ULL, i0, i1, ref2);
+}
+inline bool _0xA438C806B972B667(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa438c806b972b667ULL, i0, ref1);
+}
+inline bool _0xA4426235FB123C00(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa4426235fb123c00ULL, ped0);
+}
+inline int _0xA45AD5720492E7C4() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa45ad5720492e7c4ULL);
+}
+inline void _0xA47B83E466CA7A14() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa47b83e466ca7a14ULL);
+}
+inline int _0xA484B343073ABC02(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa484b343073abc02ULL, i0, hash1);
+}
+inline Base::Any _0xA490361132B4E30A(int i0, Base::Any any1, Base::Any any2, bool b3, Base::Any any4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xa490361132b4e30aULL, i0, any1, any2, b3, any4, i5);
+}
+inline bool _0xA4B340BDB0255DE6(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa4b340bdb0255de6ULL, ped0);
+}
+inline void _0xA5016779EEC949E3(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa5016779eec949e3ULL, i0);
+}
+inline void _0xA515C2FD7B30A88F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa515c2fd7b30a88fULL, i0);
+}
+inline int _0xA536E843692D1ABF(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa536e843692d1abfULL, entity0);
+}
+inline void _0xA53751F6BC7AAB90(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa53751f6bc7aab90ULL, b0);
+}
+inline void _0xA5376627704B4511(float f0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa5376627704b4511ULL, f0, f1);
+}
+inline Base::Any _0xA55825FFCF7E16EF(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xa55825ffcf7e16efULL, ref0);
+}
+inline void _0xA5A37B524A8B714E(Base::Entity entity0, int i1, Base::Entity entity2, bool b3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa5a37b524a8b714eULL, entity0, i1, entity2, b3, b4);
+}
+inline int _0xA5B2BE144B19336C(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa5b2be144b19336cULL, ped0, i1);
+}
+inline bool _0xA5D62948F380AB65(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa5d62948f380ab65ULL, i0);
+}
+inline void _0xA5DA8EB6B033F543(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa5da8eb6b033f543ULL, i0);
+}
+inline void _0xA60E381EC1A27E66(Base::Any* ref0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa60e381ec1a27e66ULL, ref0, any1);
+}
+inline bool _0xA63AF79C781BB541(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa63af79c781bb541ULL, i0, i1);
+}
+inline void _0xA63E7E095D355162(Base::Any* ref0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa63e7e095d355162ULL, ref0, i1, b2);
+}
+inline void _0xA647587907CCC565(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa647587907ccc565ULL, vehicle0, f1);
+}
+inline Base::Any _0xA64EB6AE4C2C9799(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xa64eb6ae4c2c9799ULL, any0, any1);
+}
+inline Base::Entity _0xA6519DD076800888() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xa6519dd076800888ULL);
+}
+inline Base::Any _0xA68511918A064CEA(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xa68511918a064ceaULL, i0, ref1);
+}
+inline void _0xA69487C411F10BD8(int i0, int i1, float f2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa69487c411f10bd8ULL, i0, i1, f2, b3);
+}
+inline void _0xA695E3A53E47CFC5(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa695e3a53e47cfc5ULL, ped0, i1);
+}
+inline void _0xA69A47FF7FACE4E7(Base::Ped ped0, int i1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa69a47ff7face4e7ULL, ped0, i1, b2, b3);
+}
+inline void _0xA69C6CB4B1160F03() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa69c6cb4b1160f03ULL);
+}
+inline bool _0xA6B3CD9B125884DC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa6b3cd9b125884dcULL, i0);
+}
+inline void _0xA6B7FAA17851B238(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa6b7faa17851b238ULL, vehicle0, i1);
+}
+inline void _0xA6F162820AC173A1(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa6f162820ac173a1ULL, i0, ref1);
+}
+inline void _0xA6F645B457C34993(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa6f645b457c34993ULL, i0, i1);
+}
+inline float _0xA738577037841648(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xa738577037841648ULL, i0);
+}
+inline void _0xA752236B2DB6B400(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa752236b2db6b400ULL, outVec0, any1, ref2, any3, any4, any5, any6);
+}
+inline bool _0xA76AA64F6CC38FB0(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa76aa64f6cc38fb0ULL, i0, i1, i2);
+}
+inline bool _0xA7C0B864E78AE16B(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa7c0b864e78ae16bULL, i0, i1);
+}
+inline Base::Entity _0xA7C8BB82E66EA20D() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xa7c8bb82e66ea20dULL);
+}
+inline void _0xA7EBF496566D6210(Base::Entity entity0, int i1, std::uint32_t hash2, int i3, int i4, Base::Entity entity5, Base::Entity entity6, std::uint32_t hash7, float f8, bool b9) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa7ebf496566d6210ULL, entity0, i1, hash2, i3, i4, entity5, entity6, hash7, f8, b9);
+}
+inline void _0xA7FDE5C56C8ECF4A(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa7fde5c56c8ecf4aULL, i0, ref1);
+}
+inline bool _0xA811ABDA63DACBFC(int i0, Base::Any* ref1, Base::Any* ref2, Base::Vector3* outVec3, Base::Entity entity4, Base::Any* ref5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa811abda63dacbfcULL, i0, ref1, ref2, outVec3, entity4, ref5);
+}
+inline bool _0xA84D8DCE8C50DBB3(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa84d8dce8c50dbb3ULL, i0, i1, any2);
+}
+inline void _0xA863083947C9A379(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa863083947c9a379ULL, b0);
+}
+inline void _0xA87140F904F2F433(bool b0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa87140f904f2f433ULL, b0, i1, i2);
+}
+inline void _0xA880E58B7A250B3F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa880e58b7a250b3fULL);
+}
+inline void _0xA88707D5ED8AB5BA(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa88707d5ed8ab5baULL, ref0);
+}
+inline void _0xA8A34E5AC8A36D95(Base::Any any0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa8a34e5ac8a36d95ULL, any0, b1);
+}
+inline void _0xA8BD90BA1AD47A73(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa8bd90ba1ad47a73ULL, vehicle0);
+}
+inline bool _0xA8D6909BDF987ECD(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa8d6909bdf987ecdULL, i0);
+}
+inline void _0xA8D808BA0CA20D9C(Base::Any any0, Base::Any any1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa8d808ba0ca20d9cULL, any0, any1, f2);
+}
+inline int _0xA8DEA12430B4DBDA() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa8dea12430b4dbdaULL);
+}
+inline bool _0xA927CEBDEDC50CFB() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa927cebdedc50cfbULL);
+}
+inline void _0xA94B764BC661FD57(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa94b764bc661fd57ULL, vehicle0, ref1);
+}
+inline Base::Any _0xA959FDDA343677C8(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xa959fdda343677c8ULL, i0);
+}
+inline bool _0xA95AF82C238B2A71(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa95af82c238b2a71ULL, i0, i1);
+}
+inline void _0xA99153DE76E59E09(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xa99153de76e59e09ULL, i0);
+}
+inline bool _0xA998F96C4C70F6A3(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xa998f96c4c70f6a3ULL, i0);
+}
+inline int _0xA9B6118CA4C44E16(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, Base::Any any7) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xa9b6118ca4c44e16ULL, any0, any1, any2, any3, any4, any5, any6, any7);
+}
+inline void _0xAA022C2DAAC91D0E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaa022c2daac91d0eULL);
+}
+inline void _0xAA05BD7BCC3E29C1(const char* str0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaa05bd7bcc3e29c1ULL, str0);
+}
+inline void _0xAA47986C76046EAA(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaa47986c76046eaaULL, vehicle0, i1);
+}
+inline void _0xAA84235DDC85AA11() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaa84235ddc85aa11ULL);
+}
+inline int _0xAA9383B0DA81FB6C(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xaa9383b0da81fb6cULL, ref0);
+}
+inline void _0xAAB2F810D2AA2CDC(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaab2f810d2aa2cdcULL, ped0, hash1);
+}
+inline bool _0xAABEA727DE03C1ED(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaabea727de03c1edULL, i0);
+}
+inline bool _0xAAC8A97B64B0F9E2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaac8a97b64b0f9e2ULL, i0);
+}
+inline Base::Any _0xAACEC5D9D51B3526(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xaacec5d9d51b3526ULL, i0, any1, i2);
+}
+inline Base::Entity _0xAAD84E6D43647EEB(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xaad84e6d43647eebULL, i0, i1);
+}
+inline bool _0xAAF5D19F69153025(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaaf5d19f69153025ULL, i0);
+}
+inline bool _0xAAFE785D7DF794DE(std::uint32_t hash0, int i1, int i2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaafe785d7df794deULL, hash0, i1, i2, i3);
+}
+inline int _0xAB054F7E44472D20(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xab054f7e44472d20ULL, i0);
+}
+inline int _0xAB0C12C0A0139DE5(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xab0c12c0a0139de5ULL, i0, any1);
+}
+inline bool _0xAB22C6F2876507BD(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xab22c6f2876507bdULL, vehicle0);
+}
+inline void _0xAB3E6B51C60B5BE5(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xab3e6b51c60b5be5ULL, i0);
+}
+inline bool _0xAB5BBB5919FF09E0() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xab5bbb5919ff09e0ULL);
+}
+inline bool _0xAB6E5C88EE520CAC(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xab6e5c88ee520cacULL, i0, i1);
+}
+inline bool _0xAB7822DC01A10F2D(Base::Ped ped0, Base::Ped ped1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xab7822dc01a10f2dULL, ped0, ped1);
+}
+inline bool _0xABA16E88DDC31078(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaba16e88ddc31078ULL, entity0, any1);
+}
+inline void _0xABADDE9E489FCD2A(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xabadde9e489fcd2aULL, i0, any1);
+}
+inline bool _0xABB2FEE2751F2952(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xabb2fee2751f2952ULL, i0);
+}
+inline std::uint32_t _0xABC5EDE96572F653(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xabc5ede96572f653ULL, any0);
+}
+inline float _0xABF30063C8C9F685(Base::Vector3 vec0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xabf30063c8c9f685ULL, vec0, vec1);
+}
+inline int _0xABF64623D443A26C(Base::Ped ped0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xabf64623d443a26cULL, ped0, ref1);
+}
+inline Base::Any _0xAC1459FCF4E74606() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xac1459fcf4e74606ULL);
+}
+inline bool _0xAC4B03AA1BBE659C(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xac4b03aa1bbe659cULL, vehicle0);
+}
+inline bool _0xAC4B7EBCA298778F(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xac4b7ebca298778fULL, any0, any1, any2, any3);
+}
+inline void _0xAC5A626F2003C20A(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xac5a626f2003c20aULL, hash0);
+}
+inline void _0xAC69B7B41EFE003A(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xac69b7b41efe003aULL, b0);
+}
+inline void _0xAC6DFA7D490B7DAE() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xac6dfa7d490b7daeULL);
+}
+inline float _0xAC6FA54338A21472() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xac6fa54338a21472ULL);
+}
+inline void _0xAC78197D136FD94B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xac78197d136fd94bULL, i0);
+}
+inline Base::Entity _0xAC82BA573EF4F584(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xac82ba573ef4f584ULL, i0);
+}
+inline void _0xAC9301077972357B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xac9301077972357bULL, i0);
+}
+inline void _0xACE77ABDA781F87A() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xace77abda781f87aULL);
+}
+inline bool _0xAD391AC84969651A() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xad391ac84969651aULL);
+}
+inline bool _0xAD3F87AD7F34AACB(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xad3f87ad7f34aacbULL, i0);
+}
+inline void _0xAD448C4FA59E71C8(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xad448c4fa59e71c8ULL, i0, i1);
+}
+inline void _0xAD59FE9380432403(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xad59fe9380432403ULL, any0);
+}
+inline int _0xAD5DE3C4D6CD6A2C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xad5de3c4d6cd6a2cULL, i0);
+}
+inline void _0xADABD80B915ED8C2(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xadabd80b915ed8c2ULL, vehicle0, i1, b2);
+}
+inline void _0xADC134C21B0AB75D(Base::Any any0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xadc134c21b0ab75dULL, any0, b1);
+}
+inline float _0xADD262B0CC2E22FE(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xadd262b0cc2e22feULL, i0);
+}
+inline Base::Any _0xADD7AE02C8476ACD(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xadd7ae02c8476acdULL, i0);
+}
+inline int _0xAE0CB4A1F40EDF81(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xae0cb4a1f40edf81ULL, i0, entity1);
+}
+inline void _0xAE27153E35C785F7(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xae27153e35c785f7ULL, outVec0, any1, ref2, any3, any4, any5);
+}
+inline void _0xAE2AA13AB3174218(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xae2aa13ab3174218ULL, i0, i1);
+}
+inline bool _0xAE3B9966F92561B0(Base::Ped ped0, Base::Ped ped1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xae3b9966f92561b0ULL, ped0, ped1);
+}
+inline void _0xAE3C5DD8D5A27CA5(Base::Entity entity0, std::uint32_t hash1, float f2, bool b3, bool b4, Base::Entity entity5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xae3c5dd8d5a27ca5ULL, entity0, hash1, f2, b3, b4, entity5, i6);
+}
+inline Base::Vector3 _0xAE4D2A87E110B846(float f0, Base::Vector3 vec1, Base::Vector3 vec2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xae4d2a87e110b846ULL, f0, vec1, vec2);
+}
+inline void _0xAE525813EE9C9927(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xae525813ee9c9927ULL, ped0, any1);
+}
+inline void _0xAE5F26A1F7F1B0E8(float f0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xae5f26a1f7f1b0e8ULL, f0, f1);
+}
+inline Base::Any _0xAE754FE0CAE78C11() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xae754fe0cae78c11ULL);
+}
+inline bool _0xAE84EAB9CE6D3355(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xae84eab9ce6d3355ULL, ped0, i1);
+}
+inline void _0xAEAA97FF9C8439D2(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaeaa97ff9c8439d2ULL, ped0, i1);
+}
+inline void _0xAEB8E37D5C576D96() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaeb8e37d5c576d96ULL);
+}
+inline void _0xAEE011216AFA9AF6(Base::Entity entity0, Base::Entity entity1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaee011216afa9af6ULL, entity0, entity1, b2);
+}
+inline int _0xAEF262DAD70A4BA1(int i0, Base::Vector3 vec1, Base::Vector3 vec2, float f3, bool b4, bool b5, bool b6, bool b7, int i8) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xaef262dad70a4ba1ULL, i0, vec1, vec2, f3, b4, b5, b6, b7, i8);
+}
+inline bool _0xAEF2ADBC05DF3388(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaef2adbc05df3388ULL, i0, i1);
+}
+inline bool _0xAF10CDDE830690ED(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaf10cdde830690edULL, i0);
+}
+inline bool _0xAF1936091C11044F(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaf1936091c11044fULL, i0, i1, i2);
+}
+inline bool _0xAF373E716D510F6C(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xaf373e716d510f6cULL, i0, entity1);
+}
+inline void _0xAF864E5A1784B7A6(Base::Any* ref0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaf864e5a1784b7a6ULL, ref0, i1);
+}
+inline bool _0xAFA6B4522B4C26F0(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xafa6b4522b4c26f0ULL, any0);
+}
+inline void _0xAFC818779E5946F7(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xafc818779e5946f7ULL, i0, b1);
+}
+inline int _0xAFE15833077E8610(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xafe15833077e8610ULL, entity0);
+}
+inline void _0xAFEF6B9511D9DE3A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xafef6b9511d9de3aULL, i0);
+}
+inline void _0xAFF208DDC8B4C431(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaff208ddc8b4c431ULL, b0);
+}
+inline void _0xAFF59058E3078CB7(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xaff59058e3078cb7ULL, i0);
+}
+inline bool _0xB012E921F1238E28(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb012e921f1238e28ULL, any0);
+}
+inline void _0xB01C41F816321FF0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb01c41f816321ff0ULL, i0);
+}
+inline Base::Any _0xB01E03C4CC699E96(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb01e03c4cc699e96ULL, i0);
+}
+inline void _0xB055034BCD00FCF6(std::uint32_t hash0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb055034bcd00fcf6ULL, hash0, b1);
+}
+inline bool _0xB0584804833510A0(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb0584804833510a0ULL, i0, i1, i2);
+}
+inline std::uint32_t _0xB06B500DCD937238(Base::Vehicle vehicle0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xb06b500dcd937238ULL, vehicle0, b1);
+}
+inline void _0xB072DED4B6622B03(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb072ded4b6622b03ULL, any0);
+}
+inline void _0xB07552FE99D2DBBD(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb07552fe99d2dbbdULL, i0);
+}
+inline void _0xB08642659114809D(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb08642659114809dULL, i0, i1, i2);
+}
+inline void _0xB0C7B08B39252AA9(int i0, Base::Any* ref1, Base::Any* ref2, Base::Any* ref3, Base::Entity entity4, Base::Any* ref5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb0c7b08b39252aa9ULL, i0, ref1, ref2, ref3, entity4, ref5);
+}
+inline std::uint32_t _0xB0FD0B996326BA85(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xb0fd0b996326ba85ULL, vehicle0);
+}
+inline bool _0xB10C245BE06C34AA(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb10c245be06c34aaULL, hash0);
+}
+inline void _0xB15D6906AA057EBD(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb15d6906aa057ebdULL, outVec0, any1, ref2, any3, any4, any5);
+}
+inline bool _0xB16211843394CBCF(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb16211843394cbcfULL, i0, i1, ref2);
+}
+inline bool _0xB1753F84B3925BEB(Base::Vector3 vec0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb1753f84b3925bebULL, vec0, i1);
+}
+inline bool _0xB178F8B7600A064D(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb178f8b7600a064dULL, ped0);
+}
+inline void _0xB18B4F1089F9F7DD(int i0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb18b4f1089f9f7ddULL, i0, any1, i2);
+}
+inline Base::Any _0xB1C45259EB284998(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb1c45259eb284998ULL, i0);
+}
+inline void _0xB1C4929E3F0CECF8(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb1c4929e3f0cecf8ULL, b0);
+}
+inline bool _0xB1C514F4193141C0(int i0, Base::Vector3* outVec1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb1c514f4193141c0ULL, i0, outVec1);
+}
+inline void _0xB1F9F3E4F917063E(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb1f9f3e4f917063eULL, any0);
+}
+inline void _0xB20705DDFA4B039A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb20705ddfa4b039aULL, i0);
+}
+inline bool _0xB2170824FAB89C21(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb2170824fab89c21ULL, entity0);
+}
+inline void _0xB21EAEECFFE1B337(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb21eaeecffe1b337ULL, i0, i1);
+}
+inline Base::Vector3 _0xB228F1A9A107367F(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xb228f1a9a107367fULL, vec0);
+}
+inline void _0xB2320252A44A6C95(int i0, Base::Vector3 vec1, int i2, Base::Vector3 vec3, Base::Entity entity4, int i5, float f6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb2320252a44a6c95ULL, i0, vec1, i2, vec3, entity4, i5, f6);
+}
+inline bool _0xB24186B0315E971B(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb24186b0315e971bULL, vehicle0, i1);
+}
+inline void _0xB256518B77DAB261(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb256518b77dab261ULL, i0);
+}
+inline int _0xB26AD661DC03CFB8(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xb26ad661dc03cfb8ULL, i0, b1);
+}
+inline void _0xB2880CF59A968B44(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb2880cf59a968b44ULL, any0);
+}
+inline bool _0xB2A7B40FB307E3DD(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb2a7b40fb307e3ddULL, vehicle0);
+}
+inline void _0xB2BE85D00ECEEAB4(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb2be85d00eceeab4ULL, i0, i1);
+}
+inline float _0xB2CAE6886EA68034(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xb2cae6886ea68034ULL, i0);
+}
+inline void _0xB2F58CB4F6B65D3B(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb2f58cb4f6b65d3bULL, i0, ref1);
+}
+inline void _0xB3184092721004CE(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb3184092721004ceULL, entity0);
+}
+inline void _0xB31A695CA55825E5(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb31a695ca55825e5ULL, any0);
+}
+inline void _0xB32331A3C746CB20(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb32331a3c746cb20ULL, entity0, entity1);
+}
+inline Base::Any _0xB328887994A50698(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb328887994a50698ULL, str0);
+}
+inline void _0xB333AB9E28861EC7(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb333ab9e28861ec7ULL, entity0, b1);
+}
+inline void _0xB3396977EDBC959E(Base::Vector3 vec0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb3396977edbc959eULL, vec0, f1);
+}
+inline void _0xB34477990F300C57(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb34477990f300c57ULL, i0);
+}
+inline void _0xB3482A05B38622A2(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb3482a05b38622a2ULL, i0);
+}
+inline void _0xB349B42239365CDF(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb349b42239365cdfULL, i0);
+}
+inline Base::Entity _0xB35C06B9018A1F95(Base::Ped ped0, bool b1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xb35c06b9018a1f95ULL, ped0, b1, b2);
+}
+inline bool _0xB385BE27CFC70B7A(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb385be27cfc70b7aULL, entity0, i1, i2);
+}
+inline bool _0xB3A33482906E998C(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb3a33482906e998cULL, i0, i1, i2);
+}
+inline void _0xB3B3ABAD40F11A62(std::uint32_t hash0, std::uint32_t hash1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb3b3abad40f11a62ULL, hash0, hash1, i2);
+}
+inline bool _0xB3B4C0C5D125F2C1(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb3b4c0c5d125f2c1ULL, vehicle0);
+}
+inline bool _0xB3E191FB51F0E95F(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb3e191fb51f0e95fULL, vehicle0);
+}
+inline void _0xB3F14DF572966FCA() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb3f14df572966fcaULL);
+}
+inline void _0xB3F48E673F454605(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb3f48e673f454605ULL, any0);
+}
+inline void _0xB400FB7162A3A5BE(Base::Vehicle vehicle0, Base::Any any1, int i2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb400fb7162a3a5beULL, vehicle0, any1, i2, i3);
+}
+inline Base::Entity _0xB4050785364D865A(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xb4050785364d865aULL, i0, ref1);
+}
+inline void _0xB42B7EB3D84B4BCD(int i0, bool b1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb42b7eb3d84b4bcdULL, i0, b1, any2);
+}
+inline std::uint32_t _0xB436A07F7A99227E(Base::Ped ped0, int i1, bool b2, bool b3, bool b4, bool b5) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xb436a07f7a99227eULL, ped0, i1, b2, b3, b4, b5);
+}
+inline int _0xB43C52820BB931FC(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xb43c52820bb931fcULL, i0, i1, any2, i3);
+}
+inline void _0xB43F5E0F3C2A7E5C(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb43f5e0f3c2a7e5cULL, i0, i1);
+}
+inline bool _0xB462B7D1CCF5FD3E(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb462b7d1ccf5fd3eULL, object0);
+}
+inline void _0xB485741871C710D6(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb485741871c710d6ULL, i0, i1);
+}
+inline void _0xB48B18AC6B115480(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb48b18ac6b115480ULL, vehicle0, b1);
+}
+inline bool _0xB48FBC6D23CF4507(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb48fbc6d23cf4507ULL, i0, i1, ref2);
+}
+inline int _0xB4AE3238384F9D22(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xb4ae3238384f9d22ULL, entity0);
+}
+inline void _0xB4CE654F54B6E26B(Base::Vehicle vehicle0, float f1, float f2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb4ce654f54b6e26bULL, vehicle0, f1, f2, b3);
+}
+inline bool _0xB4FC8C80A0C07ECD(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb4fc8c80a0c07ecdULL, i0, i1, ref2);
+}
+inline bool _0xB508B6766FBBCC27(Base::Entity entity0, Base::Any any1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb508b6766fbbcc27ULL, entity0, any1, ref2);
+}
+inline bool _0xB50C7619AE6B8700(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb50c7619ae6b8700ULL, ped0, i1);
+}
+inline void _0xB51AA43C1C6F19CA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb51aa43c1c6f19caULL, i0);
+}
+inline void _0xB5420FA979ACD641(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb5420fa979acd641ULL, ped0);
+}
+inline void _0xB556764C21EF8306(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb556764c21ef8306ULL, vehicle0);
+}
+inline void _0xB565357909C05D62(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb565357909c05d62ULL, entity0, i1);
+}
+inline bool _0xB565F6212F904127(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb565f6212f904127ULL, i0);
+}
+inline bool _0xB574C7AA735A086D(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb574c7aa735a086dULL, vehicle0);
+}
+inline bool _0xB5861D31A27F7772(int i0, int i1, int i2, int i3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb5861d31a27f7772ULL, i0, i1, i2, i3, any4);
+}
+inline Base::Vector3 _0xB58652BD3DB0AEAE(Base::Vector3* outVec0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Entity entity4, Base::Vector3* outVec5, Base::Any any6, Base::Any any7, Base::Any any8, Base::Entity entity9) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xb58652bd3db0aeaeULL, outVec0, any1, any2, any3, entity4, outVec5, any6, any7, any8, entity9);
+}
+inline void _0xB5B47C81DEFFDD2D(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb5b47c81deffdd2dULL, hash0, i1);
+}
+inline void _0xB5E624F346D66A30(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb5e624f346d66a30ULL, entity0);
+}
+inline bool _0xB5F36A8274590B89(int i0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb5f36a8274590b89ULL, i0, f1);
+}
+inline void _0xB632FA114CF4ED4F(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb632fa114cf4ed4fULL, any0);
+}
+inline int _0xB649EB465F68C63D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xb649eb465f68c63dULL, i0);
+}
+inline bool _0xB64F9880642AC1D1(int i0, Base::Any* ref1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb64f9880642ac1d1ULL, i0, ref1, b2);
+}
+inline void _0xB678156C2721AF31(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb678156c2721af31ULL, hash0);
+}
+inline float _0xB682036E53B403BE(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xb682036e53b403beULL, vehicle0);
+}
+inline void _0xB69A3A0D00B0BF4C(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb69a3a0d00b0bf4cULL, ped0, hash1);
+}
+inline void _0xB69F133EADFB8D13(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb69f133eadfb8d13ULL, ref0);
+}
+inline bool _0xB6A97E8EE814A32A(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb6a97e8ee814a32aULL, any0);
+}
+inline void _0xB6B00B5C2A0CCECA(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb6b00b5c2a0ccecaULL, ped0, b1);
+}
+inline void _0xB6BD7F776A5B4AEC(Base::Ped ped0, int i1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb6bd7f776a5b4aecULL, ped0, i1, any2);
+}
+inline void _0xB6F2FCB5C3519AD7(Base::Ped ped0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb6f2fcb5c3519ad7ULL, ped0, i1, i2);
+}
+inline float _0xB6FFECAB2549FE11() noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xb6ffecab2549fe11ULL);
+}
+inline std::uint32_t _0xB701846E24BBE5E4(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xb701846e24bbe5e4ULL, i0, i1);
+}
+inline void _0xB73045758BE4BD10(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb73045758be4bd10ULL, i0);
+}
+inline Base::Any _0xB776F68AB1521E6B(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb776f68ab1521e6bULL, i0, i1, any2, i3);
+}
+inline void _0xB780F85471953647(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb780f85471953647ULL, any0, i1);
+}
+inline void _0xB7A6FCE3C95BF442(int i0, Base::Vector3 vec1, std::uint32_t hash2, Base::Any any3, Base::Any* ref4, Base::Vector3 vec5, Base::Entity entity6, int i7, float f8) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb7a6fce3c95bf442ULL, i0, vec1, hash2, any3, ref4, vec5, entity6, i7, f8);
+}
+inline Base::Entity _0xB7C49838D170D6A7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xb7c49838d170d6a7ULL, i0);
+}
+inline bool _0xB7F7404E9EBEE732() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb7f7404e9ebee732ULL);
+}
+inline void _0xB819FB65FCC30E80(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb819fb65fcc30e80ULL, b0);
+}
+inline bool _0xB82973D8CEC7B558(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb82973d8cec7b558ULL, i0);
+}
+inline void _0xB82E05472CF0134E(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb82e05472cf0134eULL, any0);
+}
+inline bool _0xB845C964C7984C2E(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb845c964c7984c2eULL, i0, any1);
+}
+inline void _0xB893D960C3B34F20() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb893d960c3b34f20ULL);
+}
+inline float _0xB89853B7B9903B39(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xb89853b7b9903b39ULL, ref0);
+}
+inline Base::Any _0xB89BC0616F45DACC() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb89bc0616f45daccULL);
+}
+inline void _0xB8A42C02BB9A3C2E(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb8a42c02bb9a3c2eULL, any0);
+}
+inline void _0xB8D9D4CC1D4995AA(std::uint32_t hash0, std::uint32_t hash1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb8d9d4cc1d4995aaULL, hash0, hash1, b2);
+}
+inline bool _0xB8E5B1CB4CD9C024(Base::Ped ped0, Base::Ped ped1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb8e5b1cb4cd9c024ULL, ped0, ped1);
+}
+inline void _0xB8EC41AD9BE24AB8(std::uint32_t hash0, int i1, int i2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb8ec41ad9be24ab8ULL, hash0, i1, i2, any3, any4, any5, any6);
+}
+inline Base::Any _0xB8F41C8FCC445A9F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xb8f41c8fcc445a9fULL, i0);
+}
+inline void _0xB8FF9C2BD602D457() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb8ff9c2bd602d457ULL);
+}
+inline void _0xB900CCD4D815908B(int i0, Base::Any any1, Base::Any* ref2, Base::Any* ref3, Base::Entity entity4, Base::Any* ref5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb900ccd4d815908bULL, i0, any1, ref2, ref3, entity4, ref5);
+}
+inline void _0xB9045DB19E7155F4(int i0, Base::Any any1, int i2, bool b3, Base::Entity entity4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb9045db19e7155f4ULL, i0, any1, i2, b3, entity4);
+}
+inline void _0xB91544EC9476D61C(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb91544ec9476d61cULL, ref0);
+}
+inline void _0xB925DED879B99E58(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb925ded879b99e58ULL, i0);
+}
+inline bool _0xB92BEDE7C6CCDCA1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb92bede7c6ccdca1ULL, i0);
+}
+inline void _0xB953E92F0DCD3D3A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb953e92f0dcd3d3aULL, i0);
+}
+inline bool _0xB9548C32BD16DC09(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb9548c32bd16dc09ULL, ped0, i1);
+}
+inline void _0xB973BE8AF0D5B150(Base::Any* ref0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb973be8af0d5b150ULL, ref0, i1);
+}
+inline void _0xB9A521A73F697B8F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb9a521a73f697b8fULL, i0);
+}
+inline void _0xB9B374CC2F030170(Base::Entity entity0, Base::Vector3 vec1, float f2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb9b374cc2f030170ULL, entity0, vec1, f2, b3);
+}
+inline void _0xB9CC3597CC6ED20C(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xb9cc3597cc6ed20cULL, vehicle0, b1);
+}
+inline bool _0xB9CEA79AAB8FE916(std::uint32_t hash0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb9cea79aab8fe916ULL, hash0, entity1);
+}
+inline bool _0xB9F2DF547214DCD0(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xb9f2df547214dcd0ULL, ped0, i1);
+}
+inline void _0xBA00E44BE991C666(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba00e44be991c666ULL, vehicle0, b1);
+}
+inline bool _0xBA3C26DCA234FADA(int i0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xba3c26dca234fadaULL, i0, i1, any2);
+}
+inline void _0xBA43A917EB3B7F52(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba43a917eb3b7f52ULL, ref0);
+}
+inline void _0xBA589ECC2CCB87A6(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba589ecc2ccb87a6ULL, i0);
+}
+inline void _0xBA72CB3202816A36(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba72cb3202816a36ULL, i0);
+}
+inline std::uint32_t _0xBA7724030088670D(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xba7724030088670dULL, any0);
+}
+inline void _0xBA779A3EF147D6B7(int i0, int i1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xba779a3ef147d6b7ULL, i0, i1, any2);
+}
+inline int _0xBA84388F35C64927(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xba84388f35c64927ULL, i0, ref1);
+}
+inline bool _0xBA8D5AFA8221D032(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xba8d5afa8221d032ULL, ped0);
+}
+inline int _0xBAA8C2B9A8A70C35(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xbaa8c2b9a8a70c35ULL, vehicle0);
+}
+inline bool _0xBAC7810A17F0FD26(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbac7810a17f0fd26ULL, ped0, any1);
+}
+inline void _0xBAD6704308D2C74C() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbad6704308d2c74cULL);
+}
+inline void _0xBAE671650F1973DD(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbae671650f1973ddULL, i0);
+}
+inline Base::Any _0xBAE974AEF471004C(Base::Any any0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, int i7) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xbae974aef471004cULL, any0, any1, ref2, any3, any4, any5, any6, i7);
+}
+inline void _0xBAEC6F3F2E276FB6(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbaec6f3f2e276fb6ULL, i0, any1);
+}
+inline void _0xBAF45734DD937C4E(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbaf45734dd937c4eULL, vehicle0, i1);
+}
+inline void _0xBAFAA7F73ED6833B(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbafaa7f73ed6833bULL, vehicle0, b1);
+}
+inline int _0xBB1B5FAE4489DB07(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xbb1b5fae4489db07ULL, hash0);
+}
+inline void _0xBB220F6518A9D70E(Base::Entity entity0, int i1, Base::Entity entity2, int i3, bool b4, bool b5, float f6, bool b7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbb220f6518a9d70eULL, entity0, i1, entity2, i3, b4, b5, f6, b7);
+}
+inline std::uint32_t _0xBB2B5BD41887D70D(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xbb2b5bd41887d70dULL, any0);
+}
+inline Base::Entity _0xBB2C8FCDBC316DF1(Base::Entity entity0, Base::Entity entity1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xbb2c8fcdbc316df1ULL, entity0, entity1, i2);
+}
+inline void _0xBB479BFA6AEB504A(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbb479bfa6aeb504aULL, i0);
+}
+inline void _0xBB4A9EAB2204A5D7(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbb4a9eab2204a5d7ULL, i0, vec1);
+}
+inline void _0xBB645630B481D399(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbb645630b481d399ULL, i0, b1);
+}
+inline void _0xBB7010A275BFF591(Base::Entity entity0, int i1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbb7010a275bff591ULL, entity0, i1, entity2);
+}
+inline bool _0xBB71524C3F619DEF(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbb71524c3f619defULL, i0, i1, ref2);
+}
+inline void _0xBB8C275AF34A2E1E(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbb8c275af34a2e1eULL, any0);
+}
+inline bool _0xBBBABB267446647A(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbbbabb267446647aULL, entity0, i1);
+}
+inline bool _0xBBCAC00C33D6CC3C(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbbcac00c33d6cc3cULL, i0);
+}
+inline int _0xBBCCC7479BF59946(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xbbccc7479bf59946ULL, i0, hash1);
+}
+inline bool _0xBC06F313686F26B2(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbc06f313686f26b2ULL, ped0, i1);
+}
+inline bool _0xBC20BCC96319F611(int i0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbc20bcc96319f611ULL, i0, i1, any2, i3);
+}
+inline void _0xBC2126ECAD47C890(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbc2126ecad47c890ULL, i0, i1);
+}
+inline void _0xBC671A895B9B396C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbc671a895b9b396cULL, i0);
+}
+inline bool _0xBC7A23E46395D471(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbc7a23e46395d471ULL, i0, i1);
+}
+inline bool _0xBC8E9CF06B508AA4(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbc8e9cf06b508aa4ULL, i0);
+}
+inline Base::Any _0xBC924BC5DB36A6E2(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xbc924bc5db36a6e2ULL, i0, i1);
+}
+inline bool _0xBC956B2BF73179A5(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbc956b2bf73179a5ULL, vehicle0);
+}
+inline void _0xBC9EDC58F7E8F587(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbc9edc58f7e8f587ULL, vehicle0);
+}
+inline int _0xBCB25652C4E6398B(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xbcb25652c4e6398bULL, i0, i1);
+}
+inline void _0xBCB8D01730405DC9(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbcb8d01730405dc9ULL, ped0);
+}
+inline int _0xBCC17A4FCD6A1581(std::uint32_t hash0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xbcc17a4fcd6a1581ULL, hash0, i1, b2);
+}
+inline void _0xBCCFDDF43BD542E9(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbccfddf43bd542e9ULL, ref0);
+}
+inline bool _0xBCDD1890C94DD6E5(std::uint32_t hash0, int i1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbcdd1890c94dd6e5ULL, hash0, i1, hash2);
+}
+inline void _0xBCE56FD471D1867C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbce56fd471d1867cULL, i0);
+}
+inline void _0xBCFB5D1318C82A0E(Base::Ped ped0, int i1, std::uint32_t hash2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbcfb5d1318c82a0eULL, ped0, i1, hash2);
+}
+inline void _0xBD005E57FD17BD69() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbd005e57fd17bd69ULL);
+}
+inline bool _0xBD108B2F2E5D5F55(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbd108b2f2e5d5f55ULL, ref0);
+}
+inline float _0xBD161DCEA2827A85(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xbd161dcea2827a85ULL, i0);
+}
+inline void _0xBD344EA606A608E5(Base::Entity entity0, Base::Entity entity1, float f2, float f3, float f4, float f5, float f6, float f7, float f8, float f9, float f10, bool b11, bool b12, bool b13) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbd344ea606a608e5ULL, entity0, entity1, f2, f3, f4, f5, f6, f7, f8, f9, f10, b11, b12, b13);
+}
+inline Base::Any _0xBD5AB7AE2F0DABE6(Base::Any any0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xbd5ab7ae2f0dabe6ULL, any0, any1, i2);
+}
+inline bool _0xBD8101C828AA9FE6(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbd8101c828aa9fe6ULL, i0, ref1);
+}
+inline void _0xBDA2D65CB47B15BE(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbda2d65cb47b15beULL, any0);
+}
+inline void _0xBDAD82FDFA0F51C5(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbdad82fdfa0f51c5ULL, i0);
+}
+inline void _0xBDC33D7F6BA9DD3A(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbdc33d7f6ba9dd3aULL, i0, i1);
+}
+inline bool _0xBDC5878F83A3A124(Base::Entity entity0, int i1, Base::Any* ref2, Base::Any* ref3, Base::Any* ref4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbdc5878f83a3a124ULL, entity0, i1, ref2, ref3, ref4);
+}
+inline void _0xBDCF7852670F10D8(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbdcf7852670f10d8ULL, vehicle0, f1);
+}
+inline Base::Any _0xBE0CD35CB9D2103D(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xbe0cd35cb9d2103dULL, i0, any1, i2);
+}
+inline Base::Any _0xBE0F39BFDF49C015() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xbe0f39bfdf49c015ULL);
+}
+inline void _0xBE5376C2EC43A6CC(Base::Entity entity0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbe5376c2ec43a6ccULL, entity0, entity1);
+}
+inline void _0xBE8B351153531D78(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbe8b351153531d78ULL, i0);
+}
+inline bool _0xBEC8F63383D6598D(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbec8f63383d6598dULL, vehicle0);
+}
+inline bool _0xBEDBDBFD91A69E2E(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbedbdbfd91a69e2eULL, i0, b1);
+}
+inline bool _0xBEE0057C21BA7283(int i0, int i1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbee0057c21ba7283ULL, i0, i1, hash2);
+}
+inline Base::Any _0xBEE6BB07F211EB2A(std::uint32_t hash0, float f1, int i2, int i3, int i4, bool b5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xbee6bb07f211eb2aULL, hash0, f1, i2, i3, i4, b5);
+}
+inline void _0xBEF170AE2373F20A(bool b0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbef170ae2373f20aULL, b0, i1);
+}
+inline void _0xBF05E2EF908F9B47(Base::Any any0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf05e2ef908f9b47ULL, any0, any1);
+}
+inline void _0xBF1073DBCB86FCB9(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf1073dbcb86fcb9ULL, hash0);
+}
+inline void _0xBF3069C76266230D() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf3069c76266230dULL);
+}
+inline int _0xBF3452B158BC08F6(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xbf3452b158bc08f6ULL, i0);
+}
+inline void _0xBF35B4D438C3A2A1(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf35b4d438c3a2a1ULL, i0, b1);
+}
+inline float _0xBF38FE57EEE3BFBE(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xbf38fe57eee3bfbeULL, i0);
+}
+inline void _0xBF4D48DAFE1A0EC1(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf4d48dafe1a0ec1ULL, vehicle0);
+}
+inline void _0xBF64780B15DB456B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf64780b15db456bULL, i0);
+}
+inline void _0xBF64AD50A15D864B(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf64ad50a15d864bULL, any0);
+}
+inline std::uint32_t _0xBF689561B112C108(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xbf689561b112c108ULL, i0);
+}
+inline void _0xBF720201793E14A2() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf720201793e14a2ULL);
+}
+inline void _0xBF7F799A6B0EEE29(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf7f799a6b0eee29ULL, i0);
+}
+inline void _0xBFA8DF38322848BE(Base::Vector3* outVec0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbfa8df38322848beULL, outVec0, any1, ref2, any3, any4, any5);
+}
+inline bool _0xBFA8E3D1FB55A635(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbfa8e3d1fb55a635ULL, i0, i1);
+}
+inline void _0xBFB78EEC4A400596(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbfb78eec4a400596ULL, ped0, b1);
+}
+inline void _0xBFF4BED033D87F63(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbff4bed033d87f63ULL, vehicle0, i1);
+}
+inline bool _0xBFF72BC0132D011F(std::uint32_t hash0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xbff72bc0132d011fULL, hash0, entity1);
+}
+inline bool _0xC00942940C1601B1(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc00942940c1601b1ULL, i0, b1);
+}
+inline bool _0xC02AB9DC172DC0E7(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc02ab9dc172dc0e7ULL, ped0);
+}
+inline bool _0xC05AC6E32BFBAC7F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc05ac6e32bfbac7fULL, i0);
+}
+inline void _0xC09B62A1DA9B69FB(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc09b62a1da9b69fbULL, i0, any1);
+}
+inline Base::Any _0xC0D92276715AAD62() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc0d92276715aad62ULL);
+}
+inline void _0xC0E4642E65478112(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc0e4642e65478112ULL, ped0, i1);
+}
+inline bool _0xC1250C5A07910E4B(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc1250c5a07910e4bULL, i0, any1, i2);
+}
+inline void _0xC1414CDE12049AED(bool b0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc1414cde12049aedULL, b0, i1);
+}
+inline void _0xC148E39994ED217E(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc148e39994ed217eULL, i0, i1);
+}
+inline void _0xC16C62D9131B10A7(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc16c62d9131b10a7ULL, vehicle0, ref1);
+}
+inline void _0xC181F49F6446A4A6(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc181f49f6446a4a6ULL, hash0);
+}
+inline int _0xC18C6FA3D796192A(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc18c6fa3d796192aULL, i0, ref1);
+}
+inline void _0xC18C8131B14C7EA1(std::uint32_t hash0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc18c8131b14c7ea1ULL, hash0, i1);
+}
+inline void _0xC192853F65E4A3DC(int i0, float f1, Base::Any any2, Base::Any any3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc192853f65e4a3dcULL, i0, f1, any2, any3);
+}
+inline bool _0xC19A80D20BE2AE9D(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc19a80d20be2ae9dULL, ped0, any1);
+}
+inline Base::Any _0xC1D326E309B1F532(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc1d326e309b1f532ULL, i0, any1, i2);
+}
+inline void _0xC1E34A625065B4E0(Base::Any any0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc1e34a625065b4e0ULL, any0, ref1);
+}
+inline bool _0xC1E644041A135A95(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc1e644041a135a95ULL, i0);
+}
+inline float _0xC1E9863F280D9A9B(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xc1e9863f280d9a9bULL, vec0, vec1, vec2, b3);
+}
+inline void _0xC20A8681434F3F40(Base::Any* ref0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc20a8681434f3f40ULL, ref0, f1, f2);
+}
+inline bool _0xC2141194B0CD85A4(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc2141194b0cd85a4ULL, i0);
+}
+inline void _0xC23D59A3EE379366(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc23d59a3ee379366ULL, b0);
+}
+inline void _0xC242E7CD0E84F211(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc242e7cd0e84f211ULL, b0);
+}
+inline float _0xC26C7E69CF94CBB1(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xc26c7e69cf94cbb1ULL, vehicle0);
+}
+inline int _0xC271766EB1B0A56E() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc271766eb1b0a56eULL);
+}
+inline void _0xC29F49177ABF643A(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc29f49177abf643aULL, i0, i1);
+}
+inline int _0xC2A6ED8C4CBB1F64(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc2a6ed8c4cbb1f64ULL, i0);
+}
+inline float _0xC2A9EC39C422A806(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xc2a9ec39c422a806ULL, vehicle0);
+}
+inline void _0xC2AA01AE86445C34(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc2aa01ae86445c34ULL, vehicle0);
+}
+inline void _0xC2C63EA7453EAD41(int i0, int i1, bool b2, float f3, int i4, bool b5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc2c63ea7453ead41ULL, i0, i1, b2, f3, i4, b5);
+}
+inline float _0xC2C6F549CEA56D14(Base::Entity entity0, Base::Entity entity1, Base::Vector3 vec2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xc2c6f549cea56d14ULL, entity0, entity1, vec2, b3);
+}
+inline Base::Any _0xC2CD1FDE5F355294(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc2cd1fde5f355294ULL, any0, i1);
+}
+inline std::uint32_t _0xC2FB115B1654CE7E(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xc2fb115b1654ce7eULL, entity0);
+}
+inline Base::Any _0xC301F0251E3B2F53(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc301f0251e3b2f53ULL, str0);
+}
+inline void _0xC3085EDD7CED87A3(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc3085edd7ced87a3ULL, ped0, i1);
+}
+inline bool _0xC3485200EFB3AAFE(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc3485200efb3aafeULL, i0);
+}
+inline Base::Any _0xC353F42F8DF7CA46(int i0, int i1, Base::Any any2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc353f42f8df7ca46ULL, i0, i1, any2, any3);
+}
+inline void _0xC3552586DCA41B1C(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc3552586dca41b1cULL, ped0);
+}
+inline Base::Any _0xC362C39E29C959CE(int i0, float f1, int i2, Base::Vector3 vec3, Base::Any any4, Base::Any any5, int i6) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc362c39e29c959ceULL, i0, f1, i2, vec3, any4, any5, i6);
+}
+inline std::uint32_t _0xC3856A76111FE6C8(int i0, int i1, float f2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xc3856a76111fe6c8ULL, i0, i1, f2);
+}
+inline void _0xC3939178C5E11AA9(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc3939178c5e11aa9ULL, i0, any1);
+}
+inline void _0xC3A458699A45079D(Base::Any* ref0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc3a458699a45079dULL, ref0, i1);
+}
+inline std::uint32_t _0xC3D88B09FDB62E69(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xc3d88b09fdb62e69ULL, any0);
+}
+inline void _0xC3DA0D0CF636657D(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc3da0d0cf636657dULL, b0);
+}
+inline void _0xC402774945653AA1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc402774945653aa1ULL, i0);
+}
+inline void _0xC40C9383829F8F61(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc40c9383829f8f61ULL, i0, b1);
+}
+inline void _0xC42B2DC782D405C1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc42b2dc782d405c1ULL, i0);
+}
+inline void _0xC42E612F78EF8E8D(Base::Any* ref0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc42e612f78ef8e8dULL, ref0, entity1);
+}
+inline void _0xC42EE9A73E81C1EC(Base::Any any0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc42ee9a73e81c1ecULL, any0, i1, i2);
+}
+inline void _0xC42F5B30F87E8D0F(int i0, bool b1, bool b2, bool b3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc42f5b30f87e8d0fULL, i0, b1, b2, b3, b4);
+}
+inline void _0xC4388B49EE7538BA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc4388b49ee7538baULL, i0);
+}
+inline int _0xC4502554656C40E2(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc4502554656c40e2ULL, any0);
+}
+inline void _0xC4988E95A49C8290(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc4988e95a49c8290ULL, ped0);
+}
+inline void _0xC49EC99CF953A24B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc49ec99cf953a24bULL, i0);
+}
+inline int _0xC4A38EA3C3ACF553(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc4a38ea3c3acf553ULL, i0);
+}
+inline bool _0xC4A66B60B1AB2291(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc4a66b60b1ab2291ULL, ped0, i1);
+}
+inline void _0xC4AD19D8F7614287() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc4ad19d8f7614287ULL);
+}
+inline Base::Any _0xC4B8BF0E06733F78(std::uint32_t hash0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc4b8bf0e06733f78ULL, hash0, b1);
+}
+inline Base::Entity _0xC4BEC4FE44FB40C6(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xc4bec4fe44fb40c6ULL, entity0);
+}
+inline bool _0xC4D52EF90A2440C4(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc4d52ef90a2440c4ULL, hash0, i1);
+}
+inline bool _0xC4D79D4D2E1E1788(Base::Entity entity0, int i1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc4d79d4d2e1e1788ULL, entity0, i1, any2);
+}
+inline bool _0xC4E5FA0D5FF2E6A0(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc4e5fa0d5ff2e6a0ULL, i0, ref1);
+}
+inline void _0xC52CF6E8C7F5D1CA(Base::Entity entity0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc52cf6e8c7f5d1caULL, entity0, f1, f2);
+}
+inline void _0xC5445812B8BAA3E4(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc5445812b8baa3e4ULL, i0, b1);
+}
+inline bool _0xC558FB942845F764() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc558fb942845f764ULL);
+}
+inline bool _0xC5764EFA71F1EF0D(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc5764efa71f1ef0dULL, i0);
+}
+inline bool _0xC5A271146D698CDF(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc5a271146d698cdfULL, ped0, i1);
+}
+inline float _0xC5B48E0FBDE625BF(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xc5b48e0fbde625bfULL, i0);
+}
+inline void _0xC5C952003FAF24C7(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc5c952003faf24c7ULL, entity0, b1);
+}
+inline void _0xC602C2023F669712(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc602c2023f669712ULL, i0, b1);
+}
+inline int _0xC6083B9EAAA46238(Base::Ped ped0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc6083b9eaaa46238ULL, ped0, i1, b2);
+}
+inline bool _0xC60B3730990C83E4(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc60b3730990c83e4ULL, i0, ref1);
+}
+inline int _0xC61CC6A37AB3C49F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc61cc6a37ab3c49fULL, i0);
+}
+inline bool _0xC64DAA4BCC4151FA(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc64daa4bcc4151faULL, i0);
+}
+inline bool _0xC64DB284D4D105EB(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc64db284d4d105ebULL, i0);
+}
+inline void _0xC654E46B745EB5EB(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc654e46b745eb5ebULL, i0, i1, i2);
+}
+inline int _0xC65CB2F2359E5F03(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc65cb2f2359e5f03ULL, i0, i1);
+}
+inline void _0xC663AE0D5D968A80(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc663ae0d5d968a80ULL, i0, i1);
+}
+inline bool _0xC678A20EF67E4205(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc678a20ef67e4205ULL, i0);
+}
+inline void _0xC69645F312B47851(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc69645f312b47851ULL, entity0);
+}
+inline void _0xC6A930DA49A1808C(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc6a930da49a1808cULL, entity0);
+}
+inline void _0xC6C58556C9D87144(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc6c58556c9d87144ULL, i0);
+}
+inline Base::Vector3 _0xC6DF776D9053B4A3(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2, Base::Vector3 vec3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xc6df776d9053b4a3ULL, vec0, vec1, vec2, vec3);
+}
+inline bool _0xC6F3CEE762B06AB9(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc6f3cee762b06ab9ULL, i0, i1, i2, ref3);
+}
+inline void _0xC6FD3C19A4EC27C8(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc6fd3c19a4ec27c8ULL, entity0);
+}
+inline void _0xC6FD67CD328ED51C(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc6fd67cd328ed51cULL, vehicle0);
+}
+inline bool _0xC7365979F2453563(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc7365979f2453563ULL, i0);
+}
+inline bool _0xC74F6C5C007FC0BC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc74f6c5c007fc0bcULL, i0);
+}
+inline void _0xC75AFFF3EE78692B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc75afff3ee78692bULL, i0);
+}
+inline bool _0xC7A809F88942CC76(std::uint32_t hash0, std::uint32_t hash1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc7a809f88942cc76ULL, hash0, hash1, i2);
+}
+inline bool _0xC7ABD23857DB9E83(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc7abd23857db9e83ULL, i0, i1, i2, ref3);
+}
+inline bool _0xC7AD452EE867FB7E(int i0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc7ad452ee867fb7eULL, i0, f1);
+}
+inline bool _0xC7B5F53167C01BB2(std::uint32_t hash0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc7b5f53167c01bb2ULL, hash0, i1, b2);
+}
+inline bool _0xC7E1919B2766AE15(Base::Entity entity0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc7e1919b2766ae15ULL, entity0, i1, ref2);
+}
+inline void _0xC7EEFE169F131B1B(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc7eefe169f131b1bULL, i0, b1);
+}
+inline int _0xC805F4D4FABB1B87(Base::Vector3 vec0, float f1, int i2, int i3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc805f4d4fabb1b87ULL, vec0, f1, i2, i3, i4);
+}
+inline void _0xC82C0A5EEAC6E363(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc82c0a5eeac6e363ULL, i0);
+}
+inline void _0xC8464BDF931E95A6(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc8464bdf931e95a6ULL, i0);
+}
+inline void _0xC84DC8F4AF232CC2(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc84dc8f4af232cc2ULL, i0);
+}
+inline float _0xC89881405AB31556(Base::Ped ped0, int i1, int i2, bool b3, bool b4, bool b5, bool b6) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xc89881405ab31556ULL, ped0, i1, i2, b3, b4, b5, b6);
+}
+inline void _0xC8A7A7186CBCDE09(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc8a7a7186cbcde09ULL, i0);
+}
+inline Base::Vector3 _0xC8A929793818F6BF(Base::Vector3 vec0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xc8a929793818f6bfULL, vec0, vec1);
+}
+inline void _0xC8E7BC3D89BC19D4(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc8e7bc3d89bc19d4ULL, i0);
+}
+inline void _0xC8F5969A8EA2F52B(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc8f5969a8ea2f52bULL, entity0, i1);
+}
+inline bool _0xC8FCA87ACD4A3FA2(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc8fca87acd4a3fa2ULL, ped0);
+}
+inline void _0xC907A21587638C98(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc907a21587638c98ULL, i0);
+}
+inline void _0xC9441974E6FA0BD7(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc9441974e6fa0bd7ULL, i0, i1, i2);
+}
+inline void _0xC94FBBCAD4B9A1F2(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc94fbbcad4b9a1f2ULL, vehicle0, i1);
+}
+inline void _0xC97EB5637561E5B9(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc97eb5637561e5b9ULL, any0);
+}
+inline void _0xC9C018F36DC45F85(int i0, Base::Entity entity1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc9c018f36dc45f85ULL, i0, entity1, i2);
+}
+inline Base::Any _0xC9C4698B309482AE(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xc9c4698b309482aeULL, ped0);
+}
+inline void _0xC9DF3FBD9F04C379(int i0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xc9df3fbd9f04c379ULL, i0, any1, i2);
+}
+inline int _0xC9EDCC5CD8AED9FD(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xc9edcc5cd8aed9fdULL, i0, ref1);
+}
+inline bool _0xC9FF06A12F33D1D1(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xc9ff06a12f33d1d1ULL, i0);
+}
+inline Base::Any _0xCA2799013784FA60(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xca2799013784fa60ULL, i0);
+}
+inline void _0xCA35EE86ED344EC8(Base::Any any0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xca35ee86ed344ec8ULL, any0, i1);
+}
+inline bool _0xCA39FC3F1EE623A8(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xca39fc3f1ee623a8ULL, ped0);
+}
+inline int _0xCA41C9B9C49CCCF3(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xca41c9b9c49cccf3ULL, i0, i1);
+}
+inline void _0xCA5E5AA9990D1B5D(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xca5e5aa9990d1b5dULL, i0, i1, i2, ref3);
+}
+inline void _0xCA84E292EA0B8CD3(Base::Ped ped0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xca84e292ea0b8cd3ULL, ped0, i1, i2);
+}
+inline void _0xCA9809B20288AFF2(Base::Vehicle vehicle0, int i1, Base::Any any2, Base::Any any3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xca9809b20288aff2ULL, vehicle0, i1, any2, any3);
+}
+inline bool _0xCAC43A3DF62352DD(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcac43a3df62352ddULL, vehicle0);
+}
+inline Base::Any _0xCAC8B3FE410DB19E(Base::Ped ped0, std::uint32_t hash1, std::uint32_t hash2, Base::Any any3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xcac8b3fe410db19eULL, ped0, hash1, hash2, any3, i4);
+}
+inline Base::Entity _0xCAC92F6C14265773(Base::Vector3 vec0, float f1, Base::Any any2, int i3, Base::Entity entity4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xcac92f6c14265773ULL, vec0, f1, any2, i3, entity4);
+}
+inline void _0xCAD100DE1C1D6C98(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcad100de1c1d6c98ULL, i0, i1, b2);
+}
+inline bool _0xCAE602E79CABC8C5(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcae602e79cabc8c5ULL, entity0, i1);
+}
+inline bool _0xCAF5A18E7A234107() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcaf5a18e7a234107ULL);
+}
+inline bool _0xCAFAF0FE05C5742D(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcafaf0fe05c5742dULL, i0, ref1);
+}
+inline void _0xCAFC7CEBDD4BECF4(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcafc7cebdd4becf4ULL, ped0);
+}
+inline float _0xCB05E36A4C6A877F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xcb05e36a4c6a877fULL, i0);
+}
+inline void _0xCB20DACD0159ED93(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcb20dacd0159ed93ULL, ped0, b1);
+}
+inline void _0xCB3636BCC4F7AAC1(Base::Ped ped0, Base::Ped ped1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcb3636bcc4f7aac1ULL, ped0, ped1);
+}
+inline int _0xCB42F8FF25FC62F2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xcb42f8ff25fc62f2ULL, i0);
+}
+inline void _0xCB47A028930DA6E8(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcb47a028930da6e8ULL, i0);
+}
+inline void _0xCB597BC119FC3BCE(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcb597bc119fc3bceULL, entity0, i1);
+}
+inline void _0xCB698BE5499AABE9(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcb698be5499aabe9ULL, b0);
+}
+inline bool _0xCB6DC38CD04024A4(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcb6dc38cd04024a4ULL, vehicle0);
+}
+inline bool _0xCB82C893E35BE5B0(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcb82c893e35be5b0ULL, any0);
+}
+inline std::uint32_t _0xCB8BC0376085ADD5(int i0, Base::Any* ref1, Base::Any* ref2, Base::Vector3* outVec3, Base::Entity entity4) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xcb8bc0376085add5ULL, i0, ref1, ref2, outVec3, entity4);
+}
+inline Base::Any _0xCB8C91AA3CBCB939(Base::Entity entity0, int i1, int i2, int i3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xcb8c91aa3cbcb939ULL, entity0, i1, i2, i3, i4);
+}
+inline Base::Any _0xCB938A84ADA7AA53(Base::Ped ped0, int i1, Base::Any any2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xcb938a84ada7aa53ULL, ped0, i1, any2, i3);
+}
+inline void _0xCB94482DD1E29278(Base::Entity entity0, Base::Entity entity1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcb94482dd1e29278ULL, entity0, entity1, b2, b3);
+}
+inline void _0xCB97AF87361838B0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcb97af87361838b0ULL, i0);
+}
+inline bool _0xCBB3608EE82081CE(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcbb3608ee82081ceULL, ped0);
+}
+inline void _0xCBC750F428797FB8(int i0, int i1, Base::Any* ref2, Base::Any* ref3, Base::Entity entity4, Base::Any* ref5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcbc750f428797fb8ULL, i0, i1, ref2, ref3, entity4, ref5);
+}
+inline void _0xCBD31FB762AAE2C8(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcbd31fb762aae2c8ULL, any0);
+}
+inline bool _0xCBEFB608075B7A5B(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcbefb608075b7a5bULL, any0);
+}
+inline int _0xCBF4A825090C5505(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xcbf4a825090c5505ULL, ped0);
+}
+inline float _0xCBFBC5628262AF10(int i0, bool b1, bool b2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xcbfbc5628262af10ULL, i0, b1, b2, b3);
+}
+inline void _0xCC2F12410497F564(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcc2f12410497f564ULL, b0);
+}
+inline bool _0xCC532654BF7AE433(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcc532654bf7ae433ULL, ped0);
+}
+inline void _0xCC6B9B7C4603EBF7() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcc6b9b7c4603ebf7ULL);
+}
+inline bool _0xCC7409CF0061A380(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcc7409cf0061a380ULL, any0);
+}
+inline bool _0xCC7D7FF6B1E2AA87(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcc7d7ff6b1e2aa87ULL, i0, b1);
+}
+inline bool _0xCC83D880123F409D(Base::Object object0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcc83d880123f409dULL, object0, hash1);
+}
+inline void _0xCC88631CFFBC6758(Base::Vehicle vehicle0, float f1, int i2, bool b3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcc88631cffbc6758ULL, vehicle0, f1, i2, b3, b4);
+}
+inline bool _0xCC9674C536710C5C(int i0, Base::Any* ref1, Base::Any* ref2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcc9674c536710c5cULL, i0, ref1, ref2, ref3);
+}
+inline void _0xCCCFF4730001EA4B(Base::Entity entity0, Base::Entity entity1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcccff4730001ea4bULL, entity0, entity1, i2);
+}
+inline void _0xCCD4E15ECC8E3A8D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xccd4e15ecc8e3a8dULL, i0);
+}
+inline bool _0xCCDE4ED762A365A5(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xccde4ed762a365a5ULL, ped0);
+}
+inline void _0xCCF4C8D984F88D22(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xccf4c8d984f88d22ULL, b0);
+}
+inline void _0xCCFB5B184D9361EA(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xccfb5b184d9361eaULL, i0, i1, i2);
+}
+inline bool _0xCD0642905E055F22(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcd0642905e055f22ULL, i0);
+}
+inline Base::Entity _0xCD28527820488E8B(Base::Vehicle vehicle0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xcd28527820488e8bULL, vehicle0, f1);
+}
+inline void _0xCD4EDA6803090AFB(int i0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcd4eda6803090afbULL, i0, hash1);
+}
+inline void _0xCD53FC8437702511(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcd53fc8437702511ULL, f0);
+}
+inline bool _0xCD5634ADD7BE2625(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcd5634add7be2625ULL, i0, i1);
+}
+inline float _0xCDAED99FBCB2B2F2(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xcdaed99fbcb2b2f2ULL, entity0, i1);
+}
+inline bool _0xCDD971810F05C6DB(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcdd971810f05c6dbULL, ped0);
+}
+inline bool _0xCDF221B2A7A3610B() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcdf221b2a7a3610bULL);
+}
+inline void _0xCE14282DFE4FBBCE(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xce14282dfe4fbbceULL, i0, f1);
+}
+inline bool _0xCE1480EC0FB9D9B8(int i0, int i1, int i2, bool b3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xce1480ec0fb9d9b8ULL, i0, i1, i2, b3, any4);
+}
+inline bool _0xCE3B788D5B3C6F40(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xce3b788d5b3c6f40ULL, i0);
+}
+inline int _0xCE7040474F13BC24() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xce7040474f13bc24ULL);
+}
+inline void _0xCE7502732F028AF2(Base::Any* ref0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xce7502732f028af2ULL, ref0, i1);
+}
+inline void _0xCE775B6F898FBB90(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xce775b6f898fbb90ULL, i0, any1);
+}
+inline bool _0xCE80C3D0540CAD29(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xce80c3d0540cad29ULL, i0, i1);
+}
+inline void _0xCE8D72FFBB04E340(Base::Vehicle vehicle0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xce8d72ffbb04e340ULL, vehicle0, any1, b2);
+}
+inline bool _0xCE912BD152B1B563(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xce912bd152b1b563ULL, entity0, i1);
+}
+inline void _0xCE97EBA619D25DA6(int i0, int i1, int i2, int i3, int i4, bool b5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xce97eba619d25da6ULL, i0, i1, i2, i3, i4, b5);
+}
+inline bool _0xCEB14B6206CCE4C5(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xceb14b6206cce4c5ULL, ped0);
+}
+inline int _0xCED1E23992A1AA21() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xced1e23992a1aa21ULL);
+}
+inline bool _0xCEEF9DE3BABB7872(Base::Vector3 vec0, float f1, int i2, bool b3, bool b4, int i5, Base::Any any6) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xceef9de3babb7872ULL, vec0, f1, i2, b3, b4, i5, any6);
+}
+inline Base::Any _0xCF03D2E7BBA90DD6(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xcf03d2e7bba90dd6ULL, any0);
+}
+inline int _0xCF43114C7FD28FEB(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xcf43114c7fd28febULL, i0, any1);
+}
+inline bool _0xCF585BE8C3E5AD49(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcf585be8c3e5ad49ULL, i0, i1, ref2);
+}
+inline bool _0xCF5DB566FA7A2231(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcf5db566fa7a2231ULL, i0, i1);
+}
+inline void _0xCF5F787E2ABF6876(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcf5f787e2abf6876ULL, ref0);
+}
+inline void _0xCF65B110D1B61FD3(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcf65b110d1b61fd3ULL, any0);
+}
+inline bool _0xCF71285B5BAF0D63(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcf71285b5baf0d63ULL, i0);
+}
+inline bool _0xCF75935A65004674(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcf75935a65004674ULL, i0, ref1);
+}
+inline int _0xCF7B019CE3A92DC9(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xcf7b019ce3a92dc9ULL, i0, any1);
+}
+inline void _0xCF82A1E0E40A9013(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcf82a1e0e40a9013ULL, vehicle0);
+}
+inline int _0xCF8DF71A16CBEA4C(int i0, Base::Entity entity1, float f2, float f3, float f4, float f5, float f6, float f7, bool b8) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xcf8df71a16cbea4cULL, i0, entity1, f2, f3, f4, f5, f6, f7, b8);
+}
+inline int _0xCF9B81F4F8A39054(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xcf9b81f4f8a39054ULL, i0);
+}
+inline Base::Entity _0xCF9E785D13044A44(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xcf9e785d13044a44ULL, i0);
+}
+inline bool _0xCF9EA4775A01F6EF(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcf9ea4775a01f6efULL, i0, b1);
+}
+inline void _0xCFA56EAFB3B46504(Base::Vehicle vehicle0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcfa56eafb3b46504ULL, vehicle0, i1, b2);
+}
+inline void _0xCFAD082CABF447A9(Base::Ped ped0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcfad082cabf447a9ULL, ped0, entity1);
+}
+inline bool _0xCFC87BA6400A3F2D(int i0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcfc87ba6400a3f2dULL, i0, entity1);
+}
+inline void _0xCFD6BFD1A35A78BB(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcfd6bfd1a35a78bbULL, b0);
+}
+inline bool _0xCFE5547D536660B1(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xcfe5547d536660b1ULL, any0);
+}
+inline void _0xCFF9370180BA74AB(Base::Any any0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcff9370180ba74abULL, any0, any1);
+}
+inline void _0xCFFBC2925714DF35(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcffbc2925714df35ULL, ped0, b1);
+}
+inline bool _0xD02B687D871EB9E6(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd02b687d871eb9e6ULL, entity0, entity1);
+}
+inline std::uint32_t _0xD0487A38CFFAC0C9(Base::Vector3 vec0, Base::Vector3 vec1, float f2, float f3, bool b4, float f5, float f6, float f7, bool b8, Base::Entity entity9, float f10, float f11, float f12, float f13) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xd0487a38cffac0c9ULL, vec0, vec1, f2, f3, b4, f5, f6, f7, b8, entity9, f10, f11, f12, f13);
+}
+inline Base::Any _0xD0524070845C8EA8(Base::Ped ped0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xd0524070845c8ea8ULL, ped0, i1, ref2);
+}
+inline void _0xD061D7EC020433E7(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd061d7ec020433e7ULL, b0);
+}
+inline void _0xD06D42772CD2D365(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd06d42772cd2d365ULL, i0);
+}
+inline void _0xD0C86B82471DEC2F(int i0, Base::Any* ref1, std::uint32_t hash2, bool b3, bool b4, bool b5, bool b6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd0c86b82471dec2fULL, i0, ref1, hash2, b3, b4, b5, b6);
+}
+inline bool _0xD0D3FDB70A5FEE95(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd0d3fdb70a5fee95ULL, hash0);
+}
+inline void _0xD0D6F56EB6EA0DB8(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd0d6f56eb6ea0db8ULL, i0, i1);
+}
+inline bool _0xD0E93B68BF567D00(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd0e93b68bf567d00ULL, ped0);
+}
+inline void _0xD103E595AE436C39(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd103e595ae436c39ULL, i0);
+}
+inline int _0xD12B57E626BBC4B2(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd12b57e626bbc4b2ULL, ped0);
+}
+inline std::uint32_t _0xD14839772D837F40(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xd14839772d837f40ULL, i0);
+}
+inline void _0xD15286CB50E94803(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd15286cb50e94803ULL, ped0);
+}
+inline void _0xD156EE4F49B5BE78(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd156ee4f49b5be78ULL, i0, b1);
+}
+inline int _0xD164F9540BA81328(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd164f9540ba81328ULL, i0, ref1);
+}
+inline bool _0xD166358DFD9E1589(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd166358dfd9e1589ULL, i0, i1, ref2);
+}
+inline bool _0xD1850149DD0BAE01(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd1850149dd0bae01ULL, ped0, any1);
+}
+inline bool _0xD1ACB47F05307118(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd1acb47f05307118ULL, ref0);
+}
+inline bool _0xD1BBE23BA6FE756F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd1bbe23ba6fe756fULL, i0);
+}
+inline void _0xD1CDEF5332C972AB(Base::Vehicle vehicle0, bool b1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd1cdef5332c972abULL, vehicle0, b1, i2);
+}
+inline void _0xD1E3705136AD7FE8(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd1e3705136ad7fe8ULL, i0, any1);
+}
+inline void _0xD23A06ED14825609(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd23a06ed14825609ULL, ped0, i1);
+}
+inline bool _0xD23AE8BF4D6DF467(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd23ae8bf4d6df467ULL, i0, any1);
+}
+inline void _0xD247C0815238CA93(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd247c0815238ca93ULL, i0, i1, i2);
+}
+inline void _0xD249F5808AAA44B2() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd249f5808aaa44b2ULL);
+}
+inline void _0xD24BF2C8F2E87588(Base::Entity entity0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd24bf2c8f2e87588ULL, entity0, f1);
+}
+inline void _0xD26887942AEDDDC6(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd26887942aedddc6ULL, ped0);
+}
+inline std::uint32_t _0xD27A19DCD53DA5DB(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xd27a19dcd53da5dbULL, i0);
+}
+inline int _0xD2C1EBD7A96107A6(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd2c1ebd7a96107a6ULL, i0);
+}
+inline void _0xD2E370F78B14A944(Base::Entity entity0, int i1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd2e370f78b14a944ULL, entity0, i1, entity2);
+}
+inline bool _0xD2FA4DD15D9B71AD(Base::Any any0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd2fa4dd15d9b71adULL, any0, ref1);
+}
+inline std::uint32_t _0xD301044DAD16B74D(Base::Vector3 vec0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xd301044dad16b74dULL, vec0, vec1);
+}
+inline void _0xD317566F3DD50699(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd317566f3dd50699ULL, i0, i1, b2);
+}
+inline void _0xD323463F4E179BC7(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd323463f4e179bc7ULL, ped0, any1);
+}
+inline bool _0xD33450A27D183474(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd33450a27d183474ULL, i0, i1, i2, ref3);
+}
+inline bool _0xD33613CFE552CF8A(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd33613cfe552cf8aULL, vehicle0);
+}
+inline bool _0xD336C4798690C1D2(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd336c4798690c1d2ULL, entity0, i1);
+}
+inline void _0xD33A36F05720C2D7(int i0, Base::Entity entity1, int i2, Base::Any* ref3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd33a36f05720c2d7ULL, i0, entity1, i2, ref3);
+}
+inline bool _0xD37D3779046E96A2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd37d3779046e96a2ULL, i0);
+}
+inline void _0xD37DE96EBD7E76AF(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd37de96ebd7e76afULL, vehicle0, i1);
+}
+inline Base::Any _0xD37EFD1FF61FC00A(const char* str0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xd37efd1ff61fc00aULL, str0);
+}
+inline void _0xD3DC4A2C27EBE4E7(Base::Ped ped0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd3dc4a2c27ebe4e7ULL, ped0, any1, b2);
+}
+inline void _0xD3DDBD29249CD056(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd3ddbd29249cd056ULL, i0, any1);
+}
+inline void _0xD4074D363491668F(Base::Ped ped0, float f1, int i2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd4074d363491668fULL, ped0, f1, i2, b3);
+}
+inline bool _0xD41444646B7800A2(Base::Vehicle vehicle0, int i1, Base::Any* ref2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd41444646b7800a2ULL, vehicle0, i1, ref2, ref3);
+}
+inline void _0xD41C3E867A5D4652(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd41c3e867a5d4652ULL, b0);
+}
+inline Base::Vector3 _0xD428C97CC219B340(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xd428c97cc219b340ULL, vec0);
+}
+inline bool _0xD439F72934628532(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd439f72934628532ULL, entity0);
+}
+inline bool _0xD43C85B2C1B32EA3(Base::Any any0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd43c85b2c1b32ea3ULL, any0, vec1);
+}
+inline void _0xD462AAF772414BFB(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd462aaf772414bfbULL, i0);
+}
+inline void _0xD4675837367FB7A5(int i0, int i1, int i2, int i3, Base::Entity entity4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd4675837367fb7a5ULL, i0, i1, i2, i3, entity4);
+}
+inline bool _0xD46FFD61197283D9(int i0, float f1, float f2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd46ffd61197283d9ULL, i0, f1, f2);
+}
+inline float _0xD47F7ED518D78418(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xd47f7ed518d78418ULL, vehicle0);
+}
+inline Base::Vector3 _0xD48FDE10275D4C71(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2, Base::Vector3 vec3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xd48fde10275d4c71ULL, vec0, vec1, vec2, vec3);
+}
+inline void _0xD4A6336CBA38DA2B(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd4a6336cba38da2bULL, f0);
+}
+inline void _0xD4B70328274D099E(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd4b70328274d099eULL, i0);
+}
+inline void _0xD4CD8999683B8ADE(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd4cd8999683b8adeULL, entity0, b1);
+}
+inline int _0xD4D69ABE605E6C2A(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd4d69abe605e6c2aULL, i0, i1);
+}
+inline void _0xD4FAA52DC6CF1944(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd4faa52dc6cf1944ULL, i0, i1);
+}
+inline Base::Any _0xD4FDD90280068F62(Base::Vehicle vehicle0, int i1, bool b2, bool b3, Base::Any any4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xd4fdd90280068f62ULL, vehicle0, i1, b2, b3, any4, i5);
+}
+inline std::uint32_t _0xD502D51366AA74F3(Base::Vector3 vec0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xd502d51366aa74f3ULL, vec0);
+}
+inline void _0xD505EC79F6B13A40(bool b0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd505ec79f6b13a40ULL, b0, b1);
+}
+inline void _0xD508CB8181F36F94(Base::Any any0, Base::Any any1, bool b2, bool b3, bool b4, int i5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd508cb8181f36f94ULL, any0, any1, b2, b3, b4, i5);
+}
+inline bool _0xD525D75318B2353C(Base::Vehicle vehicle0, std::uint32_t hash1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd525d75318b2353cULL, vehicle0, hash1, hash2);
+}
+inline bool _0xD5388D88F2465FEB(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd5388d88f2465febULL, i0);
+}
+inline void _0xD53B89EF900F8F54(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd53b89ef900f8f54ULL, i0, i1);
+}
+inline bool _0xD53C9847DDA58665(Base::Entity entity0, std::uint32_t hash1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd53c9847dda58665ULL, entity0, hash1, ref2);
+}
+inline int _0xD55730B001DAFE90() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd55730b001dafe90ULL);
+}
+inline int _0xD55CEF67E43D72EB(Base::Vector3 vec0, float f1, int i2, bool b3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd55cef67e43d72ebULL, vec0, f1, i2, b3);
+}
+inline void _0xD582B233A47DC5D1(Base::Entity entity0, int i1, int i2, int i3, Base::Entity entity4, Base::Ped ped5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd582b233a47dc5d1ULL, entity0, i1, i2, i3, entity4, ped5);
+}
+inline int _0xD592797508A108A0(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd592797508a108a0ULL, entity0, b1);
+}
+inline void _0xD5CD19991353BE92(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd5cd19991353be92ULL, i0);
+}
+inline void _0xD5E67457C2683A11(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd5e67457c2683a11ULL, ped0, i1);
+}
+inline int _0xD5EB6B16E95E5493(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd5eb6b16e95e5493ULL, i0);
+}
+inline int _0xD5FD8059A5ADD7F7(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd5fd8059a5add7f7ULL, any0);
+}
+inline void _0xD5FD94BF940D8933() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd5fd94bf940d8933ULL);
+}
+inline bool _0xD60E129B40A3CD50(int i0, Base::Any* ref1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd60e129b40a3cd50ULL, i0, ref1, any2);
+}
+inline bool _0xD60FBEFE15804600(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd60fbefe15804600ULL, i0, i1, i2);
+}
+inline bool _0xD63B41849A1396D8() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd63b41849a1396d8ULL);
+}
+inline void _0xD648B8B1C7FFB862(Base::Object object0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd648b8b1c7ffb862ULL, object0);
+}
+inline void _0xD66CDDD3B29DCF00(int i0, int i1, float f2, Base::Vector3 vec3, int i4, int i5, int i6, int i7, int i8, int i9) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd66cddd3b29dcf00ULL, i0, i1, f2, vec3, i4, i5, i6, i7, i8, i9);
+}
+inline bool _0xD682BA28A7788719(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd682ba28a7788719ULL, ped0, i1);
+}
+inline void _0xD6AF14D882D375C4(std::uint32_t hash0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd6af14d882d375c4ULL, hash0, b1);
+}
+inline bool _0xD6D2DC0371BFC197(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd6d2dc0371bfc197ULL, i0, i1, i2);
+}
+inline Base::Any _0xD6D72999D007EBF0(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xd6d72999d007ebf0ULL, i0);
+}
+inline void _0xD6F4C201E1AFE58E(int i0, std::uint32_t hash1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd6f4c201e1afe58eULL, i0, hash1, b2);
+}
+inline Base::Entity _0xD708C40729D70744(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xd708c40729d70744ULL, i0, i1, i2);
+}
+inline Base::Any _0xD726B338CE1546BF(Base::Any any0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, int i7) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xd726b338ce1546bfULL, any0, any1, ref2, any3, any4, any5, any6, i7);
+}
+inline int _0xD7510256C5C1AE15(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd7510256c5c1ae15ULL, i0, any1);
+}
+inline void _0xD770CEF9B796C4AF(Base::Entity entity0, bool b1, Base::Vector3 vec2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd770cef9b796c4afULL, entity0, b1, vec2);
+}
+inline bool _0xD77E69A98E3441C5(int i0, Base::Vehicle vehicle1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd77e69a98e3441c5ULL, i0, vehicle1);
+}
+inline bool _0xD790C2F4B1F419C5(int i0, int i1, int i2, int i3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd790c2f4b1f419c5ULL, i0, i1, i2, i3, i4);
+}
+inline bool _0xD7975CEE62DF45D9(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd7975cee62df45d9ULL, vehicle0);
+}
+inline void _0xD7BA8774BEA96B8F(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd7ba8774bea96b8fULL, vehicle0);
+}
+inline bool _0xD7CA5AE9D45F5198(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd7ca5ae9d45f5198ULL, any0);
+}
+inline void _0xD7D7C7A6864E6652(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd7d7c7a6864e6652ULL, vehicle0);
+}
+inline void _0xD7D9EBB90AF11F8F() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd7d9ebb90af11f8fULL);
+}
+inline void _0xD7E57470B7F6F964(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd7e57470b7f6f964ULL, i0, b1);
+}
+inline void _0xD7E9B1D714DD08B9() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd7e9b1d714dd08b9ULL);
+}
+inline bool _0xD7F9C3F341479E19(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd7f9c3f341479e19ULL, ped0);
+}
+inline bool _0xD7FA81D97726E299(int i0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd7fa81d97726e299ULL, i0, any1, i2);
+}
+inline void _0xD7FEAF17C2AFD118(Base::Ped ped0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd7feaf17c2afd118ULL, ped0, f1, f2);
+}
+inline Base::Any _0xD809B4AB263B9F59(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xd809b4ab263b9f59ULL, ped0);
+}
+inline void _0xD833AF431F2687E4() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd833af431f2687e4ULL);
+}
+inline int _0xD833EE07CA6271BA(int i0, Base::Any any1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xd833ee07ca6271baULL, i0, any1, any2);
+}
+inline bool _0xD83ECC83805F6A82(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd83ecc83805f6a82ULL, i0, hash1);
+}
+inline void _0xD86113579EC79365(Base::Any any0, float f1, bool b2, int i3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd86113579ec79365ULL, any0, f1, b2, i3);
+}
+inline bool _0xD86239668556F644(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd86239668556f644ULL, i0, i1);
+}
+inline Base::Entity _0xD87F2B4C6BC8E907(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xd87f2b4c6bc8e907ULL, i0);
+}
+inline void _0xD888AA4834E08439(Base::Any any0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd888aa4834e08439ULL, any0, vec1);
+}
+inline bool _0xD89EAB9077B010AB(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd89eab9077b010abULL, i0);
+}
+inline void _0xD8B78D35D4740BA6(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd8b78d35d4740ba6ULL, i0, i1, b2);
+}
+inline bool _0xD8BAC4EDE0891D4C(Base::Vehicle vehicle0, Base::Any any1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd8bac4ede0891d4cULL, vehicle0, any1, any2);
+}
+inline void _0xD8D86CF6ABAE9BD1(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd8d86cf6abae9bd1ULL, i0, i1);
+}
+inline bool _0xD8EC7AB144E0E2FC(std::uint32_t hash0, std::uint32_t hash1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd8ec7ab144e0e2fcULL, hash0, hash1, any2);
+}
+inline void _0xD8FF533273B5F9E3(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd8ff533273b5f9e3ULL, ped0, i1);
+}
+inline void _0xD918A29DFF970F1C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd918a29dff970f1cULL, i0);
+}
+inline void _0xD91AA37E72B91618(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd91aa37e72b91618ULL, ped0, i1);
+}
+inline void _0xD92FEE40335611E3(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd92fee40335611e3ULL, entity0, i1);
+}
+inline bool _0xD9B76CBFB7A7D4EB(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd9b76cbfb7a7d4ebULL, ped0);
+}
+inline bool _0xD9BCAEDBF52DD574(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd9bcaedbf52dd574ULL, i0);
+}
+inline bool _0xD9CB15D99D119658(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xd9cb15d99d119658ULL, i0);
+}
+inline void _0xD9E372B0B61F3C45(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xd9e372b0b61f3c45ULL, i0, entity1);
+}
+inline int _0xDA0E3E5D29E9B856(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xda0e3e5d29e9b856ULL, entity0);
+}
+inline void _0xDA0EE192961DB6EA(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xda0ee192961db6eaULL, i0, i1);
+}
+inline int _0xDA2DD28D9463378A(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xda2dd28d9463378aULL, any0);
+}
+inline void _0xDAF07979EB8FCFB3(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdaf07979eb8fcfb3ULL, ped0, f1);
+}
+inline int _0xDB107A3FA834D989(int i0, Base::Vector3 vec1, Base::Entity entity2, Base::Vector3 vec3, float f4, float f5, float f6, float f7, float f8, float f9, float f10, float f11, bool b12, bool b13, bool b14, bool b15, bool b16) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xdb107a3fa834d989ULL, i0, vec1, entity2, vec3, f4, f5, f6, f7, f8, f9, f10, f11, b12, b13, b14, b15, b16);
+}
+inline void _0xDB223C24C0253DD2(Base::Entity entity0, bool b1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdb223c24c0253dd2ULL, entity0, b1, b2);
+}
+inline void _0xDB504285E131FEF9(Base::Entity entity0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdb504285e131fef9ULL, entity0, f1, f2);
+}
+inline void _0xDB556AD884F1EAA1(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdb556ad884f1eaa1ULL, b0);
+}
+inline bool _0xDB6F2B9CDDEE9300(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdb6f2b9cddee9300ULL, vehicle0);
+}
+inline int _0xDB7F6CAE1493F80E(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xdb7f6cae1493f80eULL, i0, any1);
+}
+inline std::uint32_t _0xDB9375109C264048(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xdb9375109c264048ULL, any0);
+}
+inline bool _0xDBAB40D05DCF1C47(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdbab40d05dcf1c47ULL, i0);
+}
+inline Base::Entity _0xDBBC3614D6BAB0FA(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xdbbc3614d6bab0faULL, hash0);
+}
+inline bool _0xDBE365C142E3A6C4(int i0, Base::Any any1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdbe365c142e3a6c4ULL, i0, any1, ref2);
+}
+inline bool _0xDBEAF62AAB3C57DD(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdbeaf62aab3c57ddULL, i0, any1);
+}
+inline void _0xDC31B251A004317E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc31b251a004317eULL);
+}
+inline void _0xDC34AEAED0861330(Base::Entity entity0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc34aeaed0861330ULL, entity0, any1);
+}
+inline Base::Any _0xDC541B712B2C9D03(std::uint32_t hash0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xdc541b712b2c9d03ULL, hash0, any1, any2, any3, any4);
+}
+inline void _0xDC67136955DC0E13(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc67136955dc0e13ULL, any0);
+}
+inline void _0xDC6C6D4CFDF3DA2C(int i0, int i1, Base::Entity entity2, Base::Any any3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc6c6d4cfdf3da2cULL, i0, i1, entity2, any3);
+}
+inline void _0xDC7C7DA891F2910A(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc7c7da891f2910aULL, vehicle0, f1);
+}
+inline void _0xDC8C88C37BC1E494(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc8c88c37bc1e494ULL, vehicle0, b1);
+}
+inline void _0xDC8F68C62E75DBC2(int i0, Base::Any any1, Base::Any any2, Base::Any any3, Base::Any any4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc8f68c62e75dbc2ULL, i0, any1, any2, any3, any4);
+}
+inline void _0xDC95BE71AF6F1D75(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc95be71af6f1d75ULL, i0, i1);
+}
+inline void _0xDC987046E61C3B9E(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdc987046e61c3b9eULL, vehicle0, b1);
+}
+inline void _0xDCBB31CE88D92416(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdcbb31ce88d92416ULL, ped0, i1);
+}
+inline void _0xDCDA5E7A5BF07361(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdcda5e7a5bf07361ULL, entity0, i1);
+}
+inline int _0xDCE05283B904C370(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xdce05283b904c370ULL, ped0, any1);
+}
+inline Base::Any _0xDD0A6164C4CC9BD9(Base::Any any0, Base::Any any1, Base::Any any2, Base::Any any3, int i4) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xdd0a6164c4cc9bd9ULL, any0, any1, any2, any3, i4);
+}
+inline bool _0xDD3CEDB4D0457EDD(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdd3cedb4d0457eddULL, i0);
+}
+inline bool _0xDD43AF1BE485C025(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdd43af1be485c025ULL, i0, any1);
+}
+inline bool _0xDD4B49BEFF1901C9(Base::Entity entity0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdd4b49beff1901c9ULL, entity0, f1);
+}
+inline int _0xDD880D8F2B9452E2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xdd880d8f2b9452e2ULL, i0);
+}
+inline void _0xDD9AF6E8DA22B212(Base::Any any0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdd9af6e8da22b212ULL, any0, f1);
+}
+inline bool _0xDDA4BF37298E2A5D(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdda4bf37298e2a5dULL, vehicle0);
+}
+inline bool _0xDDB2E05D1FB0A9F4(Base::Any* ref0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xddb2e05d1fb0a9f4ULL, ref0, ref1);
+}
+inline void _0xDDB8A43E03C55389(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xddb8a43e03c55389ULL, i0);
+}
+inline void _0xDDBB343E2839E45E(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xddbb343e2839e45eULL, i0, i1);
+}
+inline void _0xDDC1721536129101() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xddc1721536129101ULL);
+}
+inline bool _0xDDEDEFC91E014B73(Base::Vector3 vec0, float f1, Base::Any any2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xddedefc91e014b73ULL, vec0, f1, any2, any3);
+}
+inline bool _0xDE33FBD1D032C36C(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xde33fbd1d032c36cULL, i0, i1);
+}
+inline bool _0xDE48D6CE4243AB4E(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xde48d6ce4243ab4eULL, entity0);
+}
+inline Base::Any _0xDE4A3C656620D1D1(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xde4a3c656620d1d1ULL, i0, ref1);
+}
+inline Base::Any _0xDE519674CF96B70D(Base::Any any0, Base::Any any1, Base::Any* ref2, Base::Any any3, Base::Any any4, Base::Any any5, Base::Any any6, int i7) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xde519674cf96b70dULL, any0, any1, ref2, any3, any4, any5, any6, i7);
+}
+inline void _0xDE5C317E1F242342(std::uint32_t hash0, int i1, int i2, Base::Entity entity3, Base::Ped ped4, std::uint32_t hash5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xde5c317e1f242342ULL, hash0, i1, i2, entity3, ped4, hash5);
+}
+inline bool _0xDE70272384A816A7(Base::Object object0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xde70272384a816a7ULL, object0, i1);
+}
+inline int _0xDE8970004F3DF5DE(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xde8970004f3df5deULL, vehicle0);
+}
+inline std::uint32_t _0xDEC439A6D9502CAB(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xdec439a6d9502cabULL, any0);
+}
+inline bool _0xDEDA33888CCE42E0(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdeda33888cce42e0ULL, any0);
+}
+inline bool _0xDEE7A3A2EA5A5AD9(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdee7a3a2ea5a5ad9ULL, entity0);
+}
+inline void _0xDF17B6D96DBA3049(int i0, int i1, int i2, int i3, float f4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdf17b6d96dba3049ULL, i0, i1, i2, i3, f4);
+}
+inline bool _0xDF219CE5868C4DD8(int i0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdf219ce5868c4dd8ULL, i0, b1);
+}
+inline bool _0xDF2317713B018019(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdf2317713b018019ULL, entity0, i1);
+}
+inline std::uint32_t _0xDF23DD34C99FFEF8(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xdf23dd34c99ffef8ULL, ped0);
+}
+inline bool _0xDF426314DCD4B02A() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdf426314dcd4b02aULL);
+}
+inline void _0xDF5BB823580520A2(Base::Entity entity0, Base::Entity entity1, bool b2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdf5bb823580520a2ULL, entity0, entity1, b2, i3, i4);
+}
+inline std::uint32_t _0xDF64CD687F057374(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xdf64cd687f057374ULL, ref0);
+}
+inline void _0xDF7A164CC7262AF0(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdf7a164cc7262af0ULL, i0);
+}
+inline bool _0xDF7F8024FCA558F1(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdf7f8024fca558f1ULL, i0, any1);
+}
+inline Base::Any _0xDF8574FFC713A109(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xdf8574ffc713a109ULL, ref0);
+}
+inline void _0xDF8AF69AD9259531(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdf8af69ad9259531ULL, i0, i1);
+}
+inline void _0xDFA4DD96B0DE810E(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xdfa4dd96b0de810eULL, i0, i1, i2);
+}
+inline bool _0xDFBDBA6EC647BCFA(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdfbdba6ec647bcfaULL, entity0, i1);
+}
+inline bool _0xDFD713058BEEB473(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdfd713058beeb473ULL, i0);
+}
+inline bool _0xDFE36C8616E5495D(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdfe36c8616e5495dULL, i0, i1, ref2);
+}
+inline bool _0xDFE5F354C7FB0E05(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xdfe5f354c7fb0e05ULL, hash0);
+}
+inline int _0xE03A741D5FC683BB() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe03a741d5fc683bbULL);
+}
+inline std::uint32_t _0xE03ED5F3CF89BE78(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xe03ed5f3cf89be78ULL, any0);
+}
+inline int _0xE041D5177BD5F2F5(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe041d5177bd5f2f5ULL, i0, i1);
+}
+inline bool _0xE046A2B252AF148F(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe046a2b252af148fULL, i0, i1);
+}
+inline bool _0xE05824820DC40D83(int i0, int i1, int i2, Base::Vector3* outVec3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe05824820dc40d83ULL, i0, i1, i2, outVec3);
+}
+inline int _0xE0746C9CC3C338A1(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe0746c9cc3c338a1ULL, i0, i1);
+}
+inline float _0xE0770B51E335258D(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xe0770b51e335258dULL, i0, i1, i2);
+}
+inline bool _0xE099B0504524EC04(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe099b0504524ec04ULL, i0);
+}
+inline bool _0xE0A3C79332FCC599(std::uint32_t hash0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe0a3c79332fcc599ULL, hash0, i1);
+}
+inline void _0xE0C9334B1869D755(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe0c9334b1869d755ULL, b0);
+}
+inline void _0xE0D39E36D16A8557() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe0d39e36d16a8557ULL);
+}
+inline bool _0xE0F77EF5F108143D(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe0f77ef5f108143dULL, entity0, any1);
+}
+inline int _0xE0FCB7D6D18D9593(int i0, int i1, int i2, float f3, float f4, bool b5) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe0fcb7d6d18d9593ULL, i0, i1, i2, f3, f4, b5);
+}
+inline bool _0xE147135ADF6A01CF(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe147135adf6a01cfULL, i0, i1, ref2);
+}
+inline void _0xE16D7CEF323886E4(int i0, int i1, int i2, int i3, Base::Entity entity4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe16d7cef323886e4ULL, i0, i1, i2, i3, entity4);
+}
+inline bool _0xE1799D7D31B0497C(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe1799d7d31b0497cULL, i0, i1, i2, ref3);
+}
+inline Base::Entity _0xE17F9516415B48A3(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xe17f9516415b48a3ULL, i0, i1);
+}
+inline void _0xE18B647351886512(float f0, float f1, float f2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe18b647351886512ULL, f0, f1, f2, b3);
+}
+inline bool _0xE18BBEDBDDCB13CC(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe18bbedbddcb13ccULL, entity0);
+}
+inline bool _0xE1E167B6AC1CD34E(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe1e167b6ac1cd34eULL, i0, i1);
+}
+inline void _0xE20766938C210BCF(int i0, int i1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe20766938c210bcfULL, i0, i1, i2);
+}
+inline Base::Any _0xE217F6D11336F48E(Base::Any any0, Base::Any any1, Base::Entity entity2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe217f6d11336f48eULL, any0, any1, entity2, any3);
+}
+inline void _0xE220C2324E227F3C(Base::Any any0, Base::Any* ref1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe220c2324e227f3cULL, any0, ref1, any2);
+}
+inline Base::Any _0xE24247AF5B247C26(std::uint32_t hash0, int i1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe24247af5b247c26ULL, hash0, i1, any2, any3, any4, any5);
+}
+inline void _0xE2A6E72E9658F6D8(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe2a6e72e9658f6d8ULL, i0, f1);
+}
+inline void _0xE2CCA3D98906D13D(int i0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe2cca3d98906d13dULL, i0, entity1);
+}
+inline bool _0xE303B820846F6E53(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe303b820846f6e53ULL, i0, any1);
+}
+inline bool _0xE309996C4B25D9CB(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe309996c4b25d9cbULL, entity0);
+}
+inline bool _0xE309B60C1D5C5EFE(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe309b60c1d5c5efeULL, i0, i1, i2);
+}
+inline void _0xE315A1D13DBC3C79(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe315a1d13dbc3c79ULL, b0);
+}
+inline int _0xE31904351FEC1B2A(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe31904351fec1b2aULL, hash0);
+}
+inline void _0xE328B8CEB1FC19FA(Base::Vehicle vehicle0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe328b8ceb1fc19faULL, vehicle0, i1, f2);
+}
+inline void _0xE333698E8BDBB680(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe333698e8bdbb680ULL, i0, f1);
+}
+inline void _0xE349AAF564B186C4() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe349aaf564b186c4ULL);
+}
+inline int _0xE34EDF9C15A49831(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe34edf9c15a49831ULL, entity0);
+}
+inline void _0xE356E82339B11C92(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe356e82339b11c92ULL, i0, i1, b2);
+}
+inline void _0xE37599FCCF24AC1C(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe37599fccf24ac1cULL, any0);
+}
+inline void _0xE383B9CDB834430B(int i0, int i1, bool b2, float f3, int i4, bool b5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe383b9cdb834430bULL, i0, i1, b2, f3, i4, b5);
+}
+inline void _0xE387A5FDBE0D5C96(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe387a5fdbe0d5c96ULL, i0, i1);
+}
+inline void _0xE395CAB147DE2867(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe395cab147de2867ULL, i0);
+}
+inline bool _0xE39FA1BCB7FD8F66(int i0, Base::Any any1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe39fa1bcb7fd8f66ULL, i0, any1, ref2);
+}
+inline void _0xE3BB330878F7692A(Base::Entity entity0, Base::Any* ref1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe3bb330878f7692aULL, entity0, ref1, i2);
+}
+inline Base::Vector3 _0xE3C343F66DED7D96(Base::Vector3 vec0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xe3c343f66ded7d96ULL, vec0, vec1);
+}
+inline bool _0xE3CE3A8A20411C7B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe3ce3a8a20411c7bULL, i0);
+}
+inline int _0xE3D22B2FE484F784(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe3d22b2fe484f784ULL, i0);
+}
+inline bool _0xE3E90628DBA65261(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe3e90628dba65261ULL, any0);
+}
+inline void _0xE42A08FE3A4C3E6A(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe42a08fe3a4c3e6aULL, ref0);
+}
+inline void _0xE43A0FAFD2A6321A(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe43a0fafd2a6321aULL, f0);
+}
+inline void _0xE45695FB6E92CCDA(Base::Any* ref0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe45695fb6e92ccdaULL, ref0);
+}
+inline void _0xE464B64A5E486E31(Base::Any* ref0, int i1, int i2, int i3, int i4, int i5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe464b64a5e486e31ULL, ref0, i1, i2, i3, i4, i5, i6);
+}
+inline bool _0xE46A622DC81984BA(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe46a622dc81984baULL, entity0);
+}
+inline void _0xE4DF10F9E84EFF56(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe4df10f9e84eff56ULL, b0);
+}
+inline bool _0xE50CC3D9642FC865(Base::Ped ped0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe50cc3d9642fc865ULL, ped0, ref1);
+}
+inline bool _0xE519187503FADA24(int i0, int i1, int i2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe519187503fada24ULL, i0, i1, i2, ref3);
+}
+inline void _0xE51D7285C47A12D1(Base::Vehicle vehicle0, int i1, Base::Any* ref2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe51d7285c47a12d1ULL, vehicle0, i1, ref2);
+}
+inline void _0xE52EA7D1124F58AF(int i0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe52ea7d1124f58afULL, i0, i1, b2);
+}
+inline bool _0xE53F76C4D9FAB147(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe53f76c4d9fab147ULL, entity0);
+}
+inline bool _0xE540D30EBBB22BDE(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe540d30ebbb22bdeULL, entity0, i1);
+}
+inline bool _0xE56563B97106A934(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe56563b97106a934ULL, i0, any1);
+}
+inline void _0xE57D5A7C8314EA1C(int i0, Base::Entity entity1, bool b2, bool b3, bool b4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe57d5a7c8314ea1cULL, i0, entity1, b2, b3, b4);
+}
+inline void _0xE5DA754A18F1D809(std::uint32_t hash0, int i1, int i2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe5da754a18f1d809ULL, hash0, i1, i2, b3);
+}
+inline bool _0xE5E82BF5CFC982B5(int i0, int i1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe5e82bf5cfc982b5ULL, i0, i1, hash2);
+}
+inline void _0xE5F19E66941F1B31(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe5f19e66941f1b31ULL, i0, b1);
+}
+inline bool _0xE5F387B05E55867B(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe5f387b05e55867bULL, i0, i1, ref2);
+}
+inline void _0xE5F42E6CF2823D3F(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe5f42e6cf2823d3fULL, i0, i1, f2);
+}
+inline void _0xE5F7625EAC31B93F(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe5f7625eac31b93fULL, i0, b1);
+}
+inline bool _0xE5FF2A5FBF08962C(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe5ff2a5fbf08962cULL, i0, i1);
+}
+inline void _0xE620810A20AB3B7E(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe620810a20ab3b7eULL, vehicle0);
+}
+inline void _0xE62A9E552D9C4407(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe62a9e552d9c4407ULL, any0);
+}
+inline void _0xE62D59A309DD7787(std::uint32_t hash0, int i1, bool b2, int i3, int i4) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe62d59a309dd7787ULL, hash0, i1, b2, i3, i4);
+}
+inline void _0xE645C63385285F13(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe645c63385285f13ULL, vehicle0, b1);
+}
+inline void _0xE651EE13D1357758(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe651ee13d1357758ULL, b0);
+}
+inline std::uint32_t _0xE692F121AA0A2CCA(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xe692f121aa0a2ccaULL, i0, i1, ref2);
+}
+inline bool _0xE69C8C59E50E965F(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe69c8c59e50e965fULL, entity0, entity1);
+}
+inline int _0xE6BEECFBD2FD1986(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe6beecfbd2fd1986ULL, i0, hash1);
+}
+inline void _0xE7140EE413B80B9F(Base::Any* ref0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe7140ee413b80b9fULL, ref0, b1);
+}
+inline int _0xE7175C2A1C48FDFE(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe7175c2a1c48fdfeULL, i0, i1);
+}
+inline bool _0xE72C15645374D90C(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe72c15645374d90cULL, object0);
+}
+inline void _0xE72CDC3C0B121FAC(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe72cdc3c0b121facULL, i0, b1);
+}
+inline void _0xE742272164C8B8F5(Base::Entity entity0, int i1, Base::Entity entity2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe742272164c8b8f5ULL, entity0, i1, entity2);
+}
+inline bool _0xE75D1448FD3B5770(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe75d1448fd3b5770ULL, entity0, i1);
+}
+inline bool _0xE762788D92177600(Base::Entity entity0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe762788d92177600ULL, entity0, b1);
+}
+inline std::uint32_t _0xE7792AAFEEF5A851(Base::Object object0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xe7792aafeef5a851ULL, object0);
+}
+inline bool _0xE78CFDF3E21262AF(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe78cfdf3e21262afULL, vehicle0);
+}
+inline void _0xE79FE3E332369F3B(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe79fe3e332369f3bULL, i0);
+}
+inline bool _0xE7A071149A73631C(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe7a071149a73631cULL, i0, any1);
+}
+inline void _0xE7B4FE10ADC1E3B8(Base::Any any0, Base::Any any1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe7b4fe10adc1e3b8ULL, any0, any1, b2);
+}
+inline void _0xE7D98FE45D1F8AA9(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe7d98fe45d1f8aa9ULL, b0);
+}
+inline bool _0xE87223F8BC3B8547(Base::Ped ped0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe87223f8bc3b8547ULL, ped0, i1, i2);
+}
+inline bool _0xE88811CD02DE54CE(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe88811cd02de54ceULL, i0, ref1);
+}
+inline int _0xE88BDD93351703EB(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe88bdd93351703ebULL, any0);
+}
+inline int _0xE8A7CD184204D724(Base::Vector3 vec0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe8a7cd184204d724ULL, vec0, b1);
+}
+inline bool _0xE8AC2129CAFCF569(Base::Any any0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe8ac2129cafcf569ULL, any0, i1);
+}
+inline Base::Any _0xE8BF3A800EA89901(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe8bf3a800ea89901ULL, any0);
+}
+inline Base::Vector3 _0xE8F471CCECC1DDA3(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xe8f471ccecc1dda3ULL, i0);
+}
+inline void _0xE8F92156D811AA3F(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe8f92156d811aa3fULL, any0);
+}
+inline void _0xE9017602FFA7F6F6(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe9017602ffa7f6f6ULL, entity0);
+}
+inline Base::Any _0xE903678CC2989C3D(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe903678cc2989c3dULL, any0);
+}
+inline void _0xE90E5163FC1F8EA4(Base::Ped ped0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe90e5163fc1f8ea4ULL, ped0, i1, b2);
+}
+inline void _0xE90EF8B5663D5759(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe90ef8b5663d5759ULL, b0);
+}
+inline bool _0xE9287C410F231E23(Base::Vector3 vec0, float f1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe9287c410f231e23ULL, vec0, f1, any2);
+}
+inline bool _0xE92BFD6718D9FDC2(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe92bfd6718d9fdc2ULL, vehicle0);
+}
+inline void _0xE92DAF88603C3425(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe92daf88603c3425ULL, vehicle0, b1);
+}
+inline bool _0xE93AD17DEBD1246F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe93ad17debd1246fULL, i0);
+}
+inline void _0xE949D65FD9A8E239(Base::Entity entity0, Base::Entity entity1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe949d65fd9a8e239ULL, entity0, entity1, i2);
+}
+inline int _0xE96C16314B175F9B(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xe96c16314b175f9bULL, i0, i1, i2);
+}
+inline bool _0xE9714D059B583460(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe9714d059b583460ULL, i0, i1, i2);
+}
+inline Base::Any _0xE977B07BE268D581(int i0, Base::Any any1, int i2, int i3, float f4, int i5, int i6, int i7, Base::Vector3 vec8, Base::Vector3 vec9, float f10, float f11, int i12, int i13, float f14, float f15, float f16, bool b17) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe977b07be268d581ULL, i0, any1, i2, i3, f4, i5, i6, i7, vec8, vec9, f10, f11, i12, i13, f14, f15, f16, b17);
+}
+inline Base::Any _0xE977B07DE268D581(int i0, Base::Any any1, int i2, int i3, float f4, int i5, int i6, int i7, Base::Vector3 vec8, Base::Vector3 vec9, bool b10) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe977b07de268d581ULL, i0, any1, i2, i3, f4, i5, i6, i7, vec8, vec9, b10);
+}
+inline bool _0xE990B8F8DBC86F4F(Base::Ped ped0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xe990b8f8dbc86f4fULL, ped0, b1);
+}
+inline void _0xE9DBC6AEE3CA9477(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xe9dbc6aee3ca9477ULL, i0, ref1);
+}
+inline Base::Any _0xE9E2F6F6EAE70607(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xe9e2f6f6eae70607ULL, i0, i1);
+}
+inline Base::Any _0xEA1B663679B66ED1(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xea1b663679b66ed1ULL, ref0);
+}
+inline void _0xEA2BB98924C11E6C(Base::Ped ped0, int i1, Base::Any any2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xea2bb98924c11e6cULL, ped0, i1, any2);
+}
+inline bool _0xEA6BBD45D8A1E164(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xea6bbd45d8a1e164ULL, i0, ref1);
+}
+inline void _0xEA900015AEBAFFA7(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xea900015aebaffa7ULL, vehicle0, i1);
+}
+inline void _0xEA985A67AAF84F7A(std::uint32_t hash0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xea985a67aaf84f7aULL, hash0, any1);
+}
+inline bool _0xEA9F883BDDE03F25(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xea9f883bdde03f25ULL, ped0);
+}
+inline void _0xEAB275276BE6456D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeab275276be6456dULL, i0);
+}
+inline std::uint32_t _0xEABE5875CDD97EE6(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xeabe5875cdd97ee6ULL, i0);
+}
+inline bool _0xEAD93914F4F2AE6F(Base::Object object0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xead93914f4f2ae6fULL, object0, any1);
+}
+inline bool _0xEADD6B39D749F8B8(Base::Entity entity0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xeadd6b39d749f8b8ULL, entity0, i1, ref2);
+}
+inline bool _0xEAF13A1328424614(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xeaf13a1328424614ULL, vehicle0, ref1);
+}
+inline bool _0xEAF7737205D063EB(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xeaf7737205d063ebULL, i0, i1, ref2);
+}
+inline void _0xEB0E902B3EDC3D5C(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeb0e902b3edc3d5cULL, ped0);
+}
+inline void _0xEB1A870A7237E037(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeb1a870a7237e037ULL, i0);
+}
+inline void _0xEB259A73699446F5(int i0, int i1, int i2, int i3, bool b4, bool b5, float f6, int i7) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeb259a73699446f5ULL, i0, i1, i2, i3, b4, b5, f6, i7);
+}
+inline int _0xEB2F15F6F8C0A648(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xeb2f15f6f8c0a648ULL, i0);
+}
+inline void _0xEB6E2CA502645108(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeb6e2ca502645108ULL, i0);
+}
+inline void _0xEB7B262E17C63AED(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeb7b262e17c63aedULL, i0);
+}
+inline void _0xEB91589DF2AD15B8(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeb91589df2ad15b8ULL, ped0, i1);
+}
+inline bool _0xEB9DFBFC193F747E(Base::Entity entity0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xeb9dfbfc193f747eULL, entity0, entity1);
+}
+inline bool _0xEBAC5302B9E1929D(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xebac5302b9e1929dULL, ped0);
+}
+inline void _0xEBAF6C9480F85AE3(int i0, std::uint32_t hash1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xebaf6c9480f85ae3ULL, i0, hash1, i2);
+}
+inline void _0xEBBF995F42C62BAA(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xebbf995f42c62baaULL, any0);
+}
+inline bool _0xEBE966D91E204ECA(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xebe966d91e204ecaULL, ped0, i1);
+}
+inline void _0xEC0416C84F509BFF() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xec0416c84f509bffULL);
+}
+inline bool _0xEC17F3A2877D9F8F() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xec17f3a2877d9f8fULL);
+}
+inline bool _0xEC2A81094EF254A1(Base::Vector3 vec0, Base::Vector3 vec1, Base::Vector3 vec2, Base::Vector3 vec3, Base::Vector3 vec4, Base::Entity entity5, Base::Any* ref6, bool b7, int i8) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xec2a81094ef254a1ULL, vec0, vec1, vec2, vec3, vec4, entity5, ref6, b7, i8);
+}
+inline bool _0xEC53DB2D723600CC(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xec53db2d723600ccULL, i0);
+}
+inline bool _0xEC73002D7CE1E4F7(int i0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xec73002d7ce1e4f7ULL, i0, i1, ref2);
+}
+inline void _0xEC7A2C2F79854901(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xec7a2c2f79854901ULL, i0);
+}
+inline void _0xEC8FD993D6AB21EF(float f0, float f1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xec8fd993d6ab21efULL, f0, f1, f2);
+}
+inline void _0xECA8AB6AC51AEF1F(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeca8ab6ac51aef1fULL, entity0);
+}
+inline std::uint32_t _0xECAB6CD21D966CC2(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xecab6cd21d966cc2ULL, i0);
+}
+inline bool _0xECBFED88A18A9D7F(Base::Any any0, Base::Any any1, int i2, Base::Entity entity3, Base::Any any4, Base::Any* ref5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xecbfed88a18a9d7fULL, any0, any1, i2, entity3, any4, ref5);
+}
+inline int _0xECCBF9DEA3198DF7(int i0, Base::Entity entity1, Base::Vector3 vec2, Base::Vector3 vec3, float f4, bool b5, bool b6, bool b7, bool b8, int i9) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xeccbf9dea3198df7ULL, i0, entity1, vec2, vec3, f4, b5, b6, b7, b8, i9);
+}
+inline void _0xECD17734BC92760C(Base::Entity entity0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xecd17734bc92760cULL, entity0, i1);
+}
+inline bool _0xECEBA71714785DB6(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xeceba71714785db6ULL, i0);
+}
+inline int _0xECFE09382F8125E7() noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xecfe09382f8125e7ULL);
+}
+inline Base::Any _0xED16F67F17EC96DA(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xed16f67f17ec96daULL, ref0);
+}
+inline bool _0xED2B2554E328B4B2(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xed2b2554e328b4b2ULL, hash0);
+}
+inline void _0xED60569A15B2AFAD() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xed60569a15b2afadULL);
+}
+inline void _0xED60C59FF0F96510(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xed60c59ff0f96510ULL, vehicle0, i1);
+}
+inline void _0xED711D804A7D349C(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xed711d804a7d349cULL, ped0, b1);
+}
+inline void _0xED7D18ACFB48139F(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xed7d18acfb48139fULL, i0);
+}
+inline bool _0xED88418E78E0E0C3(int i0, int i1, Base::Any* ref2, Base::Any any3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xed88418e78e0e0c3ULL, i0, i1, ref2, any3);
+}
+inline void _0xED8DCFCD7DCDCE0C(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xed8dcfcd7dcdce0cULL, i0, i1);
+}
+inline void _0xEDAA64445FAD9F75(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xedaa64445fad9f75ULL, ped0, any1);
+}
+inline float _0xEDC25D1410AB9091(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xedc25d1410ab9091ULL, i0, hash1);
+}
+inline void _0xEDDCDDDD92A5C845() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xeddcdddd92a5c845ULL);
+}
+inline void _0xEDE645B8F66C2A6D(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xede645b8f66c2a6dULL, i0, i1);
+}
+inline void _0xEDEF53DAB6ED3CC8(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xedef53dab6ed3cc8ULL, i0);
+}
+inline void _0xEDF4BCCE7422ED10(int i0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xedf4bcce7422ed10ULL, i0, ref1);
+}
+inline void _0xEDF5173E2EC6C616(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xedf5173e2ec6c616ULL, ped0);
+}
+inline void _0xEDFA1696DFAA29EF(Base::Ped ped0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xedfa1696dfaa29efULL, ped0, i1, f2);
+}
+inline int _0xEE08AEB317290C94(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xee08aeb317290c94ULL, ped0);
+}
+inline bool _0xEE2CB9F59BC22092(Base::Entity entity0, bool b1, bool b2, Base::Any* ref3, Base::Entity entity4, Base::Any* ref5) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xee2cb9f59bc22092ULL, entity0, b1, b2, ref3, entity4, ref5);
+}
+inline void _0xEE3CB3E2D33ED8E3(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee3cb3e2d33ed8e3ULL, i0);
+}
+inline bool _0xEE4205B1CDCE0A87(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xee4205b1cdce0a87ULL, vehicle0);
+}
+inline void _0xEE562930C77C6B6D() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xee562930c77c6b6dULL);
+}
+inline bool _0xEE7226110FF2DCC4(Base::Any any0, int i1, Base::Any* ref2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xee7226110ff2dcc4ULL, any0, i1, ref2);
+}
+inline bool _0xEE789FBD9C38EDF3(int i0, int i1, Base::Any* ref2, int i3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xee789fbd9c38edf3ULL, i0, i1, ref2, i3);
+}
+inline bool _0xEE98B7EB81B808CC(Base::Any any0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xee98b7eb81b808ccULL, any0, any1);
+}
+inline bool _0xEEDDBDF1A91D70A6(std::uint32_t hash0, std::uint32_t hash1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xeeddbdf1a91d70a6ULL, hash0, hash1, any2);
+}
+inline Base::Any _0xEEE1A7927BDBDDFD(int i0, Base::Any any1, bool b2, bool b3, Base::Any any4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xeee1a7927bdbddfdULL, i0, any1, b2, b3, any4, i5);
+}
+inline bool _0xEF280E0ED5DFF234(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xef280e0ed5dff234ULL, ped0, i1);
+}
+inline bool _0xEF6490AA6C162BBA(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xef6490aa6c162bbaULL, ped0, i1);
+}
+inline Base::Vector3 _0xEF69383F9A5F5FEC(Base::Vector3 vec0, Base::Vector3 vec1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xef69383f9a5f5fecULL, vec0, vec1);
+}
+inline void _0xEF70C8D858ADD389(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xef70c8d858add389ULL, ped0, b1);
+}
+inline bool _0xEF7CC25AAD09B971(Base::Any any0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xef7cc25aad09b971ULL, any0, hash1);
+}
+inline void _0xEF80ED90D5803629(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xef80ed90d5803629ULL, entity0);
+}
+inline bool _0xEF99580478F91280(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xef99580478f91280ULL, vehicle0);
+}
+inline void _0xEFC0EC16E9C3227D(Base::Entity entity0, Base::Entity entity1, Base::Any any2, Base::Vector3 vec3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xefc0ec16e9c3227dULL, entity0, entity1, any2, vec3);
+}
+inline void _0xEFD6DB54B79843AA(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xefd6db54b79843aaULL, ped0);
+}
+inline void _0xF003D3B9496D287E() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf003d3b9496d287eULL);
+}
+inline void _0xF035151831499B64(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf035151831499b64ULL, ped0, f1);
+}
+inline Base::Entity _0xF0458EDECC7DE566(Base::Entity entity0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xf0458edecc7de566ULL, entity0, i1, i2);
+}
+inline bool _0xF0A0B942B6F71A39(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf0a0b942b6f71a39ULL, ped0, i1);
+}
+inline bool _0xF0F51573FDBB2B13(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf0f51573fdbb2b13ULL, i0, hash1);
+}
+inline void _0xF11E7CCD193A47CC(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf11e7ccd193a47ccULL, vehicle0);
+}
+inline int _0xF137BF05682CC249(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf137bf05682cc249ULL, i0, i1);
+}
+inline bool _0xF14DCB878CEA7BD8(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf14dcb878cea7bd8ULL, i0, i1);
+}
+inline void _0xF14EF1058EFF53D6(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf14ef1058eff53d6ULL, ped0, f1);
+}
+inline bool _0xF15B520E5BC58EDA(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf15b520e5bc58edaULL, vehicle0);
+}
+inline void _0xF19471FB56B0CACB(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf19471fb56b0cacbULL, i0, b1);
+}
+inline void _0xF1D3C794F879B039(Base::Vector3 vec0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf1d3c794f879b039ULL, vec0, i1);
+}
+inline void _0xF1F46645103A3998() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf1f46645103a3998ULL);
+}
+inline int _0xF1FDDA92A0A0FE0D(int i0, Base::Entity entity1, Base::Entity entity2, Base::Entity entity3) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf1fdda92a0a0fe0dULL, i0, entity1, entity2, entity3);
+}
+inline bool _0xF2068B9D18FB0D3D(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf2068b9d18fb0d3dULL, ped0, i1);
+}
+inline void _0xF226BDE7A9A50C8F(Base::Vehicle vehicle0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf226bde7a9a50c8fULL, vehicle0, f1);
+}
+inline void _0xF25ED533A8CC8962(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf25ed533a8cc8962ULL, any0);
+}
+inline bool _0xF26BBB12D65832CF(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf26bbb12d65832cfULL, i0, ref1);
+}
+inline void _0xF2B48E17ABB06A33(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf2b48e17abb06a33ULL, i0, i1);
+}
+inline void _0xF2BC1ABE7FE3E12A(Base::Ped ped0, Base::Entity entity1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf2bc1abe7fe3e12aULL, ped0, entity1);
+}
+inline void _0xF2E464A4CC623307(std::uint32_t hash0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf2e464a4cc623307ULL, hash0, b1);
+}
+inline void _0xF307B174AC56920D(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf307b174ac56920dULL, i0);
+}
+inline bool _0xF328ABEBE20D5E19(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf328abebe20d5e19ULL, i0, ref1);
+}
+inline void _0xF35BC47A65EE8036(Base::Ped ped0, std::uint32_t hash1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf35bc47a65ee8036ULL, ped0, hash1);
+}
+inline int _0xF380A6478D1C5B1B(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf380a6478d1c5b1bULL, ped0);
+}
+inline void _0xF3A4CABAD7CC3D19(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf3a4cabad7cc3d19ULL, b0);
+}
+inline void _0xF3DDB629AF1F6698(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf3ddb629af1f6698ULL, i0, i1);
+}
+inline void _0xF3EC1BE581569450(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf3ec1be581569450ULL, entity0, b1);
+}
+inline int _0xF412902D02181CB9(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf412902d02181cb9ULL, i0);
+}
+inline void _0xF43F1E4BF0A2108C(int i0, int i1, float f2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf43f1e4bf0a2108cULL, i0, i1, f2);
+}
+inline bool _0xF4500707E601A433(int i0, int i1, Base::Ped ped2, Base::Any* ref3) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf4500707e601a433ULL, i0, i1, ped2, ref3);
+}
+inline void _0xF485F847455766CC(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf485f847455766ccULL, i0);
+}
+inline float _0xF4B208C4B724634B(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xf4b208c4b724634bULL, i0);
+}
+inline bool _0xF4BD6D25E52E1D3E(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf4bd6d25e52e1d3eULL, i0);
+}
+inline void _0xF4CDF374E3EB9E69(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf4cdf374e3eb9e69ULL, vehicle0, i1);
+}
+inline Base::Any _0xF4D1B81FBD5CBDE4(int i0, float f1, int i2, bool b3, bool b4, int i5) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xf4d1b81fbd5cbde4ULL, i0, f1, i2, b3, b4, i5);
+}
+inline int _0xF4E94F908573B33D(Base::Any any0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf4e94f908573b33dULL, any0);
+}
+inline void _0xF4F8302A9720DDC6(int i0, Base::Ped ped1, bool b2, bool b3) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf4f8302a9720ddc6ULL, i0, ped1, b2, b3);
+}
+inline void _0xF4FB321CE3D5FBE7() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf4fb321ce3d5fbe7ULL);
+}
+inline void _0xF5035A70634ED585() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf5035a70634ed585ULL);
+}
+inline bool _0xF526872B6EA7D86B(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf526872b6ea7d86bULL, i0, i1);
+}
+inline void _0xF5297C699B69D355(Base::Vehicle vehicle0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf5297c699b69d355ULL, vehicle0);
+}
+inline std::uint32_t _0xF5680C120E9A5A0A(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xf5680c120e9a5a0aULL, i0);
+}
+inline bool _0xF56CB563EE229030(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf56cb563ee229030ULL, i0);
+}
+inline bool _0xF57E4F527589A7B8(std::uint32_t hash0, Base::Entity entity1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf57e4f527589a7b8ULL, hash0, entity1);
+}
+inline int _0xF57F32D06A5B1F7F(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf57f32d06a5b1f7fULL, i0);
+}
+inline int _0xF591D61635435CB3(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf591d61635435cb3ULL, i0, i1);
+}
+inline bool _0xF5B05E48C919637E() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf5b05e48c919637eULL);
+}
+inline bool _0xF5DC24FD0C884394(Base::Entity entity0, Base::Any any1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf5dc24fd0c884394ULL, entity0, any1, any2);
+}
+inline float _0xF5F81D30CBD8EC18(Base::Ped ped0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xf5f81d30cbd8ec18ULL, ped0, i1);
+}
+inline void _0xF617195306751EC8(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf617195306751ec8ULL, entity0, i1, b2);
+}
+inline bool _0xF6391E3C4090072A(Base::Any* ref0, std::uint32_t hash1, Base::Vector3* outVec2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf6391e3c4090072aULL, ref0, hash1, outVec2);
+}
+inline bool _0xF6534AAD44D4B5D5(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf6534aad44d4b5d5ULL, vehicle0);
+}
+inline void _0xF65641B2394B19A1(int i0, int i1, Base::Any any2, Base::Any any3, Base::Any any4, Base::Any any5) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf65641b2394b19a1ULL, i0, i1, any2, any3, any4, any5);
+}
+inline void _0xF656890D1D777DA0(Base::Entity entity0, int i1, bool b2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf656890d1d777da0ULL, entity0, i1, b2);
+}
+inline bool _0xF67692D39CA33C5A(bool b0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf67692d39ca33c5aULL, b0);
+}
+inline void _0xF6859C24D3C8B80B() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf6859c24d3c8b80bULL);
+}
+inline void _0xF686A9B23F1B97C5(Base::Ped ped0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf686a9b23f1b97c5ULL, ped0);
+}
+inline void _0xF68C07BB40B1A8E9(Base::Vehicle vehicle0, float f1, int i2, bool b3, bool b4, bool b5, int i6) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf68c07bb40b1a8e9ULL, vehicle0, f1, i2, b3, b4, b5, i6);
+}
+inline void _0xF695BB46F6B5FD33(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf695bb46f6b5fd33ULL, vehicle0, i1);
+}
+inline Base::Any _0xF6A70862450D627C() noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xf6a70862450d627cULL);
+}
+inline bool _0xF6BA60FB7DFB224A(Base::Object object0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf6ba60fb7dfb224aULL, object0, i1);
+}
+inline Base::Any _0xF6BF758C39719D5A(Base::Ped ped0, bool b1, bool b2, bool b3, bool b4, Base::Any any5, int i6) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xf6bf758c39719d5aULL, ped0, b1, b2, b3, b4, any5, i6);
+}
+inline int _0xF6C8012824E056C7(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf6c8012824e056c7ULL, entity0);
+}
+inline bool _0xF6EC0E721D91F1EA(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf6ec0e721d91f1eaULL, entity0, any1);
+}
+inline bool _0xF700889224CEC3F4(Base::Ped ped0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf700889224cec3f4ULL, ped0, i1, b2);
+}
+inline void _0xF7049FB4CE6EA969(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf7049fb4ce6ea969ULL, i0, i1);
+}
+inline Base::Entity _0xF73E2ACAF9E7A743(Base::Entity entity0, Base::Any any1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xf73e2acaf9e7a743ULL, entity0, any1, i2);
+}
+inline bool _0xF775565A7369F548(Base::Vehicle vehicle0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf775565a7369f548ULL, vehicle0);
+}
+inline int _0xF775795FF626DC2A(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf775795ff626dc2aULL, i0, any1);
+}
+inline bool _0xF79734D90E203BC7(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf79734d90e203bc7ULL, i0, i1);
+}
+inline int _0xF79AD226796B2023(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xf79ad226796b2023ULL, hash0);
+}
+inline void _0xF79B7B595908D70B(float f0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf79b7b595908d70bULL, f0, f1);
+}
+inline float _0xF7ADED1969731342(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xf7aded1969731342ULL, entity0, i1);
+}
+inline void _0xF7C6A5E3507AB2AC(int i0, Base::Any any1, int i2) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf7c6a5e3507ab2acULL, i0, any1, i2);
+}
+inline void _0xF800DCFF50A3EC2B(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf800dcff50a3ec2bULL, b0);
+}
+inline void _0xF851225DB2846A9D(int i0, Base::Vector3 vec1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf851225db2846a9dULL, i0, vec1);
+}
+inline bool _0xF8878CED629208B4() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf8878ced629208b4ULL);
+}
+inline void _0xF8AF6C4B3908C2AD(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf8af6c4b3908c2adULL, vehicle0, b1);
+}
+inline bool _0xF8BC94CEA4A8CD35(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf8bc94cea4a8cd35ULL, entity0);
+}
+inline void _0xF8D9720AB9633C40(Base::Vehicle vehicle0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf8d9720ab9633c40ULL, vehicle0, i1);
+}
+inline void _0xF8E8A410C61F68B1(Base::Vehicle vehicle0, Base::Any* ref1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf8e8a410c61f68b1ULL, vehicle0, ref1);
+}
+inline void _0xF9059D2F1C83F07A() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf9059d2f1c83f07aULL);
+}
+inline void _0xF912E34CC5C474BD(Base::Vehicle vehicle0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf912e34cc5c474bdULL, vehicle0, b1);
+}
+inline void _0xF93FE5615A3D1926(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf93fe5615a3d1926ULL, i0);
+}
+inline void _0xF94AB967EDC72EF0(bool b0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf94ab967edc72ef0ULL, b0, b1);
+}
+inline Base::Entity _0xF956E9F9C834CCDA(Base::Ped ped0, int i1, bool b2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xf956e9f9c834ccdaULL, ped0, i1, b2);
+}
+inline void _0xF964E54E33F24502(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf964e54e33f24502ULL, i0, i1);
+}
+inline void _0xF96536DD12A0B022() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf96536dd12a0b022ULL);
+}
+inline bool _0xF99B968CFED35C94(int i0, std::uint32_t hash1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xf99b968cfed35c94ULL, i0, hash1);
+}
+inline void _0xF9C7B0603C5413B9(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf9c7b0603c5413b9ULL, i0);
+}
+inline void _0xF9E01EE54ADFE622(int i0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf9e01ee54adfe622ULL, i0, any1);
+}
+inline void _0xF9E86A6458EF1A4B(Base::Vector3 vec0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf9e86a6458ef1a4bULL, vec0);
+}
+inline void _0xF9F92877E2DC2C08(Base::Ped ped0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xf9f92877e2dc2c08ULL, ped0, f1);
+}
+inline bool _0xFA02F38E107861D7(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfa02f38e107861d7ULL, i0, i1);
+}
+inline int _0xFA14CE15C4BEBA70(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfa14ce15c4beba70ULL, i0, i1);
+}
+inline bool _0xFA1DBFBD03C82A74(Base::Entity entity0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfa1dbfbd03c82a74ULL, entity0, i1);
+}
+inline void _0xFA503D9259C7B876(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfa503d9259c7b876ULL, entity0);
+}
+inline void _0xFA5A25197421F11B(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfa5a25197421f11bULL, f0);
+}
+inline bool _0xFA8A33A686CE9E58(Base::Ped ped0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfa8a33a686ce9e58ULL, ped0);
+}
+inline void _0xFACDF60F3AFA851B(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfacdf60f3afa851bULL, b0);
+}
+inline int _0xFAEE8DE190FD4A1A(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfaee8de190fd4a1aULL, entity0);
+}
+inline bool _0xFB1B5082EDF64AA7(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfb1b5082edf64aa7ULL, i0);
+}
+inline void _0xFB20B8A5825E7177(Base::Ped ped0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfb20b8a5825e7177ULL, ped0, b1);
+}
+inline bool _0xFB33AC25CE400982(Base::Vector3 vec0, bool b1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfb33ac25ce400982ULL, vec0, b1);
+}
+inline void _0xFB52909D66F4178B(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfb52909d66f4178bULL, entity0, b1);
+}
+inline void _0xFB5814D79144F589() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfb5814d79144f589ULL);
+}
+inline Base::Entity _0xFB7FCD582A0EF376(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xfb7fcd582a0ef376ULL, i0, i1, i2);
+}
+inline void _0xFB870C704E8CBA5D() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfb870c704e8cba5dULL);
+}
+inline void _0xFB9CDD3093F62E7C(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfb9cdd3093f62e7cULL, entity0);
+}
+inline int _0xFBA93D8672D24441(int i0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfba93d8672d24441ULL, i0);
+}
+inline void _0xFBAD8EC050374802() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfbad8ec050374802ULL);
+}
+inline void _0xFBAFD3343AD46B39(Base::Entity entity0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfbafd3343ad46b39ULL, entity0, b1);
+}
+inline bool _0xFBB64A2F78B3A94C(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfbb64a2f78b3a94cULL, i0, ref1);
+}
+inline std::uint32_t _0xFBD63755D7BFF6D3() noexcept {
+  return Base::NativeInvoker::Invoke<std::uint32_t>(0xfbd63755d7bff6d3ULL);
+}
+inline void _0xFBEE0B72DA4A38F0(int i0, float f1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfbee0b72da4a38f0ULL, i0, f1);
+}
+inline void _0xFBF3B1BC86379A34(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfbf3b1bc86379a34ULL, i0, b1);
+}
+inline void _0xFC0CDB7461436D3E(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfc0cdb7461436d3eULL, i0, i1);
+}
+inline bool _0xFC1AC7DA6AC6BC36() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfc1ac7da6ac6bc36ULL);
+}
+inline bool _0xFC24FC11F934CD75() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfc24fc11f934cd75ULL);
+}
+inline bool _0xFC28595CA0088AF6(Base::Entity entity0, Base::Entity entity1, Base::Any any2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfc28595ca0088af6ULL, entity0, entity1, any2);
+}
+inline void _0xFC2FB742A0E6A6F3(int i0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfc2fb742a0e6a6f3ULL, i0, b1);
+}
+inline void _0xFC60D4FAC8B8742B(Base::Any any0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfc60d4fac8b8742bULL, any0);
+}
+inline float _0xFC796020E2D4594F(Base::Any* ref0) noexcept {
+  return Base::NativeInvoker::Invoke<float>(0xfc796020e2d4594fULL, ref0);
+}
+inline void _0xFC813BA1F986431C(std::uint32_t hash0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfc813ba1f986431cULL, hash0);
+}
+inline bool _0xFC9D0AD97D30A03C(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfc9d0ad97d30a03cULL, vehicle0, i1);
+}
+inline bool _0xFCB8DFE9665755DB(Base::Any* ref0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfcb8dfe9665755dbULL, ref0, i1);
+}
+inline void _0xFCD4AB663A57F260() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfcd4ab663a57f260ULL);
+}
+inline Base::Any _0xFCE6DF4CC56FA9C8(Base::Object object0, float f1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Any>(0xfce6df4cc56fa9c8ULL, object0, f1);
+}
+inline int _0xFCF521ABE199E7EF(std::uint32_t hash0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfcf521abe199e7efULL, hash0, i1, i2);
+}
+inline bool _0xFCFD91BD6D03E398(Base::Vector3 vec0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfcfd91bd6d03e398ULL, vec0, any1);
+}
+inline void _0xFD4934121AAD0D2C(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfd4934121aad0d2cULL, i0);
+}
+inline void _0xFD65655FBAC675BE(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfd65655fbac675beULL, i0);
+}
+inline int _0xFD77B05549D19534(std::uint32_t hash0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfd77b05549d19534ULL, hash0);
+}
+inline bool _0xFDC3FF6D4426BD55(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfdc3ff6d4426bd55ULL, entity0);
+}
+inline void _0xFDCAF8B7B65A82CA(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfdcaf8b7b65a82caULL, i0);
+}
+inline void _0xFDD11D31045E5532(Base::Any* ref0, bool b1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfdd11d31045e5532ULL, ref0, b1);
+}
+inline void _0xFDDB022B453E91AD() noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfddb022b453e91adULL);
+}
+inline void _0xFDDFBFA4BF97F79E(Base::Entity entity0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfddfbfa4bf97f79eULL, entity0);
+}
+inline Base::Vector3 _0xFDE11307F8943145(int i0, int i1, int i2) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Vector3>(0xfde11307f8943145ULL, i0, i1, i2);
+}
+inline int _0xFDE509DAE3D96C66(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfde509dae3d96c66ULL, entity0);
+}
+inline bool _0xFDF92E7C584EED5A() noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfdf92e7c584eed5aULL);
+}
+inline int _0xFE05D47DDFE3E5D4(Base::Entity entity0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfe05d47ddfe3e5d4ULL, entity0, any1);
+}
+inline Base::Entity _0xFE34BDA9FCF6B6B6(Base::Vehicle vehicle0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<Base::Entity>(0xfe34bda9fcf6b6b6ULL, vehicle0, i1);
+}
+inline void _0xFE37866B9CC07C4C(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfe37866b9cc07c4cULL, ped0, i1);
+}
+inline bool _0xFE3B247C095DE5E5(int i0, int i1, std::uint32_t hash2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfe3b247c095de5e5ULL, i0, i1, hash2);
+}
+inline int _0xFE41ADD8B7FECF66(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfe41add8b7fecf66ULL, i0, any1);
+}
+inline int _0xFE42D314AE5BFD32(int i0, Base::Any* ref1) noexcept {
+  return Base::NativeInvoker::Invoke<int>(0xfe42d314ae5bfd32ULL, i0, ref1);
+}
+inline void _0xFE4F0E7CBEA7E1B1(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xfe4f0e7cbea7e1b1ULL, i0);
+}
+inline bool _0xFE7761FB8EF77B8C(Base::Ped ped0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfe7761fb8ef77b8cULL, ped0, any1);
+}
+inline bool _0xFE9AEBD6F9FD3B0E(Base::Any* ref0, std::uint32_t hash1, Base::Vector3* outVec2) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfe9aebd6f9fd3b0eULL, ref0, hash1, outVec2);
+}
+inline bool _0xFEF0D2BC94A9ADF9(Base::Entity entity0) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xfef0d2bc94a9adf9ULL, entity0);
+}
+inline bool _0xFF0AA891B3A969D9(int i0, Base::Any any1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xff0aa891b3a969d9ULL, i0, any1);
+}
+inline bool _0xFF3177629E5EACA0(int i0, int i1) noexcept {
+  return Base::NativeInvoker::Invoke<bool>(0xff3177629e5eaca0ULL, i0, i1);
+}
+inline void _0xFF89AC1327885E72(Base::Ped ped0, Base::Any any1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xff89ac1327885e72ULL, ped0, any1);
+}
+inline void _0xFF8B3ED722711A96(int i0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xff8b3ed722711a96ULL, i0, i1);
+}
+inline void _0xFF8FFA4D56ABFA09(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xff8ffa4d56abfa09ULL, b0);
+}
+inline void _0xFF97598CE5A3A2CA(Base::Ped ped0, int i1) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xff97598ce5a3a2caULL, ped0, i1);
+}
+inline void _0xFFA7F63EF8C094CD(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xffa7f63ef8c094cdULL, b0);
+}
+} // namespace _UNNAMED
+
+namespace DEBUG {
+inline void PRINTBOOL(bool b0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x62632aec5980f4fcULL, b0);
+}
+inline void PRINTFLOAT(float f0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x9610ea9c780ffa36ULL, f0);
+}
+inline void PRINTINT(int i0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xcf25848518d1dcb4ULL, i0);
+}
+inline void PRINTSTRING(const char* str0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0x5b0f1f5a271c2dd5ULL, str0);
+}
+inline void PRINTVECTOR(Base::Vector3 vec0) noexcept {
+  Base::NativeInvoker::Invoke<void>(0xbf463411dc335470ULL, vec0);
+}
+} // namespace DEBUG
 
 namespace CAM = CAMERA;

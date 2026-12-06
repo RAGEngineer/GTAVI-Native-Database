@@ -4,7 +4,7 @@
 
 Open-source, community-maintained database of **GTA VI** native functions, 64-bit hashes, parameter signatures, calling-convention types, and runtime resolution (`scrThread` + stub decoder) targeting the **Xbox CL November 2026** build (`game_scarlett_master.exe` / `victory-image-*.dll` / `vox.exe`).
 
-- **1,833** natives across **53** namespaces (`+` `CAM = CAMERA` alias)
+- **6,844** natives across **55** namespaces (`+` `CAM = CAMERA` alias)
 - **Xbox CL November 2026** runtime setup: signatures, `scrThread` TLS guard, `scrThread::UpdateAll` tick hook, and `.pdata` native stub resolver ([see Runtime Setup](docs/RUNTIME_SETUP.md))
 - Ready-to-compile **C++20** headers & source (`include/Natives.hpp`, `include/Invoker/*`, `include/Memory/PatternScanner.hpp`, `src/NativeInvoker.cpp`)
 - Machine-readable **`natives.json`** for tooling, bindings, and generators
@@ -19,7 +19,7 @@ GTAVI-Native-Database/
 ├── docs/
 │   └── RUNTIME_SETUP.md               # Xbox CL Nov 2026 signatures, scrThread & handler resolution guide
 ├── include/
-│   ├── Natives.hpp                    # All 1,833 native declarations grouped by namespace
+│   ├── Natives.hpp                    # All 6,844 native declarations grouped by namespace
 │   ├── Invoker/
 │   │   ├── NativeInvoker.hpp          # NativeCallContext, scrThreadInfo & NativeInvoker API
 │   │   └── scrNativeCallContext.hpp   # Native ABI types (scrGuid, scrVector3, Any, scrNativeCallContext)
